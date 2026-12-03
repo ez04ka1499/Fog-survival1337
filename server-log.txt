@@ -51,9 +51,6 @@
 [14:39:47] [Server thread/ERROR] [ne.mo.wd.ut.Log/]: Called laser operation on side NORTH, but it's missing the laser sensor upgrade
 [14:39:47] [Server thread/ERROR] [ne.mo.wd.ut.Log/]: Called laser operation on side NORTH, but it's missing the laser sensor upgrade
 [14:39:47] [Server thread/ERROR] [ne.mo.wd.ut.Log/]: Called laser operation on side NORTH, but it's missing the laser sensor upgrade
-[14:39:47] [Server thread/ERROR] [ne.mo.wd.ut.Log/]: Called laser operation on side NORTH, but it's missing the laser sensor upgrade
-[14:39:47] [Server thread/ERROR] [ne.mo.wd.ut.Log/]: Called laser operation on side NORTH, but it's missing the laser sensor upgrade
-[14:39:47] [Server thread/ERROR] [ne.mo.wd.ut.Log/]: Called laser operation on side NORTH, but it's missing the laser sensor upgrade
 [14:39:48] [Server thread/ERROR] [ne.mo.wd.ut.Log/]: Called laser operation on side NORTH, but it's missing the laser sensor upgrade
 [14:39:48] [Server thread/ERROR] [ne.mo.wd.ut.Log/]: Called laser operation on side NORTH, but it's missing the laser sensor upgrade
 [14:39:48] [Server thread/ERROR] [ne.mo.wd.ut.Log/]: Called laser operation on side NORTH, but it's missing the laser sensor upgrade
@@ -348,3 +345,6 @@
 [14:42:11] [Server thread/INFO] [minecraft/PlayerList]: lober122[/127.0.0.1:37248] logged in with entity id 25414 at (-1104.9438874964899, 68.0, 3364.262987683466)
 [14:42:11] [Server thread/INFO] [minecraft/MinecraftServer]: lober122 joined the game
 [14:42:11] [Server thread/INFO] [Jade/]: Syncing config to lober122 (725cedb4-a00c-30e2-a11b-bd4b3d99b982)
+[14:44:36] [Server thread/INFO] [ne.mo.wd.ut.Log/]: Player literal{TWIX_EXTRATOP} (UUID 173072de-cda8-33d1-9173-1d7b95d87ae2) created a screen at X: -1092, Y: 64, Z: 3385 of size 3x5
+[14:44:43] [Server thread/INFO] [ne.mo.wd.ut.Log/]: URL received: http://youtube
+[14:44:57] [Server thread/INFO] [ne.mo.wd.ut.Log/]: URL received: http://youtube.com
