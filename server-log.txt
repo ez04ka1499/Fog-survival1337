@@ -1,4 +1,3 @@
-[12:50:57] [Server thread/INFO] [journeymap/]: the_wonderland~false_wonderland (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~false_wonderland.config
 [12:50:57] [Server thread/INFO] [journeymap/]: the_wonderland~false_wonderland (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~false_wonderland.config
 [12:50:57] [Server thread/INFO] [journeymap/]: the_wonderland~remembrance (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~remembrance.config
 [12:50:57] [Server thread/INFO] [journeymap/]: the_wonderland~remembrance (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~remembrance.config
@@ -348,3 +347,4 @@
 [14:14:27] [Server thread/INFO] [minecraft/MinecraftServer]: 2
 [14:14:28] [Server thread/INFO] [minecraft/MinecraftServer]: 1
 [14:14:30] [Server thread/INFO] [minecraft/MinecraftServer]: ready or not, here i come!
+[14:15:12] [Server thread/INFO] [minecraft/MinecraftServer]: [TWIX_EXTRATOP: Teleported TWIX_EXTRATOP to lober122]
