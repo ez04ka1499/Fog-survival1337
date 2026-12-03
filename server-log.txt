@@ -30,8 +30,6 @@
 [14:32:57] [Server thread/ERROR] [ne.mo.wd.ut.Log/]: Called laser operation on side SOUTH, but it's missing the laser sensor upgrade
 [14:32:57] [Server thread/ERROR] [ne.mo.wd.ut.Log/]: Called laser operation on side SOUTH, but it's missing the laser sensor upgrade
 [14:32:57] [Server thread/ERROR] [ne.mo.wd.ut.Log/]: Called laser operation on side SOUTH, but it's missing the laser sensor upgrade
-[14:32:57] [Server thread/ERROR] [ne.mo.wd.ut.Log/]: Called laser operation on side SOUTH, but it's missing the laser sensor upgrade
-[14:32:57] [Server thread/ERROR] [ne.mo.wd.ut.Log/]: Called laser operation on side SOUTH, but it's missing the laser sensor upgrade
 [14:32:58] [Server thread/ERROR] [ne.mo.wd.ut.Log/]: Called laser operation on side SOUTH, but it's missing the laser sensor upgrade
 [14:32:58] [Server thread/ERROR] [ne.mo.wd.ut.Log/]: Called laser operation on side SOUTH, but it's missing the laser sensor upgrade
 [14:32:58] [Server thread/ERROR] [ne.mo.wd.ut.Log/]: Called laser operation on side SOUTH, but it's missing the laser sensor upgrade
@@ -348,3 +346,5 @@
 [14:33:08] [Server thread/ERROR] [ne.mo.wd.ut.Log/]: Called laser operation on side SOUTH, but it's missing the laser sensor upgrade
 [14:35:17] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity the_wonderland:angel but it was marked as removed already
 [14:35:20] [Server thread/INFO] [ne.mo.wd.ut.Log/]: Player literal{TWIX_EXTRATOP} (UUID 173072de-cda8-33d1-9173-1d7b95d87ae2) created a screen at X: -1102, Y: 64, Z: 3384 of size 13x5
+[14:36:03] [Server thread/INFO] [ne.mo.wd.ut.Log/]: URL received: mod://webdisplays/main.html
+[14:36:09] [Server thread/INFO] [ne.mo.wd.ut.Log/]: Player literal{TWIX_EXTRATOP} (UUID 173072de-cda8-33d1-9173-1d7b95d87ae2) created a screen at X: -1102, Y: 64, Z: 3384 of size 13x7
