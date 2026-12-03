@@ -1,4 +1,3 @@
-[12:50:29] [main/WARN] [burnt/]: [Burnt] burn_mapping 'burnt:tfc': unknown source block 'tfc:thatch' - skipping
 [12:50:29] [main/WARN] [burnt/]: [Burnt] burn_mapping 'burnt:tfc': unknown source block 'tfc:thatch_bed' - skipping
 [12:50:29] [main/WARN] [burnt/]: [Burnt] burn_mapping 'burnt:overrides': unknown source block 'yourmod:some_block' - skipping
 [12:50:29] [main/WARN] [burnt/]: [Burnt] burn_mapping 'burnt:overrides': unknown source block 'yourmod:some_other_block' - skipping
@@ -348,3 +347,4 @@
 [13:52:22] [Server thread/INFO] [minecraft/PlayerList]: lober122[/127.0.0.1:43798] logged in with entity id 16414 at (-1095.215157113279, 65.0, 3385.8342627746315)
 [13:52:22] [Server thread/INFO] [minecraft/MinecraftServer]: lober122 joined the game
 [13:52:22] [Server thread/INFO] [Jade/]: Syncing config to lober122 (725cedb4-a00c-30e2-a11b-bd4b3d99b982)
+[13:53:37] [Server thread/INFO] [minecraft/MinecraftServer]: lober122 has made the advancement [Stone Age]
