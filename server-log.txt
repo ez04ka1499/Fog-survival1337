@@ -1,10 +1,3 @@
-[12:50:26] [main/INFO] [minecraft/MinecraftServer]: Found new data pack Immersive Weathering Generated Pack, loading it automatically
-[12:50:26] [main/INFO] [minecraft/MinecraftServer]: Found new data pack burnt_compat, loading it automatically
-[12:50:26] [main/INFO] [minecraft/MinecraftServer]: Found new data pack burnt_global/Burnt Block Mappings 1.20.1, loading it automatically
-[12:50:26] [main/INFO] [minecraft/MinecraftServer]: Found new data pack create:dynamic_data, loading it automatically
-[12:50:26] [main/INFO] [minecraft/MinecraftServer]: Found new data pack tacz_resources, loading it automatically
-[12:50:26] [main/INFO] [Moonlight/]: Starting runtime resource generation for pack type SERVER_DATA with generators from mods [immersive_weathering]: [com.ordana.immersive_weathering.dynamicpack.ServerDynamicResourcesHandler@29d0ab3]
-[12:50:26] [main/INFO] [Moonlight/]: Generating runtime assets for pack Immersive Weathering Generated Pack (immersive_weathering)
 [12:50:26] [main/INFO] [co.or.im.ImmersiveWeathering/]: Generated runtime SERVER_DATA for pack Immersive Weathering Generated Pack (immersive_weathering) in: 76 ms (multithreaded)
 [12:50:26] [main/INFO] [Moonlight/]: Finished runtime resources generation for 1 packs in a total of 77 ms
 [12:50:27] [main/INFO] [co.gi.al.al.AlexsMobs/]: Adding datapack listener capsid_recipes
@@ -348,3 +341,10 @@
 [13:47:25] [Server thread/INFO] [minecraft/MinecraftServer]: [TWIX_EXTRATOP: Set own game mode to Creative Mode]
 [13:48:44] [Server thread/INFO] [minecraft/MinecraftServer]: [TWIX_EXTRATOP: Set own game mode to Survival Mode]
 [13:49:11] [Server thread/INFO] [minecraft/MinecraftServer]: lober122 hit the ground too hard
+[13:50:59] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: TWIX_EXTRATOP lost connection: Disconnected
+[13:50:59] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP left the game
+[13:50:59] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: lober122 lost connection: Disconnected
+[13:50:59] [Server thread/INFO] [minecraft/MinecraftServer]: lober122 left the game
+[manager] Pinggy disconnected/timeout; reconnecting without stopping Minecraft
+[manager] Starting Pinggy (token supplied)
+[manager] Tunnel: tcp://nrkam-20-221-61-0.run.pinggy-free.link:42819
