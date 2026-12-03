@@ -1,1 +1,0 @@
-tcp://pztzd-20-221-61-0.run.pinggy-free.link:41703
