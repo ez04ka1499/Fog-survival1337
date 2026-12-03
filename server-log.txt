@@ -1,6 +1,3 @@
-[12:50:29] [main/INFO] [co.or.im.ImmersiveWeathering/]: Loaded 78 block growths configurations
-[12:50:29] [main/INFO] [co.or.im.ImmersiveWeathering/]: Loaded 14 liquid generators configurations
-[12:50:29] [Server thread/INFO] [minecraft/DedicatedServer]: Starting minecraft server version 1.20.1
 [12:50:29] [Server thread/INFO] [minecraft/DedicatedServer]: Loading properties
 [12:50:29] [Server thread/INFO] [minecraft/DedicatedServer]: Default game type: SURVIVAL
 [12:50:29] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
@@ -348,3 +345,6 @@
 [13:54:34] [Server thread/INFO] [minecraft/MinecraftServer]: [TWIX_EXTRATOP: Set own game mode to Survival Mode]
 [13:54:35] [Server thread/INFO] [minecraft/MinecraftServer]: [TWIX_EXTRATOP: Set own game mode to Creative Mode]
 [13:54:36] [Server thread/INFO] [minecraft/MinecraftServer]: [TWIX_EXTRATOP: Set own game mode to Survival Mode]
+[13:55:18] [Server thread/INFO] [minecraft/MinecraftServer]: lober122 has made the advancement [Getting an Upgrade]
+[13:55:42] [Server thread/INFO] [minecraft/MinecraftServer]: [TWIX_EXTRATOP: Set own game mode to Creative Mode]
+[13:55:44] [Server thread/INFO] [minecraft/MinecraftServer]: [TWIX_EXTRATOP: Set own game mode to Survival Mode]
