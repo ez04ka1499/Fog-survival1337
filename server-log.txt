@@ -1,8 +1,3 @@
-[12:50:25] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/home/runner/work/Fog-survival1337/Fog-survival1337/srv/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23211!/assets/.mcassetsroot' uses unexpected schema
-[12:50:25] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/home/runner/work/Fog-survival1337/Fog-survival1337/srv/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23211!/data/.mcassetsroot' uses unexpected schema
-[12:50:25] [main/INFO] [co.si.cr.Create/]: Created 436 recipes which will be injected into the game
-[12:50:25] [main/INFO] [co.si.cr.Create/]: Created 31 tags which will be injected into the game
-[12:50:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file /home/runner/work/Fog-survival1337/Fog-survival1337/srv/tacz/tacz-pre.toml is not correct. Correcting
 [12:50:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gunpack was corrected from null to its default, SimpleCommentedConfig:{}.
 [12:50:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gunpack.DefaultPackDebug was corrected from null to its default, false.
 [12:50:25] [main/INFO] [tacz/]: Exporting resource pack /assets/tacz/custom/tacz_default_gun to /home/runner/work/Fog-survival1337/Fog-survival1337/srv/tacz/tacz_default_gun
@@ -348,3 +343,8 @@
 [13:26:24] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: entity.riautomobility.riautomobile (vehicle of TWIX_EXTRATOP) moved wrongly! 1.1431777989444072
 [13:26:24] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: entity.riautomobility.riautomobile (vehicle of TWIX_EXTRATOP) moved wrongly! 1.6276733273675745
 [13:26:25] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP was blown up by Creeper
+[13:28:59] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: lober122 lost connection: Timed out
+[13:28:59] [Server thread/INFO] [minecraft/MinecraftServer]: lober122 left the game
+[13:29:15] [Server thread/INFO] [minecraft/PlayerList]: lober122[/127.0.0.1:34560] logged in with entity id 11559 at (-890.0756881730658, 74.66000002622604, 2894.8001799606136)
+[13:29:15] [Server thread/INFO] [minecraft/MinecraftServer]: lober122 joined the game
+[13:29:15] [Server thread/INFO] [Jade/]: Syncing config to lober122 (725cedb4-a00c-30e2-a11b-bd4b3d99b982)
