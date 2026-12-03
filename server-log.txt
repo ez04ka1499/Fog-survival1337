@@ -1,11 +1,3 @@
-[12:50:26] [main/INFO] [co.or.im.ImmersiveWeathering/]: Generated runtime SERVER_DATA for pack Immersive Weathering Generated Pack (immersive_weathering) in: 76 ms (multithreaded)
-[12:50:26] [main/INFO] [Moonlight/]: Finished runtime resources generation for 1 packs in a total of 77 ms
-[12:50:27] [main/INFO] [co.gi.al.al.AlexsMobs/]: Adding datapack listener capsid_recipes
-[12:50:28] [Worker-Main-1/ERROR] [minecraft/TagLoader]: Couldn't load tag minecraft:enchantable/durability as it is missing following references: the_knocker:knife (from the_knocker-1.5.2-forge-1.20.1.jar)
-[12:50:29] [main/INFO] [minecraft/RecipeManager]: Loaded 36 recipes
-[12:50:29] [main/INFO] [minecraft/AdvancementList]: Loaded 4636 advancements
-[12:50:29] [main/WARN] [burnt/]: [Burnt] burn_mapping 'burnt:example': unknown source block 'examplemod:example_log' - skipping
-[12:50:29] [main/WARN] [burnt/]: [Burnt] burn_mapping 'burnt:example': unknown source block 'examplemod:example_wood' - skipping
 [12:50:29] [main/WARN] [burnt/]: [Burnt] burn_mapping 'burnt:tfc': unknown source block 'tfc:thatch' - skipping
 [12:50:29] [main/WARN] [burnt/]: [Burnt] burn_mapping 'burnt:tfc': unknown source block 'tfc:thatch_bed' - skipping
 [12:50:29] [main/WARN] [burnt/]: [Burnt] burn_mapping 'burnt:overrides': unknown source block 'yourmod:some_block' - skipping
@@ -348,3 +340,11 @@
 [manager] Pinggy disconnected/timeout; reconnecting without stopping Minecraft
 [manager] Starting Pinggy (token supplied)
 [manager] Tunnel: tcp://nrkam-20-221-61-0.run.pinggy-free.link:42819
+[13:51:51] [Server thread/INFO] [minecraft/PlayerList]: TWIX_EXTRATOP[/127.0.0.1:36922] logged in with entity id 16188 at (-1073.7457702704178, 63.0, 3391.692489276429)
+[13:51:51] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP joined the game
+[13:51:51] [Server thread/INFO] [Jade/]: Syncing config to TWIX_EXTRATOP (173072de-cda8-33d1-9173-1d7b95d87ae2)
+[13:52:05] [Server thread/INFO] [minecraft/MinecraftServer]: [TWIX_EXTRATOP: Set own game mode to Creative Mode]
+[13:52:09] [Server thread/INFO] [minecraft/MinecraftServer]: [TWIX_EXTRATOP: Set own game mode to Survival Mode]
+[13:52:22] [Server thread/INFO] [minecraft/PlayerList]: lober122[/127.0.0.1:43798] logged in with entity id 16414 at (-1095.215157113279, 65.0, 3385.8342627746315)
+[13:52:22] [Server thread/INFO] [minecraft/MinecraftServer]: lober122 joined the game
+[13:52:22] [Server thread/INFO] [Jade/]: Syncing config to lober122 (725cedb4-a00c-30e2-a11b-bd4b3d99b982)
