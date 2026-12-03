@@ -1,6 +1,3 @@
-[12:50:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gunpack.DefaultPackDebug was corrected from null to its default, false.
-[12:50:25] [main/INFO] [tacz/]: Exporting resource pack /assets/tacz/custom/tacz_default_gun to /home/runner/work/Fog-survival1337/Fog-survival1337/srv/tacz/tacz_default_gun
-[12:50:25] [main/INFO] [tacz/GunPackFinder]: Start scanning for gun packs in /home/runner/work/Fog-survival1337/Fog-survival1337/srv/tacz
 [12:50:25] [main/INFO] [tacz/GunPackFinder]: - tacz_default_gun, Main namespace: tacz
 [12:50:25] [main/INFO] [tacz/GunPackFinder]: Found 1 possible gunpack(s) and added them to resource set.
 [12:50:26] [main/INFO] [minecraft/MinecraftServer]: Found new data pack Immersive Weathering Generated Pack, loading it automatically
@@ -348,3 +345,6 @@
 [13:29:15] [Server thread/INFO] [minecraft/MinecraftServer]: lober122 joined the game
 [13:29:15] [Server thread/INFO] [Jade/]: Syncing config to lober122 (725cedb4-a00c-30e2-a11b-bd4b3d99b982)
 [13:31:48] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP was slain by Man From The Fog
+[13:47:00] [Server thread/INFO] [minecraft/MinecraftServer]: [TWIX_EXTRATOP: Set own game mode to Creative Mode]
+[13:47:08] [Server thread/INFO] [minecraft/MinecraftServer]: [TWIX_EXTRATOP: Set own game mode to Survival Mode]
+[13:47:25] [Server thread/INFO] [minecraft/MinecraftServer]: [TWIX_EXTRATOP: Set own game mode to Creative Mode]
