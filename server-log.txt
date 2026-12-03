@@ -1,7 +1,3 @@
-[12:50:29] [main/WARN] [burnt/]: [Burnt] burn_mapping 'burnt:tfc': unknown source block 'tfc:thatch_bed' - skipping
-[12:50:29] [main/WARN] [burnt/]: [Burnt] burn_mapping 'burnt:overrides': unknown source block 'yourmod:some_block' - skipping
-[12:50:29] [main/WARN] [burnt/]: [Burnt] burn_mapping 'burnt:overrides': unknown source block 'yourmod:some_other_block' - skipping
-[12:50:29] [main/INFO] [burnt/]: [Burnt] Loaded 2 burn mapping(s) from datapacks.
 [12:50:29] [main/INFO] [co.or.im.ImmersiveWeathering/]: Loaded 78 block growths configurations
 [12:50:29] [main/INFO] [co.or.im.ImmersiveWeathering/]: Loaded 14 liquid generators configurations
 [12:50:29] [Server thread/INFO] [minecraft/DedicatedServer]: Starting minecraft server version 1.20.1
@@ -348,3 +344,7 @@
 [13:52:22] [Server thread/INFO] [minecraft/MinecraftServer]: lober122 joined the game
 [13:52:22] [Server thread/INFO] [Jade/]: Syncing config to lober122 (725cedb4-a00c-30e2-a11b-bd4b3d99b982)
 [13:53:37] [Server thread/INFO] [minecraft/MinecraftServer]: lober122 has made the advancement [Stone Age]
+[13:54:32] [Server thread/INFO] [minecraft/MinecraftServer]: [TWIX_EXTRATOP: Set own game mode to Creative Mode]
+[13:54:34] [Server thread/INFO] [minecraft/MinecraftServer]: [TWIX_EXTRATOP: Set own game mode to Survival Mode]
+[13:54:35] [Server thread/INFO] [minecraft/MinecraftServer]: [TWIX_EXTRATOP: Set own game mode to Creative Mode]
+[13:54:36] [Server thread/INFO] [minecraft/MinecraftServer]: [TWIX_EXTRATOP: Set own game mode to Survival Mode]
