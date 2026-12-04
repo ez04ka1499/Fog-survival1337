@@ -1,13 +1,3 @@
-[17:49:36] [main/INFO] [tacz/GunPackFinder]: - tacz_default_gun, Main namespace: tacz
-[17:49:36] [main/INFO] [tacz/GunPackFinder]: Found 1 possible gunpack(s) and added them to resource set.
-[17:49:36] [main/INFO] [minecraft/MinecraftServer]: Found new data pack Immersive Weathering Generated Pack, loading it automatically
-[17:49:36] [main/INFO] [minecraft/MinecraftServer]: Found new data pack burnt_compat, loading it automatically
-[17:49:36] [main/INFO] [minecraft/MinecraftServer]: Found new data pack burnt_global/Burnt Block Mappings 1.20.1, loading it automatically
-[17:49:36] [main/INFO] [minecraft/MinecraftServer]: Found new data pack create:dynamic_data, loading it automatically
-[17:49:36] [main/INFO] [minecraft/MinecraftServer]: Found new data pack tacz_resources, loading it automatically
-[17:49:36] [main/INFO] [Moonlight/]: Starting runtime resource generation for pack type SERVER_DATA with generators from mods [immersive_weathering]: [com.ordana.immersive_weathering.dynamicpack.ServerDynamicResourcesHandler@3f03a74e]
-[17:49:36] [main/INFO] [Moonlight/]: Generating runtime assets for pack Immersive Weathering Generated Pack (immersive_weathering)
-[17:49:36] [main/INFO] [co.or.im.ImmersiveWeathering/]: Generated runtime SERVER_DATA for pack Immersive Weathering Generated Pack (immersive_weathering) in: 78 ms (multithreaded)
 [17:49:36] [main/INFO] [Moonlight/]: Finished runtime resources generation for 1 packs in a total of 79 ms
 [17:49:37] [main/INFO] [co.gi.al.al.AlexsMobs/]: Adding datapack listener capsid_recipes
 [17:49:37] [Worker-Main-1/ERROR] [minecraft/TagLoader]: Couldn't load tag minecraft:enchantable/durability as it is missing following references: the_knocker:knife (from the_knocker-1.5.2-forge-1.20.1.jar)
@@ -348,3 +338,13 @@
 [17:50:14] [Server thread/INFO] [burnt/]: [Burnt] Weather2 detected - wind system bridged.
 [manager] Server ready
 [manager] Starting Pinggy (token supplied)
+[manager] Tunnel: tcp://etruz-3-42-157-26.run.pinggy-free.link:35179
+[17:50:50] [Server thread/INFO] [minecraft/PlayerList]: TWIX_EXTRATOP[/127.0.0.1:57570] logged in with entity id 403 at (56.5, 74.0, 36.5)
+[17:50:50] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP joined the game
+[17:50:50] [Server thread/INFO] [Jade/]: Syncing config to TWIX_EXTRATOP (173072de-cda8-33d1-9173-1d7b95d87ae2)
+[17:50:51] [Server thread/INFO] [burnt_additions/]: [Toxic Smoke] Create detected - a diving helmet with air in the backtank now keeps smoke out.
+[17:50:56] [Server thread/INFO] [coroutil/]: CoroUtil detected Serene Seasons Installed for use
+[17:51:00] [Server thread/INFO] [minecraft/PlayerList]: illkob[/127.0.0.1:34176] logged in with entity id 517 at (52.5, 74.0, 41.5)
+[17:51:00] [Server thread/INFO] [minecraft/MinecraftServer]: illkob joined the game
+[17:51:00] [Server thread/INFO] [Jade/]: Syncing config to illkob (3af298a5-adc6-3c7b-9e33-85fca7bfd479)
+[17:51:08] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP has made the advancement [Alex's Mobs]
