@@ -1,6 +1,3 @@
-[17:49:51] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
-[17:49:51] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
-[17:49:52] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 1%
 [17:49:52] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 2%
 [17:49:54] [Worker-Main-3/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [2, 1], pos: BlockPos{x=32, y=72, z=22}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
 [17:49:54] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 3%
@@ -348,3 +345,6 @@
 [18:04:09] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP has made the advancement [Monster Hunter]
 [18:04:15] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP was slain by illkob
 [18:06:55] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> Wonderland ты заебал. пошёл нахуй из нашего мира
+[18:07:11] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> ой
+[18:07:17] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> сори Wonderland
+[18:08:03] [Server thread/INFO] [minecraft/MinecraftServer]: illkob was slain by Zombie
