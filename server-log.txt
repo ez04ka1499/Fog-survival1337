@@ -1,8 +1,3 @@
-[11:58:43] [main/INFO] [tacz/GunPackFinder]: - tacz_default_gun, Main namespace: tacz
-[11:58:43] [main/INFO] [tacz/GunPackFinder]: Found 1 possible gunpack(s) and added them to resource set.
-[11:58:43] [main/INFO] [minecraft/MinecraftServer]: Found new data pack Immersive Weathering Generated Pack, loading it automatically
-[11:58:43] [main/INFO] [minecraft/MinecraftServer]: Found new data pack burnt_compat, loading it automatically
-[11:58:43] [main/INFO] [minecraft/MinecraftServer]: Found new data pack burnt_global/Burnt Block Mappings 1.20.1, loading it automatically
 [11:58:43] [main/INFO] [minecraft/MinecraftServer]: Found new data pack create:dynamic_data, loading it automatically
 [11:58:43] [main/INFO] [minecraft/MinecraftServer]: Found new data pack tacz_resources, loading it automatically
 [11:58:43] [main/INFO] [Moonlight/]: Starting runtime resource generation for pack type SERVER_DATA with generators from mods [immersive_weathering]: [com.ordana.immersive_weathering.dynamicpack.ServerDynamicResourcesHandler@5b12eb75]
@@ -348,3 +343,8 @@
 [manager] Starting Pinggy (token supplied)
 [11:59:29] [Server thread/INFO] [burnt/]: [Burnt] Weather2 detected - wind system bridged.
 [manager] Tunnel: tcp://gtbdj-3-41-210-118.run.pinggy-free.link:39763
+[12:06:01] [Server thread/INFO] [minecraft/PlayerList]: TWIX_EXTRATOP[/127.0.0.1:51480] logged in with entity id 357 at (-14.5, 120.0, -37.5)
+[12:06:01] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP joined the game
+[12:06:01] [Server thread/INFO] [Jade/]: Syncing config to TWIX_EXTRATOP (173072de-cda8-33d1-9173-1d7b95d87ae2)
+[12:06:01] [Server thread/INFO] [burnt_additions/]: [Toxic Smoke] Create detected - a diving helmet with air in the backtank now keeps smoke out.
+[12:06:02] [Server thread/INFO] [coroutil/]: CoroUtil detected Serene Seasons Installed for use
