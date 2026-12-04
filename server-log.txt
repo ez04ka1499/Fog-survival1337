@@ -1,60 +1,350 @@
-[manager] New world requested; old world will not be loaded
-[manager] Mod: BiomesOPlenty-forge-1.20.1-19.0.0.96.jar
-[manager] Mod: FarmersDelight-1.20.1-1.3.4.jar
-[manager] Mod: FramedBlocks-9.4.3.jar
-[manager] Mod: GlitchCore-forge-1.20.1-0.0.1.1.jar
-[manager] Mod: ImmediatelyFast-Forge-1.5.0+1.20.4.jar
-[manager] Mod: Jade-1.20.1-Forge-11.13.3.jar
-[manager] Mod: Kiwi-1.20.1-Forge-11.10.3.jar
-[manager] Mod: KryptonReforged-0.2.3.jar
-[manager] Mod: LivingWind-Forge-1.20.1-v1.4.2.jar
-[manager] Mod: PassableFoliage-1.20.1-forge-8.2.1.jar
-[manager] Mod: SereneSeasons-forge-1.20.1-9.1.0.3.jar
-[manager] Mod: TerraBlender-forge-1.20.1-3.0.1.10.jar
-[manager] Mod: The-Man-From-The-Fog-1.4-1.20.1.jar
-[manager] Mod: ToughAsNails-forge-1.20.1-9.2.0.171.jar
-[manager] Mod: aaa_particles-forge-1.20.1-2.3.0-beta.1.jar
-[manager] Mod: alexsmobs-1.22.9.jar
-[manager] Mod: another_furniture-forge-1.20.1-3.0.4.jar
-[manager] Mod: appleskin-forge-mc1.20.1-2.5.1.jar
-[manager] Mod: architectury-9.2.14-forge.jar
-[manager] Mod: automobility-0.4.2+1.20.1-forge.jar
-[manager] Mod: burnt-1.10.5.3-forge-1.20.1.jar
-[manager] Mod: citadel-2.6.3-1.20.1.jar
-[manager] Mod: cloth-config-11.1.136-forge.jar
-[manager] Mod: coroutil-forge-1.20.1-1.3.7.jar
-[manager] Mod: create-1.20.1-6.0.8 (1).jar
-[manager] Mod: cristellib-1.1.6-forge.jar
-[manager] Mod: embeddium-0.3.31mc1.20.1.jar
-[manager] Mod: entityculling-forge-1.11.2-mc1.20.1.jar
-[manager] Mod: entityculling-forge-1.7.4-mc1.20.1.jar
-[manager] Mod: ferritecore-6.0.1-forge.jar
-[manager] Mod: flerovium-forge-1.20.1-1.2.10-all.jar
-[manager] Mod: framework-forge-1.20.1-0.8.0.jar
-[manager] Mod: geckolib-forge-1.20.1-4.8.4 (1).jar
-[manager] Mod: immersive_optimization-forge-1.20.1-0.0.3.jar
-[manager] Mod: immersive_weathering-1.20.1-2.0.5-forge.jar
-[manager] Mod: inventoryhud.forge.1.20.1-3.4.26.jar
-[manager] Mod: jei-1.20.1-forge-15.62.0.214.jar
-[manager] Mod: journeymap-1.20.1-5.10.3-forge.jar
-[manager] Mod: just_highways-1.0.0.jar
-[manager] Mod: mcef-forge-2.1.6-1.20.1.jar
-[manager] Mod: mcw-doors-1.1.5-mc1.20.1forge.jar
-[manager] Mod: mcw-furniture-3.4.1-mc1.20.1forge.jar
-[manager] Mod: mcw-mcwstairs-1.0.2-mc1.20.1forge.jar
-[manager] Mod: mcw-mcwwindows-2.4.2-mc1.20.1forge.jar
-[manager] Mod: minecraft-comes-alive-7.7.1-beta.3+1.20.1-universal.jar
-[manager] Mod: modernfix-forge-5.21.0+mc1.20.1.jar
-[manager] Mod: moonlight-1.20-2.16.35-forge.jar
-[manager] Mod: noisium-forge-2.3.0+mc1.20-1.20.1.jar
-[manager] Mod: puddles-1.20.1-4.0.1.jar
-[manager] Mod: refurbished_furniture-forge-1.20.1-1.0.20.jar
-[manager] Mod: riautomobility-1.0.3.jar
-[manager] Mod: starlight-1.1.2+forge.1cda73c.jar
-[manager] Mod: tacz-1.20.1-1.1.8-hotfix.jar
-[manager] Mod: the_knocker-1.5.2-forge-1.20.1.jar
-[manager] Mod: the_wonderland-3.0.3-1.20.1-forge.jar
-[manager] Mod: underlay-1.0.5-forge-mc1.20.1.jar
-[manager] Mod: voxelized_furniture-1.7.2-forge-1.20.1.jar
-[manager] Mod: weather2-1.20.1-2.8.3.jar
-[manager] Mod: webdisplays-2.0.2-1.20.1.jar
+[11:58:40] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
+[11:58:40] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
+[11:58:40] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
+[11:58:40] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
+[11:58:40] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
+[11:58:40] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
+[11:58:40] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
+[11:58:40] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
+[11:58:40] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
+[11:58:40] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
+[11:58:40] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
+[11:58:40] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
+[11:58:40] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
+[11:58:40] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
+[11:58:40] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
+[11:58:40] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
+[11:58:40] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
+[11:58:40] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
+[11:58:40] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
+[11:58:40] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
+[11:58:40] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
+[11:58:40] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
+[11:58:40] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
+[11:58:40] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
+[11:58:40] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
+[11:58:40] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
+[11:58:40] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
+[11:58:40] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
+[11:58:40] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file /home/runner/work/Fog-survival1337/Fog-survival1337/srv/config/just_highways-common.toml is not correct. Correcting
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key grid was corrected from null to its default, SimpleCommentedConfig:{}.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key grid.gridSpacing was corrected from null to its default, 512.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key grid.cellSize was corrected from null to its default, 32.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key grid.roadWidth was corrected from null to its default, 16.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key grid.roadHeight was corrected from null to its default, 70.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key topology was corrected from null to its default, SimpleCommentedConfig:{}.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key topology.edgeConnectProbability was corrected from null to its default, 0.67.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key topology.minNodeDegree was corrected from null to its default, 2.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key topology.nodeActiveProbability was corrected from null to its default, 0.81.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key tunnels was corrected from null to its default, SimpleCommentedConfig:{}.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key tunnels.tunnelTriggerMinPoints was corrected from null to its default, 2.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key tunnels.intersectionNeighborTunnelTrigger was corrected from null to its default, 2.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key tunnels.straightTunnelVariant was corrected from null to its default, highway_straight_tunnel.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key tunnels.intersectionTunnelVariant was corrected from null to its default, highway_intersection_tunnel.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key tunnels.tTunnelVariant was corrected from null to its default, highway_t_tunnel.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key tunnels.cornerTunnelVariant was corrected from null to its default, highway_corner_tunnel.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key tunnels.deadEndTunnelVariant was corrected from null to its default, highway_straight_tunnel_dead_end.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key tunnels.straightReferenceVariant was corrected from null to its default, highway_straight.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key tunnels.intersectionReferenceVariant was corrected from null to its default, highway_intersection.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key supports was corrected from null to its default, SimpleCommentedConfig:{}.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key supports.pillarSize was corrected from null to its default, 2.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key supports.straightEdgeInset was corrected from null to its default, 1.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key supports.straightSupportOffsets was corrected from null to its default, [0, 16].
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key supports.supportAndesiteBlock was corrected from null to its default, minecraft:andesite.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key supports.supportPolishedAndesiteBlock was corrected from null to its default, minecraft:polished_andesite.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key supports.supportUnderwaterBlock was corrected from null to its default, minecraft:tuff.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key supports.supportWallBlock was corrected from null to its default, minecraft:andesite_wall.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key supports.supportPolishedWeight was corrected from null to its default, 3.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key supports.supportTotalWeight was corrected from null to its default, 4.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key supports.supportWallWeight was corrected from null to its default, 1.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key supports.supportWallTotalWeight was corrected from null to its default, 20.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key variants was corrected from null to its default, SimpleCommentedConfig:{}.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key variants.straightVariants was corrected from null to its default, [highway_straight:100, highway_straight_01:1, highway_straight_02:1].
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key variants.deadEndVariants was corrected from null to its default, [highway_straight_dead_end:1].
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key variants.intersectionVariants was corrected from null to its default, [highway_intersection:1].
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key variants.tVariants was corrected from null to its default, [highway_t:1].
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key variants.cornerVariants was corrected from null to its default, [highway_corner:1].
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biomes was corrected from null to its default, SimpleCommentedConfig:{}.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biomes.excludedBiomes was corrected from null to its default, [].
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key structures was corrected from null to its default, SimpleCommentedConfig:{}.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key structures.avoidStructures was corrected from null to its default, true.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key structures.structureAvoidMargin was corrected from null to its default, 4.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key structures.structureCheckBelow was corrected from null to its default, 16.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key structures.structureCheckAbove was corrected from null to its default, 20.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key structures.checkedStructureSteps was corrected from null to its default, [surface_structures].
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key structures.ignoredStructures was corrected from null to its default, [].
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key palette was corrected from null to its default, SimpleCommentedConfig:{}.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key palette.blockReplacements was corrected from null to its default, [].
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file /home/runner/work/Fog-survival1337/Fog-survival1337/srv/config/livingwind-common.toml is not correct. Correcting
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key wind was corrected from null to its default, SimpleCommentedConfig:{}.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key wind.minimumBaseStrength was corrected from null to its default, 0.04.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key wind.maximumBaseStrength was corrected from null to its default, 0.48.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key wind.maximumEffectiveStrength was corrected from null to its default, 1.6.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key wind.globalStrengthMultiplier was corrected from null to its default, 1.3.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key weather was corrected from null to its default, SimpleCommentedConfig:{}.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key weather.rainStrengthBonus was corrected from null to its default, 0.24.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key weather.thunderStrengthBonus was corrected from null to its default, 0.44.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key weather.useStrengthRanges was corrected from null to its default, false.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key weather.clearMinimumStrength was corrected from null to its default, 0.05.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key weather.clearMaximumStrength was corrected from null to its default, 0.4.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key weather.rainMinimumStrength was corrected from null to its default, 0.3.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key weather.rainMaximumStrength was corrected from null to its default, 0.85.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key weather.thunderMinimumStrength was corrected from null to its default, 0.65.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key weather.thunderMaximumStrength was corrected from null to its default, 1.35.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key weather.strengthFluctuation was corrected from null to its default, 1.0.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key weather.preStormFrontChance was corrected from null to its default, 0.58.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key weather.preStormLeadTicks was corrected from null to its default, 2400.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key events was corrected from null to its default, SimpleCommentedConfig:{}.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key events.calmDayChance was corrected from null to its default, 0.09.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key events.introGracePeriodDays was corrected from null to its default, 3.0.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key events.breezyDaysEnabled was corrected from null to its default, true.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key events.breezyDayChance was corrected from null to its default, 0.26.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key events.windyPeriodChance was corrected from null to its default, 0.55.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key events.windyPeriodMinTicks was corrected from null to its default, 3000.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key events.windyPeriodMaxTicks was corrected from null to its default, 7200.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key events.gustClustersEnabled was corrected from null to its default, true.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key events.gustClusterChanceMultiplier was corrected from null to its default, 1.0.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key altitude was corrected from null to its default, SimpleCommentedConfig:{}.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key altitude.enabled was corrected from null to its default, true.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key altitude.minimumY was corrected from null to its default, 64.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key altitude.maximumY was corrected from null to its default, 192.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key altitude.minimumMultiplier was corrected from null to its default, 1.0.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key altitude.maximumMultiplier was corrected from null to its default, 1.35.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key dimensions was corrected from null to its default, SimpleCommentedConfig:{}.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key dimensions.netherWindMode was corrected from null to its default, REDUCED_GUSTY.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key dimensions.endWindMode was corrected from null to its default, DISABLED.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key dimensions.dimensionBlacklist was corrected from null to its default, [].
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key dimensions.dimensionModes was corrected from null to its default, [].
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key dimensions.defaultDimensionMode was corrected from null to its default, NORMAL.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key seasonalCompatibility was corrected from null to its default, SimpleCommentedConfig:{}.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key seasonalCompatibility.seasonalWindEnabled was corrected from null to its default, true.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key seasonalCompatibility.seasonalWindIntensity was corrected from null to its default, 1.0.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gliderWind was corrected from null to its default, SimpleCommentedConfig:{}.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gliderWind.enabled was corrected from null to its default, true.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gliderWind.influence was corrected from null to its default, 1.0.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key mekanismWind was corrected from null to its default, SimpleCommentedConfig:{}.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key mekanismWind.enabled was corrected from null to its default, true.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key mekanismWind.influence was corrected from null to its default, 1.0.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key immersiveEngineering was corrected from null to its default, SimpleCommentedConfig:{}.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key immersiveEngineering.windmillEnabled was corrected from null to its default, true.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key immersiveEngineering.windmillInfluence was corrected from null to its default, 1.0.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key immersiveEngineering.enabled was corrected from null to its default, true.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key immersiveEngineering.influence was corrected from null to its default, 1.0.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key immersiveAircraft was corrected from null to its default, SimpleCommentedConfig:{}.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key immersiveAircraft.enabled was corrected from null to its default, true.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key immersiveAircraft.influence was corrected from null to its default, 1.0.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind was corrected from null to its default, SimpleCommentedConfig:{}.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.enabled was corrected from null to its default, false.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.checkShelter was corrected from null to its default, true.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.clearWeatherMultiplier was corrected from null to its default, 1.0.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.rainMultiplier was corrected from null to its default, 1.0.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.thunderMultiplier was corrected from null to its default, 1.0.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.players was corrected from null to its default, true.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.playerGroundedMultiplier was corrected from null to its default, 2.5.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.playerMultiplier was corrected from null to its default, 1.0.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.playerGroundWindThreshold was corrected from null to its default, 0.0.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.playerAirWindThreshold was corrected from null to its default, 0.0.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.playerGroundedWindMode was corrected from null to its default, PUSH.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.mobGroundedWindMode was corrected from null to its default, PUSH.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.mobDirectionalMultiplier was corrected from null to its default, 1.0.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.serverShelterBlockOverrides was corrected from null to its default, [].
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.playerDirectionalWind was corrected from null to its default, false.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.playerDirectionalMultiplier was corrected from null to its default, 1.0.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.mobs was corrected from null to its default, true.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.mobGroundedMultiplier was corrected from null to its default, 2.5.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.mobMultiplier was corrected from null to its default, 1.0.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.projectiles was corrected from null to its default, true.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.projectileMultiplier was corrected from null to its default, 1.0.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.entityBlacklist was corrected from null to its default, [].
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.entityBlacklistExceptions was corrected from null to its default, [].
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.entityMultipliers was corrected from null to its default, [].
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.projectileBlacklist was corrected from null to its default, [].
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.projectileBlacklistExceptions was corrected from null to its default, [].
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.boats was corrected from null to its default, false.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.boatMultiplier was corrected from null to its default, 1.0.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.droppedItems was corrected from null to its default, false.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.droppedItemMultiplier was corrected from null to its default, 1.0.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key createWindmills was corrected from null to its default, SimpleCommentedConfig:{}.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key createWindmills.enabled was corrected from null to its default, true.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key createWindmills.minimumMultiplier was corrected from null to its default, 0.05.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key createWindmills.maximumMultiplier was corrected from null to its default, 2.5.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key createWindmills.rpmStep was corrected from null to its default, 1.0.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key createWindmills.minimumRpmChange was corrected from null to its default, 1.0.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key createWindmills.maximumChangePerUpdate was corrected from null to its default, 6.0.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key createWindmills.updateTicks was corrected from null to its default, 40.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key valkyrienSkies was corrected from null to its default, SimpleCommentedConfig:{}.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key valkyrienSkies.enabled was corrected from null to its default, true.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key valkyrienSkies.speedScale was corrected from null to its default, 5.0.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key valkyrienSkies.maxSpeed was corrected from null to its default, 12.0.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key valkyrienSkies.updateTicks was corrected from null to its default, 5.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key valkyrienSkies.allowAlongsideWeather2 was corrected from null to its default, false.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key valkyrienSails was corrected from null to its default, SimpleCommentedConfig:{}.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key valkyrienSails.enabled was corrected from null to its default, true.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key valkyrienSails.windMultiplier was corrected from null to its default, 1.0.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key smallShips was corrected from null to its default, SimpleCommentedConfig:{}.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key smallShips.enabled was corrected from null to its default, true.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key alekiShips was corrected from null to its default, SimpleCommentedConfig:{}.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key alekiShips.enabled was corrected from null to its default, true.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key alekiShips.strengthScale was corrected from null to its default, 0.2.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key treasureBalloons was corrected from null to its default, SimpleCommentedConfig:{}.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key treasureBalloons.enabled was corrected from null to its default, true.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key treasureBalloons.windMultiplier was corrected from null to its default, 1.0.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key delightOfFlight was corrected from null to its default, SimpleCommentedConfig:{}.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key delightOfFlight.enabled was corrected from null to its default, true.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key delightOfFlight.windMultiplier was corrected from null to its default, 1.0.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key tumbleweed was corrected from null to its default, SimpleCommentedConfig:{}.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key tumbleweed.enabled was corrected from null to its default, true.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key tumbleweed.windMultiplier was corrected from null to its default, 1.0.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key superbWarfare was corrected from null to its default, SimpleCommentedConfig:{}.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key superbWarfare.enabled was corrected from null to its default, true.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key superbWarfare.windMultiplier was corrected from null to its default, 1.0.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key network was corrected from null to its default, SimpleCommentedConfig:{}.
+[11:58:40] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key network.syncIntervalTicks was corrected from null to its default, 40.
+[11:58:41] [modloading-worker-0/INFO] [me.st.kr.mo.sh.Krypton/]: Compression will use libdeflate (Linux x86_64), encryption will use OpenSSL 3.0.x (Linux x86_64)
+[11:58:41] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mcwwindows] Starting version check at https://raw.githubusercontent.com/sketchmacaw/macawsmods/master/window.json
+[11:58:41] [Thread-0/INFO] [ModernFix/]: Please use /mfsrc to reload any changed mod config files
+[11:58:41] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mcwwindows] Found status: UP_TO_DATE Current: 2.4.2 Target: null
+[11:58:41] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [journeymap] Starting version check at https://forge.curseupdate.com/32274/journeymap
+[11:58:41] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [journeymap] Found status: AHEAD Current: 5.10.3 Target: null
+[11:58:41] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mcwstairs] Starting version check at https://raw.githubusercontent.com/sketchmacaw/macawsmods/master/stairs.json
+[11:58:41] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mcwstairs] Found status: UP_TO_DATE Current: 1.0.2 Target: null
+[11:58:41] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mcwdoors] Starting version check at https://raw.githubusercontent.com/sketchmacaw/macawsmods/master/doors.json
+[11:58:41] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mcwdoors] Found status: AHEAD Current: 1.1.5 Target: null
+[11:58:41] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
+[11:58:41] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [forge] Found status: OUTDATED Current: 47.4.0 Target: 47.4.28
+[11:58:41] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [inventoryhud] Starting version check at https://raw.githubusercontent.com/DmitryLovin/pluginUpdate/master/invupdate.json
+[11:58:41] [main/INFO] [journeymap/]: Initializing Packet Registries
+[11:58:41] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [inventoryhud] Found status: UP_TO_DATE Current: 3.4.26 Target: null
+[11:58:41] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mcwfurnitures] Starting version check at https://raw.githubusercontent.com/sketchmacaw/macawsmods/master/furniture.json
+[11:58:41] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mcwfurnitures] Found status: UP_TO_DATE Current: 3.4.1 Target: null
+[11:58:41] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:shoot_cool_down for minecraft:living_entity
+[11:58:41] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:melee_cool_down for minecraft:living_entity
+[11:58:41] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:reload_state for minecraft:living_entity
+[11:58:41] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:aiming_progress for minecraft:living_entity
+[11:58:41] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:draw_cool_down for minecraft:living_entity
+[11:58:41] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:is_aiming for minecraft:living_entity
+[11:58:41] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:sprint_time for minecraft:living_entity
+[11:58:41] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:is_bolting for minecraft:living_entity
+[11:58:41] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:throwable_using for minecraft:living_entity
+[11:58:41] [main/INFO] [burnt/]: [Burnt] Burn blocker registered (1 active).
+[11:58:41] [main/INFO] [Moonlight/]: Initialized color sets in 37ms
+[11:58:41] [main/INFO] [terrablender/]: Registered region minecraft:overworld to index 0 for type OVERWORLD
+[11:58:41] [main/INFO] [terrablender/]: Registered region minecraft:nether to index 0 for type NETHER
+[11:58:41] [main/INFO] [terrablender/]: Registered region biomesoplenty:overworld_primary to index 1 for type OVERWORLD
+[11:58:41] [main/INFO] [terrablender/]: Registered region biomesoplenty:overworld_secondary to index 2 for type OVERWORLD
+[11:58:41] [main/INFO] [terrablender/]: Registered region biomesoplenty:overworld_rare to index 3 for type OVERWORLD
+[11:58:41] [main/INFO] [terrablender/]: Registered region biomesoplenty:nether_common to index 1 for type NETHER
+[11:58:41] [main/INFO] [terrablender/]: Registered region biomesoplenty:nether_rare to index 2 for type NETHER
+[11:58:41] [main/INFO] [Framework/SYNCED_ENTITY_DATA]: Registered synced data key refurbished_furniture:lock_yaw for refurbished_furniture:seat
+[11:58:42] [modloading-worker-0/INFO] [we.Weather/]: Got IMC []
+[11:58:42] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at snownee.kiwi.customization.compat.jade.JadeCompat
+[11:58:42] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at com.dooji.underlay.client.jade.UnderlayJadePlugin
+[11:58:42] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at snownee.jade.addon.vanilla.VanillaPlugin
+[11:58:42] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at snownee.jade.addon.universal.UniversalPlugin
+[11:58:42] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at snownee.jade.addon.core.CorePlugin
+[11:58:42] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at xfacthd.framedblocks.common.compat.jade.FramedJadePlugin
+[11:58:42] [main/INFO] [citadel/]: adding citadel surface rules via terrablender...
+[11:58:42] [main/INFO] [citadel/]: Added 0 vanilla biome surface rule types via terrablender
+[11:58:42] [main/INFO] [citadel/]: Added 0 modded biome surface rule types via terrablender
+[11:58:43] [main/INFO] [mojang/YggdrasilAuthenticationService]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[11:58:43] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/home/runner/work/Fog-survival1337/Fog-survival1337/srv/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23219!/assets/.mcassetsroot' uses unexpected schema
+[11:58:43] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/home/runner/work/Fog-survival1337/Fog-survival1337/srv/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23219!/data/.mcassetsroot' uses unexpected schema
+[11:58:43] [main/INFO] [co.si.cr.Create/]: Created 436 recipes which will be injected into the game
+[11:58:43] [main/INFO] [co.si.cr.Create/]: Created 31 tags which will be injected into the game
+[11:58:43] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file /home/runner/work/Fog-survival1337/Fog-survival1337/srv/tacz/tacz-pre.toml is not correct. Correcting
+[11:58:43] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gunpack was corrected from null to its default, SimpleCommentedConfig:{}.
+[11:58:43] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gunpack.DefaultPackDebug was corrected from null to its default, false.
+[11:58:43] [main/INFO] [tacz/]: Exporting resource pack /assets/tacz/custom/tacz_default_gun to /home/runner/work/Fog-survival1337/Fog-survival1337/srv/tacz/tacz_default_gun
+[11:58:43] [main/INFO] [tacz/GunPackFinder]: Start scanning for gun packs in /home/runner/work/Fog-survival1337/Fog-survival1337/srv/tacz
+[11:58:43] [main/INFO] [tacz/GunPackFinder]: - tacz_default_gun, Main namespace: tacz
+[11:58:43] [main/INFO] [tacz/GunPackFinder]: Found 1 possible gunpack(s) and added them to resource set.
+[11:58:43] [main/INFO] [minecraft/MinecraftServer]: Found new data pack Immersive Weathering Generated Pack, loading it automatically
+[11:58:43] [main/INFO] [minecraft/MinecraftServer]: Found new data pack burnt_compat, loading it automatically
+[11:58:43] [main/INFO] [minecraft/MinecraftServer]: Found new data pack burnt_global/Burnt Block Mappings 1.20.1, loading it automatically
+[11:58:43] [main/INFO] [minecraft/MinecraftServer]: Found new data pack create:dynamic_data, loading it automatically
+[11:58:43] [main/INFO] [minecraft/MinecraftServer]: Found new data pack tacz_resources, loading it automatically
+[11:58:43] [main/INFO] [Moonlight/]: Starting runtime resource generation for pack type SERVER_DATA with generators from mods [immersive_weathering]: [com.ordana.immersive_weathering.dynamicpack.ServerDynamicResourcesHandler@5b12eb75]
+[11:58:43] [main/INFO] [Moonlight/]: Generating runtime assets for pack Immersive Weathering Generated Pack (immersive_weathering)
+[11:58:43] [main/INFO] [co.or.im.ImmersiveWeathering/]: Generated runtime SERVER_DATA for pack Immersive Weathering Generated Pack (immersive_weathering) in: 58 ms (multithreaded)
+[11:58:43] [main/INFO] [Moonlight/]: Finished runtime resources generation for 1 packs in a total of 58 ms
+[11:58:45] [main/INFO] [co.gi.al.al.AlexsMobs/]: Adding datapack listener capsid_recipes
+[11:58:45] [Worker-Main-1/ERROR] [minecraft/TagLoader]: Couldn't load tag minecraft:enchantable/durability as it is missing following references: the_knocker:knife (from the_knocker-1.5.2-forge-1.20.1.jar)
+[11:58:45] [Worker-Main-2/ERROR] [minecraft/TagLoader]: Couldn't load tag livingwind:grass_emitters as it is missing following references: minecraft:short_grass (from LivingWind-Forge-1.20.1-v1.4.2.jar)
+[11:58:46] [main/INFO] [minecraft/RecipeManager]: Loaded 36 recipes
+[11:58:46] [main/INFO] [minecraft/AdvancementList]: Loaded 4793 advancements
+[11:58:46] [main/WARN] [burnt/]: [Burnt] burn_mapping 'burnt:example': unknown source block 'examplemod:example_log' - skipping
+[11:58:46] [main/WARN] [burnt/]: [Burnt] burn_mapping 'burnt:example': unknown source block 'examplemod:example_wood' - skipping
+[11:58:46] [main/WARN] [burnt/]: [Burnt] burn_mapping 'burnt:tfc': unknown source block 'tfc:thatch' - skipping
+[11:58:46] [main/WARN] [burnt/]: [Burnt] burn_mapping 'burnt:tfc': unknown source block 'tfc:thatch_bed' - skipping
+[11:58:46] [main/WARN] [burnt/]: [Burnt] burn_mapping 'burnt:overrides': unknown source block 'yourmod:some_block' - skipping
+[11:58:46] [main/WARN] [burnt/]: [Burnt] burn_mapping 'burnt:overrides': unknown source block 'yourmod:some_other_block' - skipping
+[11:58:46] [main/INFO] [burnt/]: [Burnt] Loaded 2 burn mapping(s) from datapacks.
+[11:58:46] [main/INFO] [co.or.im.ImmersiveWeathering/]: Loaded 78 block growths configurations
+[11:58:46] [main/INFO] [co.or.im.ImmersiveWeathering/]: Loaded 14 liquid generators configurations
+[11:58:47] [Server thread/INFO] [minecraft/DedicatedServer]: Starting minecraft server version 1.20.1
+[11:58:47] [Server thread/INFO] [minecraft/DedicatedServer]: Loading properties
+[11:58:47] [Server thread/INFO] [minecraft/DedicatedServer]: Default game type: SURVIVAL
+[11:58:47] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
+[11:58:47] [Server thread/INFO] [minecraft/DedicatedServer]: Starting Minecraft server on *:25565
+[11:58:47] [Server thread/INFO] [minecraft/ServerConnectionListener]: Using epoll channel type
+[11:58:47] [Server thread/WARN] [minecraft/DedicatedServer]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[11:58:47] [Server thread/WARN] [minecraft/DedicatedServer]: The server will make no attempt to authenticate usernames. Beware.
+[11:58:47] [Server thread/WARN] [minecraft/DedicatedServer]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[11:58:47] [Server thread/WARN] [minecraft/DedicatedServer]: To change this, set "online-mode" to "true" in the server.properties file.
+[11:58:47] [Server thread/INFO] [journeymap/]: Loading JourneyMap Forge Configs
+[11:58:47] [Server thread/INFO] [Framework/]: Loading server configs...
+[11:58:47] [Server thread/INFO] [terrablender/]: Initialized TerraBlender biomes for level stem minecraft:the_nether
+[11:58:47] [Server thread/INFO] [terrablender/]: Initialized TerraBlender biomes for level stem minecraft:overworld
+[11:58:47] [Server thread/INFO] [minecraft/DedicatedServer]: Preparing level "world"
+[11:58:58] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
+[11:58:59] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:58:59] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:58:59] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:59:00] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:59:00] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 1%
+[11:59:01] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 1%
+[11:59:01] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 2%
+[11:59:02] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 3%
+[11:59:02] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 3%
+[11:59:03] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 4%
+[11:59:03] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 5%
+[11:59:04] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 6%
+[11:59:04] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 7%
+[11:59:05] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 9%
+[11:59:05] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 10%
+[11:59:06] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 11%
+[11:59:07] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 12%
+[11:59:07] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 12%
+[11:59:07] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 13%
+[11:59:08] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[11:59:08] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 16%
+[11:59:09] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 18%
+[11:59:09] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 21%
+[11:59:10] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 22%
+[11:59:10] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 24%
+[11:59:11] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 26%
+[11:59:11] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 27%
+[11:59:12] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 30%
+[11:59:12] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 31%
+[11:59:13] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 33%
+[11:59:13] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 34%
+[11:59:14] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 37%
+[11:59:14] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 38%
+[11:59:15] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 41%
+[11:59:15] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 43%
+[11:59:16] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 44%
+[11:59:16] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 46%
+[11:59:17] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 48%
+[11:59:17] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 51%
+[11:59:18] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 53%
+[11:59:18] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 54%
+[11:59:19] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 56%
+[11:59:19] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 58%
+[11:59:20] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 60%
+[11:59:20] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 63%
+[11:59:21] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 66%
+[11:59:21] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 68%
+[11:59:22] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 69%
+[11:59:22] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 71%
+[11:59:23] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 73%
