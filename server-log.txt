@@ -1,7 +1,4 @@
 [17:50:13] [Server thread/INFO] [underlay/]: No existing overlay save file found
-[17:50:13] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:the_vault
-[17:50:13] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:catacombs
-[17:50:13] [Server thread/INFO] [underlay/]: No existing overlay save file found
 [17:50:13] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:catacombs
 [17:50:13] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:brickways
 [17:50:13] [Server thread/INFO] [underlay/]: No existing overlay save file found
@@ -348,3 +345,6 @@
 [18:50:59] [Server thread/INFO] [minecraft/PlayerList]: illkob[/127.0.0.1:33324] logged in with entity id 6734 at (443.9372386502208, 69.0, 16.30000001192093)
 [18:50:59] [Server thread/INFO] [minecraft/MinecraftServer]: illkob joined the game
 [18:50:59] [Server thread/INFO] [Jade/]: Syncing config to illkob (3af298a5-adc6-3c7b-9e33-85fca7bfd479)
+[18:51:37] [Server thread/INFO] [minecraft/PlayerList]: TWIX_EXTRATOP[/127.0.0.1:45076] logged in with entity id 6951 at (392.68524663394334, 72.0, 231.44121703326252)
+[18:51:37] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP joined the game
+[18:51:37] [Server thread/INFO] [Jade/]: Syncing config to TWIX_EXTRATOP (173072de-cda8-33d1-9173-1d7b95d87ae2)
