@@ -1,18 +1,3 @@
-[17:49:38] [main/INFO] [minecraft/RecipeManager]: Loaded 36 recipes
-[17:49:38] [main/INFO] [minecraft/AdvancementList]: Loaded 4793 advancements
-[17:49:39] [main/WARN] [burnt/]: [Burnt] burn_mapping 'burnt:example': unknown source block 'examplemod:example_log' - skipping
-[17:49:39] [main/WARN] [burnt/]: [Burnt] burn_mapping 'burnt:example': unknown source block 'examplemod:example_wood' - skipping
-[17:49:39] [main/WARN] [burnt/]: [Burnt] burn_mapping 'burnt:tfc': unknown source block 'tfc:thatch' - skipping
-[17:49:39] [main/WARN] [burnt/]: [Burnt] burn_mapping 'burnt:tfc': unknown source block 'tfc:thatch_bed' - skipping
-[17:49:39] [main/WARN] [burnt/]: [Burnt] burn_mapping 'burnt:overrides': unknown source block 'yourmod:some_block' - skipping
-[17:49:39] [main/WARN] [burnt/]: [Burnt] burn_mapping 'burnt:overrides': unknown source block 'yourmod:some_other_block' - skipping
-[17:49:39] [main/INFO] [burnt/]: [Burnt] Loaded 2 burn mapping(s) from datapacks.
-[17:49:39] [main/INFO] [co.or.im.ImmersiveWeathering/]: Loaded 78 block growths configurations
-[17:49:39] [main/INFO] [co.or.im.ImmersiveWeathering/]: Loaded 14 liquid generators configurations
-[17:49:39] [Server thread/INFO] [minecraft/DedicatedServer]: Starting minecraft server version 1.20.1
-[17:49:39] [Server thread/INFO] [minecraft/DedicatedServer]: Loading properties
-[17:49:39] [Server thread/INFO] [minecraft/DedicatedServer]: Default game type: SURVIVAL
-[17:49:39] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
 [17:49:39] [Server thread/INFO] [minecraft/DedicatedServer]: Starting Minecraft server on *:25565
 [17:49:39] [Server thread/INFO] [minecraft/ServerConnectionListener]: Using epoll channel type
 [17:49:39] [Server thread/WARN] [minecraft/DedicatedServer]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
@@ -348,3 +333,18 @@
 [17:52:57] [Server thread/INFO] [minecraft/MinecraftServer]: [TWIX_EXTRATOP: Gamerule playersSleepingPercentage is now set to: 1]
 [17:53:23] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP has reached the goal [Feeling Watched]
 [17:53:23] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP has made the advancement [Stone Age]
+[17:53:52] [Worker-Main-3/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [-8, 0], pos: BlockPos{x=-128, y=72, z=9}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
+[17:53:52] [Worker-Main-3/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [-8, 1], pos: BlockPos{x=-128, y=72, z=22}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
+[17:53:56] [Worker-Main-3/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [-10, 0], pos: BlockPos{x=-160, y=72, z=9}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
+[17:53:56] [Worker-Main-3/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [-10, 1], pos: BlockPos{x=-160, y=72, z=22}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
+[17:54:01] [Worker-Main-3/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [-12, 0], pos: BlockPos{x=-192, y=72, z=9}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
+[17:54:01] [Worker-Main-3/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [-12, 1], pos: BlockPos{x=-192, y=72, z=22}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
+[17:54:06] [Worker-Main-3/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [-14, 0], pos: BlockPos{x=-224, y=72, z=9}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
+[17:54:06] [Worker-Main-3/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [-14, 1], pos: BlockPos{x=-224, y=72, z=22}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
+[17:54:10] [Worker-Main-3/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [-16, 0], pos: BlockPos{x=-256, y=72, z=9}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
+[17:54:10] [Worker-Main-3/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [-16, 1], pos: BlockPos{x=-256, y=72, z=22}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
+[17:54:14] [Worker-Main-2/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [-18, 0], pos: BlockPos{x=-288, y=72, z=9}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
+[17:54:14] [Worker-Main-2/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [-18, 1], pos: BlockPos{x=-288, y=72, z=22}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
+[17:54:19] [Worker-Main-3/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [-20, 0], pos: BlockPos{x=-320, y=72, z=9}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
+[17:54:19] [Worker-Main-3/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [-20, 1], pos: BlockPos{x=-320, y=72, z=22}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
+[17:54:22] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP was slain by Man From The Fog
