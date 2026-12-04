@@ -1,54 +1,3 @@
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~lapis_labyrinth (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~lapis_labyrinth.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~lapis_labyrinth (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~lapis_labyrinth.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~sarcophagus (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~sarcophagus.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~sarcophagus (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~sarcophagus.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~remembrance (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~remembrance.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~remembrance (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~remembrance.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~endless_library (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~endless_library.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~endless_library (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~endless_library.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~endless_house (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~endless_house.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~endless_house (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~endless_house.config
-[17:50:13] [Server thread/INFO] [underlay/]: Loading overlays for world: minecraft:overworld
-[17:50:13] [Server thread/INFO] [underlay/]: No existing overlay save file found
-[17:50:13] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension minecraft:overworld
-[17:50:13] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:pipes
-[17:50:13] [Server thread/INFO] [underlay/]: No existing overlay save file found
-[17:50:13] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:pipes
-[17:50:13] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:fools_paradise
-[17:50:13] [Server thread/INFO] [underlay/]: No existing overlay save file found
-[17:50:13] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:fools_paradise
-[17:50:13] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:no_mans_land
-[17:50:13] [Server thread/INFO] [underlay/]: No existing overlay save file found
-[17:50:13] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:no_mans_land
-[17:50:13] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:entrails
-[17:50:13] [Server thread/INFO] [underlay/]: No existing overlay save file found
-[17:50:13] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:entrails
-[17:50:13] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:acceptance
-[17:50:13] [Server thread/INFO] [underlay/]: No existing overlay save file found
-[17:50:13] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:acceptance
-[17:50:13] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:dreamworld
-[17:50:13] [Server thread/INFO] [underlay/]: No existing overlay save file found
-[17:50:13] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:dreamworld
-[17:50:13] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:answer_dimension
-[17:50:13] [Server thread/INFO] [underlay/]: No existing overlay save file found
-[17:50:13] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:answer_dimension
-[17:50:13] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:shattered_dreams
-[17:50:13] [Server thread/INFO] [underlay/]: No existing overlay save file found
-[17:50:13] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:shattered_dreams
-[17:50:13] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:wonderland
-[17:50:13] [Server thread/INFO] [underlay/]: No existing overlay save file found
-[17:50:13] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:wonderland
-[17:50:13] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:bridges
-[17:50:13] [Server thread/INFO] [underlay/]: No existing overlay save file found
-[17:50:13] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:bridges
-[17:50:13] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:skyways
-[17:50:13] [Server thread/INFO] [underlay/]: No existing overlay save file found
-[17:50:13] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:skyways
-[17:50:13] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:dream_6
-[17:50:13] [Server thread/INFO] [underlay/]: No existing overlay save file found
-[17:50:13] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:dream_6
-[17:50:13] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:inconsistency
-[17:50:13] [Server thread/INFO] [underlay/]: No existing overlay save file found
 [17:50:13] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:inconsistency
 [17:50:13] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:winter_wonderland
 [17:50:13] [Server thread/INFO] [underlay/]: No existing overlay save file found
@@ -348,3 +297,54 @@
 [18:24:45] [Server thread/INFO] [minecraft/MinecraftServer]: illkob left the game
 [18:24:52] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: TWIX_EXTRATOP lost connection: Disconnected
 [18:24:52] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP left the game
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (pipes): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (fools_paradise): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (no_mans_land): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (entrails): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (acceptance): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (dreamworld): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (answer_dimension): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (shattered_dreams): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (wonderland): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (bridges): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (skyways): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (dream_6): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (inconsistency): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (winter_wonderland): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (abyss): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (reservoir): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (snowy_bridges): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (maze): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (repetition): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (endless_field): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_slip): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (false_wonderland): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (bedrock_hallways): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (sequence): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (endless_forest): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (torture): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (what_once_was): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (tunnels): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (hellways): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (jungle_warehouse): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (chasms): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (corners): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (depths): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (dlrowmaerd): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_vault): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (catacombs): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (brickways): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (accountability): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (compliance): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (lapis_labyrinth): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (sarcophagus): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (remembrance): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (endless_library): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (endless_house): All chunks are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[18:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
+[manager] World saved to repository
