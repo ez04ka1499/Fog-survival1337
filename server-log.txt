@@ -1,311 +1,3 @@
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:32] [main/INFO] [burnt_additions/]: Registering Burnt Additions worldgen features...
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file /home/runner/work/Fog-survival1337/Fog-survival1337/srv/config/just_highways-common.toml is not correct. Correcting
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key grid was corrected from null to its default, SimpleCommentedConfig:{}.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key grid.gridSpacing was corrected from null to its default, 512.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key grid.cellSize was corrected from null to its default, 32.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key grid.roadWidth was corrected from null to its default, 16.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key grid.roadHeight was corrected from null to its default, 70.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key topology was corrected from null to its default, SimpleCommentedConfig:{}.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key topology.edgeConnectProbability was corrected from null to its default, 0.67.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key topology.minNodeDegree was corrected from null to its default, 2.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key topology.nodeActiveProbability was corrected from null to its default, 0.81.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key tunnels was corrected from null to its default, SimpleCommentedConfig:{}.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key tunnels.tunnelTriggerMinPoints was corrected from null to its default, 2.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key tunnels.intersectionNeighborTunnelTrigger was corrected from null to its default, 2.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key tunnels.straightTunnelVariant was corrected from null to its default, highway_straight_tunnel.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key tunnels.intersectionTunnelVariant was corrected from null to its default, highway_intersection_tunnel.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key tunnels.tTunnelVariant was corrected from null to its default, highway_t_tunnel.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key tunnels.cornerTunnelVariant was corrected from null to its default, highway_corner_tunnel.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key tunnels.deadEndTunnelVariant was corrected from null to its default, highway_straight_tunnel_dead_end.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key tunnels.straightReferenceVariant was corrected from null to its default, highway_straight.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key tunnels.intersectionReferenceVariant was corrected from null to its default, highway_intersection.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key supports was corrected from null to its default, SimpleCommentedConfig:{}.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key supports.pillarSize was corrected from null to its default, 2.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key supports.straightEdgeInset was corrected from null to its default, 1.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key supports.straightSupportOffsets was corrected from null to its default, [0, 16].
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key supports.supportAndesiteBlock was corrected from null to its default, minecraft:andesite.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key supports.supportPolishedAndesiteBlock was corrected from null to its default, minecraft:polished_andesite.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key supports.supportUnderwaterBlock was corrected from null to its default, minecraft:tuff.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key supports.supportWallBlock was corrected from null to its default, minecraft:andesite_wall.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key supports.supportPolishedWeight was corrected from null to its default, 3.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key supports.supportTotalWeight was corrected from null to its default, 4.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key supports.supportWallWeight was corrected from null to its default, 1.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key supports.supportWallTotalWeight was corrected from null to its default, 20.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key variants was corrected from null to its default, SimpleCommentedConfig:{}.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key variants.straightVariants was corrected from null to its default, [highway_straight:100, highway_straight_01:1, highway_straight_02:1].
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key variants.deadEndVariants was corrected from null to its default, [highway_straight_dead_end:1].
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key variants.intersectionVariants was corrected from null to its default, [highway_intersection:1].
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key variants.tVariants was corrected from null to its default, [highway_t:1].
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key variants.cornerVariants was corrected from null to its default, [highway_corner:1].
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biomes was corrected from null to its default, SimpleCommentedConfig:{}.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biomes.excludedBiomes was corrected from null to its default, [].
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key structures was corrected from null to its default, SimpleCommentedConfig:{}.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key structures.avoidStructures was corrected from null to its default, true.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key structures.structureAvoidMargin was corrected from null to its default, 4.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key structures.structureCheckBelow was corrected from null to its default, 16.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key structures.structureCheckAbove was corrected from null to its default, 20.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key structures.checkedStructureSteps was corrected from null to its default, [surface_structures].
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key structures.ignoredStructures was corrected from null to its default, [].
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key palette was corrected from null to its default, SimpleCommentedConfig:{}.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key palette.blockReplacements was corrected from null to its default, [].
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file /home/runner/work/Fog-survival1337/Fog-survival1337/srv/config/livingwind-common.toml is not correct. Correcting
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key wind was corrected from null to its default, SimpleCommentedConfig:{}.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key wind.minimumBaseStrength was corrected from null to its default, 0.04.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key wind.maximumBaseStrength was corrected from null to its default, 0.48.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key wind.maximumEffectiveStrength was corrected from null to its default, 1.6.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key wind.globalStrengthMultiplier was corrected from null to its default, 1.3.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key weather was corrected from null to its default, SimpleCommentedConfig:{}.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key weather.rainStrengthBonus was corrected from null to its default, 0.24.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key weather.thunderStrengthBonus was corrected from null to its default, 0.44.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key weather.useStrengthRanges was corrected from null to its default, false.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key weather.clearMinimumStrength was corrected from null to its default, 0.05.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key weather.clearMaximumStrength was corrected from null to its default, 0.4.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key weather.rainMinimumStrength was corrected from null to its default, 0.3.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key weather.rainMaximumStrength was corrected from null to its default, 0.85.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key weather.thunderMinimumStrength was corrected from null to its default, 0.65.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key weather.thunderMaximumStrength was corrected from null to its default, 1.35.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key weather.strengthFluctuation was corrected from null to its default, 1.0.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key weather.preStormFrontChance was corrected from null to its default, 0.58.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key weather.preStormLeadTicks was corrected from null to its default, 2400.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key events was corrected from null to its default, SimpleCommentedConfig:{}.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key events.calmDayChance was corrected from null to its default, 0.09.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key events.introGracePeriodDays was corrected from null to its default, 3.0.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key events.breezyDaysEnabled was corrected from null to its default, true.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key events.breezyDayChance was corrected from null to its default, 0.26.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key events.windyPeriodChance was corrected from null to its default, 0.55.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key events.windyPeriodMinTicks was corrected from null to its default, 3000.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key events.windyPeriodMaxTicks was corrected from null to its default, 7200.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key events.gustClustersEnabled was corrected from null to its default, true.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key events.gustClusterChanceMultiplier was corrected from null to its default, 1.0.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key altitude was corrected from null to its default, SimpleCommentedConfig:{}.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key altitude.enabled was corrected from null to its default, true.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key altitude.minimumY was corrected from null to its default, 64.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key altitude.maximumY was corrected from null to its default, 192.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key altitude.minimumMultiplier was corrected from null to its default, 1.0.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key altitude.maximumMultiplier was corrected from null to its default, 1.35.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key dimensions was corrected from null to its default, SimpleCommentedConfig:{}.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key dimensions.netherWindMode was corrected from null to its default, REDUCED_GUSTY.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key dimensions.endWindMode was corrected from null to its default, DISABLED.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key dimensions.dimensionBlacklist was corrected from null to its default, [].
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key dimensions.dimensionModes was corrected from null to its default, [].
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key dimensions.defaultDimensionMode was corrected from null to its default, NORMAL.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key seasonalCompatibility was corrected from null to its default, SimpleCommentedConfig:{}.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key seasonalCompatibility.seasonalWindEnabled was corrected from null to its default, true.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key seasonalCompatibility.seasonalWindIntensity was corrected from null to its default, 1.0.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gliderWind was corrected from null to its default, SimpleCommentedConfig:{}.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gliderWind.enabled was corrected from null to its default, true.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gliderWind.influence was corrected from null to its default, 1.0.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key mekanismWind was corrected from null to its default, SimpleCommentedConfig:{}.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key mekanismWind.enabled was corrected from null to its default, true.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key mekanismWind.influence was corrected from null to its default, 1.0.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key immersiveEngineering was corrected from null to its default, SimpleCommentedConfig:{}.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key immersiveEngineering.windmillEnabled was corrected from null to its default, true.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key immersiveEngineering.windmillInfluence was corrected from null to its default, 1.0.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key immersiveEngineering.enabled was corrected from null to its default, true.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key immersiveEngineering.influence was corrected from null to its default, 1.0.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key immersiveAircraft was corrected from null to its default, SimpleCommentedConfig:{}.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key immersiveAircraft.enabled was corrected from null to its default, true.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key immersiveAircraft.influence was corrected from null to its default, 1.0.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind was corrected from null to its default, SimpleCommentedConfig:{}.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.enabled was corrected from null to its default, false.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.checkShelter was corrected from null to its default, true.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.clearWeatherMultiplier was corrected from null to its default, 1.0.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.rainMultiplier was corrected from null to its default, 1.0.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.thunderMultiplier was corrected from null to its default, 1.0.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.players was corrected from null to its default, true.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.playerGroundedMultiplier was corrected from null to its default, 2.5.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.playerMultiplier was corrected from null to its default, 1.0.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.playerGroundWindThreshold was corrected from null to its default, 0.0.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.playerAirWindThreshold was corrected from null to its default, 0.0.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.playerGroundedWindMode was corrected from null to its default, PUSH.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.mobGroundedWindMode was corrected from null to its default, PUSH.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.mobDirectionalMultiplier was corrected from null to its default, 1.0.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.serverShelterBlockOverrides was corrected from null to its default, [].
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.playerDirectionalWind was corrected from null to its default, false.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.playerDirectionalMultiplier was corrected from null to its default, 1.0.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.mobs was corrected from null to its default, true.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.mobGroundedMultiplier was corrected from null to its default, 2.5.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.mobMultiplier was corrected from null to its default, 1.0.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.projectiles was corrected from null to its default, true.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.projectileMultiplier was corrected from null to its default, 1.0.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.entityBlacklist was corrected from null to its default, [].
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.entityBlacklistExceptions was corrected from null to its default, [].
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.entityMultipliers was corrected from null to its default, [].
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.projectileBlacklist was corrected from null to its default, [].
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.projectileBlacklistExceptions was corrected from null to its default, [].
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.boats was corrected from null to its default, false.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.boatMultiplier was corrected from null to its default, 1.0.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.droppedItems was corrected from null to its default, false.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key entityWind.droppedItemMultiplier was corrected from null to its default, 1.0.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key createWindmills was corrected from null to its default, SimpleCommentedConfig:{}.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key createWindmills.enabled was corrected from null to its default, true.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key createWindmills.minimumMultiplier was corrected from null to its default, 0.05.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key createWindmills.maximumMultiplier was corrected from null to its default, 2.5.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key createWindmills.rpmStep was corrected from null to its default, 1.0.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key createWindmills.minimumRpmChange was corrected from null to its default, 1.0.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key createWindmills.maximumChangePerUpdate was corrected from null to its default, 6.0.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key createWindmills.updateTicks was corrected from null to its default, 40.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key valkyrienSkies was corrected from null to its default, SimpleCommentedConfig:{}.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key valkyrienSkies.enabled was corrected from null to its default, true.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key valkyrienSkies.speedScale was corrected from null to its default, 5.0.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key valkyrienSkies.maxSpeed was corrected from null to its default, 12.0.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key valkyrienSkies.updateTicks was corrected from null to its default, 5.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key valkyrienSkies.allowAlongsideWeather2 was corrected from null to its default, false.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key valkyrienSails was corrected from null to its default, SimpleCommentedConfig:{}.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key valkyrienSails.enabled was corrected from null to its default, true.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key valkyrienSails.windMultiplier was corrected from null to its default, 1.0.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key smallShips was corrected from null to its default, SimpleCommentedConfig:{}.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key smallShips.enabled was corrected from null to its default, true.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key alekiShips was corrected from null to its default, SimpleCommentedConfig:{}.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key alekiShips.enabled was corrected from null to its default, true.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key alekiShips.strengthScale was corrected from null to its default, 0.2.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key treasureBalloons was corrected from null to its default, SimpleCommentedConfig:{}.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key treasureBalloons.enabled was corrected from null to its default, true.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key treasureBalloons.windMultiplier was corrected from null to its default, 1.0.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key delightOfFlight was corrected from null to its default, SimpleCommentedConfig:{}.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key delightOfFlight.enabled was corrected from null to its default, true.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key delightOfFlight.windMultiplier was corrected from null to its default, 1.0.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key tumbleweed was corrected from null to its default, SimpleCommentedConfig:{}.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key tumbleweed.enabled was corrected from null to its default, true.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key tumbleweed.windMultiplier was corrected from null to its default, 1.0.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key superbWarfare was corrected from null to its default, SimpleCommentedConfig:{}.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key superbWarfare.enabled was corrected from null to its default, true.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key superbWarfare.windMultiplier was corrected from null to its default, 1.0.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key network was corrected from null to its default, SimpleCommentedConfig:{}.
-[17:23:33] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key network.syncIntervalTicks was corrected from null to its default, 40.
-[17:23:33] [modloading-worker-0/INFO] [me.st.kr.mo.sh.Krypton/]: Compression will use libdeflate (Linux x86_64), encryption will use OpenSSL 3.0.x (Linux x86_64)
-[17:23:33] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mcwwindows] Starting version check at https://raw.githubusercontent.com/sketchmacaw/macawsmods/master/window.json
-[17:23:34] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mcwwindows] Found status: UP_TO_DATE Current: 2.4.2 Target: null
-[17:23:34] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [journeymap] Starting version check at https://forge.curseupdate.com/32274/journeymap
-[17:23:34] [Thread-0/INFO] [ModernFix/]: Please use /mfsrc to reload any changed mod config files
-[17:23:34] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [journeymap] Found status: AHEAD Current: 5.10.3 Target: null
-[17:23:34] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mcwstairs] Starting version check at https://raw.githubusercontent.com/sketchmacaw/macawsmods/master/stairs.json
-[17:23:34] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mcwstairs] Found status: UP_TO_DATE Current: 1.0.2 Target: null
-[17:23:34] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mcwdoors] Starting version check at https://raw.githubusercontent.com/sketchmacaw/macawsmods/master/doors.json
-[17:23:34] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mcwdoors] Found status: AHEAD Current: 1.1.5 Target: null
-[17:23:34] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
-[17:23:34] [main/INFO] [journeymap/]: Initializing Packet Registries
-[17:23:34] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:shoot_cool_down for minecraft:living_entity
-[17:23:34] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:melee_cool_down for minecraft:living_entity
-[17:23:34] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:reload_state for minecraft:living_entity
-[17:23:34] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:aiming_progress for minecraft:living_entity
-[17:23:34] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:draw_cool_down for minecraft:living_entity
-[17:23:34] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:is_aiming for minecraft:living_entity
-[17:23:34] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:sprint_time for minecraft:living_entity
-[17:23:34] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:is_bolting for minecraft:living_entity
-[17:23:34] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:throwable_using for minecraft:living_entity
-[17:23:34] [main/INFO] [burnt/]: [Burnt] Burn blocker registered (1 active).
-[17:23:34] [main/INFO] [Moonlight/]: Initialized color sets in 42ms
-[17:23:34] [main/INFO] [terrablender/]: Registered region minecraft:overworld to index 0 for type OVERWORLD
-[17:23:34] [main/INFO] [terrablender/]: Registered region minecraft:nether to index 0 for type NETHER
-[17:23:34] [main/INFO] [terrablender/]: Registered region biomesoplenty:overworld_primary to index 1 for type OVERWORLD
-[17:23:34] [main/INFO] [terrablender/]: Registered region biomesoplenty:overworld_secondary to index 2 for type OVERWORLD
-[17:23:34] [main/INFO] [terrablender/]: Registered region biomesoplenty:overworld_rare to index 3 for type OVERWORLD
-[17:23:34] [main/INFO] [terrablender/]: Registered region biomesoplenty:nether_common to index 1 for type NETHER
-[17:23:34] [main/INFO] [terrablender/]: Registered region biomesoplenty:nether_rare to index 2 for type NETHER
-[17:23:34] [main/INFO] [Framework/SYNCED_ENTITY_DATA]: Registered synced data key refurbished_furniture:lock_yaw for refurbished_furniture:seat
-[17:23:34] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [forge] Found status: OUTDATED Current: 47.4.0 Target: 47.4.28
-[17:23:34] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [inventoryhud] Starting version check at https://raw.githubusercontent.com/DmitryLovin/pluginUpdate/master/invupdate.json
-[17:23:34] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [inventoryhud] Found status: UP_TO_DATE Current: 3.4.26 Target: null
-[17:23:34] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mcwfurnitures] Starting version check at https://raw.githubusercontent.com/sketchmacaw/macawsmods/master/furniture.json
-[17:23:34] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mcwfurnitures] Found status: UP_TO_DATE Current: 3.4.1 Target: null
-[17:23:34] [modloading-worker-0/INFO] [we.Weather/]: Got IMC []
-[17:23:35] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at snownee.kiwi.customization.compat.jade.JadeCompat
-[17:23:35] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at com.dooji.underlay.client.jade.UnderlayJadePlugin
-[17:23:35] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at snownee.jade.addon.vanilla.VanillaPlugin
-[17:23:35] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at snownee.jade.addon.universal.UniversalPlugin
-[17:23:35] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at snownee.jade.addon.core.CorePlugin
-[17:23:35] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at xfacthd.framedblocks.common.compat.jade.FramedJadePlugin
-[17:23:35] [main/INFO] [citadel/]: adding citadel surface rules via terrablender...
-[17:23:35] [main/INFO] [citadel/]: Added 0 vanilla biome surface rule types via terrablender
-[17:23:35] [main/INFO] [citadel/]: Added 0 modded biome surface rule types via terrablender
-[17:23:35] [main/INFO] [mojang/YggdrasilAuthenticationService]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
-[17:23:35] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/home/runner/work/Fog-survival1337/Fog-survival1337/srv/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23219!/assets/.mcassetsroot' uses unexpected schema
-[17:23:35] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/home/runner/work/Fog-survival1337/Fog-survival1337/srv/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23219!/data/.mcassetsroot' uses unexpected schema
-[17:23:36] [main/INFO] [co.si.cr.Create/]: Created 436 recipes which will be injected into the game
-[17:23:36] [main/INFO] [co.si.cr.Create/]: Created 31 tags which will be injected into the game
-[17:23:36] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file /home/runner/work/Fog-survival1337/Fog-survival1337/srv/tacz/tacz-pre.toml is not correct. Correcting
-[17:23:36] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gunpack was corrected from null to its default, SimpleCommentedConfig:{}.
-[17:23:36] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gunpack.DefaultPackDebug was corrected from null to its default, false.
-[17:23:36] [main/INFO] [tacz/]: Exporting resource pack /assets/tacz/custom/tacz_default_gun to /home/runner/work/Fog-survival1337/Fog-survival1337/srv/tacz/tacz_default_gun
-[17:23:36] [main/INFO] [tacz/GunPackFinder]: Start scanning for gun packs in /home/runner/work/Fog-survival1337/Fog-survival1337/srv/tacz
-[17:23:36] [main/INFO] [tacz/GunPackFinder]: - tacz_default_gun, Main namespace: tacz
-[17:23:36] [main/INFO] [tacz/GunPackFinder]: Found 1 possible gunpack(s) and added them to resource set.
-[17:23:36] [main/INFO] [minecraft/MinecraftServer]: Found new data pack Immersive Weathering Generated Pack, loading it automatically
-[17:23:36] [main/INFO] [minecraft/MinecraftServer]: Found new data pack burnt_compat, loading it automatically
-[17:23:36] [main/INFO] [minecraft/MinecraftServer]: Found new data pack burnt_global/Burnt Block Mappings 1.20.1, loading it automatically
-[17:23:36] [main/INFO] [minecraft/MinecraftServer]: Found new data pack create:dynamic_data, loading it automatically
-[17:23:36] [main/INFO] [minecraft/MinecraftServer]: Found new data pack tacz_resources, loading it automatically
-[17:23:36] [main/INFO] [Moonlight/]: Starting runtime resource generation for pack type SERVER_DATA with generators from mods [immersive_weathering]: [com.ordana.immersive_weathering.dynamicpack.ServerDynamicResourcesHandler@95bcf48]
-[17:23:36] [main/INFO] [Moonlight/]: Generating runtime assets for pack Immersive Weathering Generated Pack (immersive_weathering)
-[17:23:37] [main/INFO] [co.or.im.ImmersiveWeathering/]: Generated runtime SERVER_DATA for pack Immersive Weathering Generated Pack (immersive_weathering) in: 96 ms (multithreaded)
-[17:23:37] [main/INFO] [Moonlight/]: Finished runtime resources generation for 1 packs in a total of 97 ms
-[17:23:38] [main/INFO] [co.gi.al.al.AlexsMobs/]: Adding datapack listener capsid_recipes
-[17:23:39] [Worker-Main-1/ERROR] [minecraft/TagLoader]: Couldn't load tag minecraft:enchantable/durability as it is missing following references: the_knocker:knife (from the_knocker-1.5.2-forge-1.20.1.jar)
-[17:23:39] [Worker-Main-3/ERROR] [minecraft/TagLoader]: Couldn't load tag livingwind:grass_emitters as it is missing following references: minecraft:short_grass (from LivingWind-Forge-1.20.1-v1.4.2.jar)
-[17:23:40] [main/INFO] [minecraft/RecipeManager]: Loaded 36 recipes
-[17:23:40] [main/INFO] [minecraft/AdvancementList]: Loaded 4793 advancements
-[17:23:40] [main/WARN] [burnt/]: [Burnt] burn_mapping 'burnt:example': unknown source block 'examplemod:example_log' - skipping
-[17:23:40] [main/WARN] [burnt/]: [Burnt] burn_mapping 'burnt:example': unknown source block 'examplemod:example_wood' - skipping
-[17:23:40] [main/WARN] [burnt/]: [Burnt] burn_mapping 'burnt:tfc': unknown source block 'tfc:thatch' - skipping
-[17:23:40] [main/WARN] [burnt/]: [Burnt] burn_mapping 'burnt:tfc': unknown source block 'tfc:thatch_bed' - skipping
-[17:23:40] [main/WARN] [burnt/]: [Burnt] burn_mapping 'burnt:overrides': unknown source block 'yourmod:some_block' - skipping
-[17:23:40] [main/WARN] [burnt/]: [Burnt] burn_mapping 'burnt:overrides': unknown source block 'yourmod:some_other_block' - skipping
-[17:23:40] [main/INFO] [burnt/]: [Burnt] Loaded 2 burn mapping(s) from datapacks.
-[17:23:40] [main/INFO] [co.or.im.ImmersiveWeathering/]: Loaded 78 block growths configurations
-[17:23:40] [main/INFO] [co.or.im.ImmersiveWeathering/]: Loaded 14 liquid generators configurations
-[17:23:41] [Server thread/INFO] [minecraft/DedicatedServer]: Starting minecraft server version 1.20.1
-[17:23:41] [Server thread/INFO] [minecraft/DedicatedServer]: Loading properties
-[17:23:41] [Server thread/INFO] [minecraft/DedicatedServer]: Default game type: SURVIVAL
-[17:23:41] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
-[17:23:41] [Server thread/INFO] [minecraft/DedicatedServer]: Starting Minecraft server on *:25565
-[17:23:41] [Server thread/INFO] [minecraft/ServerConnectionListener]: Using epoll channel type
-[17:23:41] [Server thread/WARN] [minecraft/DedicatedServer]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
-[17:23:41] [Server thread/WARN] [minecraft/DedicatedServer]: The server will make no attempt to authenticate usernames. Beware.
 [17:23:41] [Server thread/WARN] [minecraft/DedicatedServer]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
 [17:23:41] [Server thread/WARN] [minecraft/DedicatedServer]: To change this, set "online-mode" to "true" in the server.properties file.
 [17:23:41] [Server thread/INFO] [journeymap/]: Loading JourneyMap Forge Configs
@@ -348,3 +40,311 @@
 [17:24:09] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 7%
 [17:24:09] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 9%
 [17:24:10] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 9%
+[17:24:10] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 9%
+[17:24:11] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 11%
+[17:24:11] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 12%
+[17:24:12] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 14%
+[17:24:12] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[17:24:13] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[17:24:13] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[17:24:14] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 17%
+[17:24:14] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 17%
+[17:24:15] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 19%
+[17:24:15] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 21%
+[17:24:16] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 22%
+[17:24:16] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 23%
+[17:24:17] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 24%
+[17:24:17] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 25%
+[17:24:18] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 28%
+[17:24:18] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 30%
+[17:24:19] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 31%
+[17:24:19] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 32%
+[17:24:20] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 33%
+[17:24:20] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 35%
+[17:24:21] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 37%
+[17:24:21] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 39%
+[17:24:22] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 40%
+[17:24:22] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 42%
+[17:24:23] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 42%
+[17:24:23] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 44%
+[17:24:24] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 45%
+[17:24:24] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 48%
+[17:24:25] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 50%
+[17:24:25] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 52%
+[17:24:26] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 54%
+[17:24:26] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 54%
+[17:24:27] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 56%
+[17:24:27] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 57%
+[17:24:28] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 60%
+[17:24:28] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 62%
+[17:24:29] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 64%
+[17:24:29] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 66%
+[17:24:30] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 68%
+[17:24:30] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 69%
+[17:24:31] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 70%
+[17:24:31] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 72%
+[17:24:32] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 74%
+[17:24:32] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 75%
+[17:24:33] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 76%
+[17:24:33] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 79%
+[17:24:34] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 81%
+[17:24:34] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 82%
+[17:24:35] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 83%
+[17:24:35] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 84%
+[17:24:36] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 86%
+[17:24:36] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 88%
+[17:24:37] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 89%
+[17:24:37] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 90%
+[17:24:38] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 93%
+[17:24:38] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 94%
+[17:24:39] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 96%
+[17:24:39] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 99%
+[17:24:40] [Server thread/INFO] [minecraft/LoggerChunkProgressListener]: Time elapsed: 46174 ms
+[17:24:40] [Server thread/INFO] [minecraft/DedicatedServer]: Done (58.729s)! For help, type "help"
+[17:24:40] [Server thread/INFO] [ne.mi.se.pe.PermissionAPI/]: Successfully initialized permission handler forge:default_handler
+[17:24:40] [Server thread/INFO] [journeymap/]: global (FirstLoaded) Setting config file to version "5.10.3": journeymap.server.global.config
+[17:24:40] [Server thread/INFO] [journeymap/]: global (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.global.config
+[17:24:40] [Server thread/INFO] [journeymap/]: default (FirstLoaded) Setting config file to version "5.10.3": journeymap.server.default.config
+[17:24:40] [Server thread/INFO] [journeymap/]: default (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.default.config
+[17:24:40] [Server thread/INFO] [journeymap/]: minecraft~overworld (Initialized) Setting config file to version "5.10.3": journeymap.server.minecraft~overworld.config
+[17:24:40] [Server thread/INFO] [journeymap/]: minecraft~overworld (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.minecraft~overworld.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~what_once_was (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~what_once_was.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~what_once_was (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~what_once_was.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~answer_dimension (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~answer_dimension.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~answer_dimension (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~answer_dimension.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~endless_forest (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~endless_forest.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~endless_forest (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~endless_forest.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~shattered_dreams (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~shattered_dreams.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~shattered_dreams (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~shattered_dreams.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~chasms (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~chasms.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~chasms (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~chasms.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~catacombs (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~catacombs.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~catacombs (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~catacombs.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~dlrowmaerd (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~dlrowmaerd.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~dlrowmaerd (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~dlrowmaerd.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~skyways (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~skyways.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~skyways (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~skyways.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~dreamworld (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~dreamworld.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~dreamworld (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~dreamworld.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~bridges (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~bridges.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~bridges (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~bridges.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~compliance (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~compliance.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~compliance (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~compliance.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~reservoir (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~reservoir.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~reservoir (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~reservoir.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~the_vault (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~the_vault.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~the_vault (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~the_vault.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~pipes (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~pipes.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~pipes (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~pipes.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~winter_wonderland (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~winter_wonderland.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~winter_wonderland (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~winter_wonderland.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~sequence (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~sequence.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~sequence (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~sequence.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~abyss (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~abyss.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~abyss (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~abyss.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~corners (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~corners.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~corners (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~corners.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~bedrock_hallways (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~bedrock_hallways.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~bedrock_hallways (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~bedrock_hallways.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~sarcophagus (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~sarcophagus.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~sarcophagus (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~sarcophagus.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~depths (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~depths.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~depths (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~depths.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~lapis_labyrinth (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~lapis_labyrinth.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~lapis_labyrinth (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~lapis_labyrinth.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~tunnels (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~tunnels.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~tunnels (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~tunnels.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~brickways (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~brickways.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~brickways (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~brickways.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~endless_field (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~endless_field.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~endless_field (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~endless_field.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~repetition (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~repetition.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~repetition (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~repetition.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~acceptance (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~acceptance.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~acceptance (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~acceptance.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~false_wonderland (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~false_wonderland.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~false_wonderland (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~false_wonderland.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~jungle_warehouse (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~jungle_warehouse.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~jungle_warehouse (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~jungle_warehouse.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~wonderland (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~wonderland.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~wonderland (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~wonderland.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~accountability (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~accountability.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~accountability (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~accountability.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~entrails (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~entrails.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~entrails (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~entrails.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~no_mans_land (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~no_mans_land.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~no_mans_land (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~no_mans_land.config
+[17:24:40] [Server thread/INFO] [journeymap/]: minecraft~the_end (Initialized) Setting config file to version "5.10.3": journeymap.server.minecraft~the_end.config
+[17:24:40] [Server thread/INFO] [journeymap/]: minecraft~the_end (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.minecraft~the_end.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~hellways (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~hellways.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~hellways (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~hellways.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~snowy_bridges (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~snowy_bridges.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~snowy_bridges (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~snowy_bridges.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~inconsistency (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~inconsistency.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~inconsistency (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~inconsistency.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~fools_paradise (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~fools_paradise.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~fools_paradise (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~fools_paradise.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~dream_6 (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~dream_6.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~dream_6 (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~dream_6.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~remembrance (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~remembrance.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~remembrance (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~remembrance.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~endless_house (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~endless_house.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~endless_house (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~endless_house.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~the_slip (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~the_slip.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~the_slip (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~the_slip.config
+[17:24:40] [Server thread/INFO] [journeymap/]: minecraft~the_nether (Initialized) Setting config file to version "5.10.3": journeymap.server.minecraft~the_nether.config
+[17:24:40] [Server thread/INFO] [journeymap/]: minecraft~the_nether (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.minecraft~the_nether.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~torture (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~torture.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~torture (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~torture.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~endless_library (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~endless_library.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~endless_library (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~endless_library.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~maze (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~maze.config
+[17:24:40] [Server thread/INFO] [journeymap/]: the_wonderland~maze (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~maze.config
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: minecraft:overworld
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension minecraft:overworld
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:what_once_was
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:what_once_was
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:answer_dimension
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:answer_dimension
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:endless_forest
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:endless_forest
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:shattered_dreams
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:shattered_dreams
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:chasms
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:chasms
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:catacombs
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:catacombs
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:dlrowmaerd
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:dlrowmaerd
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:skyways
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:skyways
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:dreamworld
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:dreamworld
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:bridges
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:bridges
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:compliance
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:compliance
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:reservoir
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:reservoir
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:the_vault
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:the_vault
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:pipes
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:pipes
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:winter_wonderland
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:winter_wonderland
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:sequence
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:sequence
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:abyss
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:abyss
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:corners
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:corners
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:bedrock_hallways
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:bedrock_hallways
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:sarcophagus
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:sarcophagus
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:depths
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:depths
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:lapis_labyrinth
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:lapis_labyrinth
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:tunnels
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:tunnels
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:brickways
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:brickways
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:endless_field
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:endless_field
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:repetition
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:repetition
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:acceptance
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:acceptance
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:false_wonderland
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:false_wonderland
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:jungle_warehouse
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:jungle_warehouse
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:wonderland
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:wonderland
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:accountability
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:accountability
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:entrails
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:entrails
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:no_mans_land
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:no_mans_land
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: minecraft:the_end
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension minecraft:the_end
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:hellways
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:hellways
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:snowy_bridges
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:snowy_bridges
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:inconsistency
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:inconsistency
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:fools_paradise
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:fools_paradise
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:dream_6
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:dream_6
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:remembrance
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:remembrance
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:endless_house
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:endless_house
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:the_slip
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:the_slip
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: minecraft:the_nether
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension minecraft:the_nether
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:torture
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:torture
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:endless_library
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:endless_library
+[17:24:40] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:maze
+[17:24:40] [Server thread/INFO] [underlay/]: No existing overlay save file found
+[17:24:40] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:maze
+[17:24:40] [Server thread/WARN] [ModernFix/]: Dedicated server took 90.751 seconds to load
+[17:24:40] [Server thread/INFO] [co.gi.al.al.AlexsMobs/]: Found Pupfish chunk at 1167 ~ -1984 after 4 tries
+[17:24:41] [Server thread/INFO] [burnt/]: [Burnt] Living Wind detected - wind system bridged.
+[17:24:42] [Server thread/INFO] [burnt/]: [Burnt] Weather2 detected - wind system bridged.
+[manager] Server ready
+[manager] Starting Pinggy (token supplied)
+[manager] Tunnel: tcp://munpj-52-173-123-155.run.pinggy-free.link:40349
