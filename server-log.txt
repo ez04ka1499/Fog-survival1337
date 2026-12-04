@@ -1,61 +1,3 @@
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~dreamworld (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~dreamworld.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~answer_dimension (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~answer_dimension.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~answer_dimension (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~answer_dimension.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~shattered_dreams (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~shattered_dreams.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~shattered_dreams (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~shattered_dreams.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~wonderland (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~wonderland.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~wonderland (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~wonderland.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~bridges (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~bridges.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~bridges (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~bridges.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~skyways (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~skyways.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~skyways (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~skyways.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~dream_6 (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~dream_6.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~dream_6 (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~dream_6.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~inconsistency (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~inconsistency.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~inconsistency (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~inconsistency.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~winter_wonderland (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~winter_wonderland.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~winter_wonderland (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~winter_wonderland.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~abyss (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~abyss.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~abyss (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~abyss.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~reservoir (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~reservoir.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~reservoir (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~reservoir.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~snowy_bridges (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~snowy_bridges.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~snowy_bridges (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~snowy_bridges.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~maze (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~maze.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~maze (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~maze.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~repetition (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~repetition.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~repetition (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~repetition.config
-[17:50:13] [Server thread/INFO] [journeymap/]: minecraft~the_nether (Initialized) Setting config file to version "5.10.3": journeymap.server.minecraft~the_nether.config
-[17:50:13] [Server thread/INFO] [journeymap/]: minecraft~the_nether (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.minecraft~the_nether.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~endless_field (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~endless_field.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~endless_field (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~endless_field.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~the_slip (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~the_slip.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~the_slip (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~the_slip.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~false_wonderland (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~false_wonderland.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~false_wonderland (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~false_wonderland.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~bedrock_hallways (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~bedrock_hallways.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~bedrock_hallways (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~bedrock_hallways.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~sequence (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~sequence.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~sequence (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~sequence.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~endless_forest (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~endless_forest.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~endless_forest (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~endless_forest.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~torture (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~torture.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~torture (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~torture.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~what_once_was (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~what_once_was.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~what_once_was (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~what_once_was.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~tunnels (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~tunnels.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~tunnels (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~tunnels.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~hellways (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~hellways.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~hellways (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~hellways.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~jungle_warehouse (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~jungle_warehouse.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~jungle_warehouse (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~jungle_warehouse.config
-[17:50:13] [Server thread/INFO] [journeymap/]: minecraft~the_end (Initialized) Setting config file to version "5.10.3": journeymap.server.minecraft~the_end.config
-[17:50:13] [Server thread/INFO] [journeymap/]: minecraft~the_end (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.minecraft~the_end.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~chasms (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~chasms.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~chasms (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~chasms.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~corners (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~corners.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~corners (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~corners.config
-[17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~depths (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~depths.config
 [17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~depths (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~depths.config
 [17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~dlrowmaerd (Initialized) Setting config file to version "5.10.3": journeymap.server.the_wonderland~dlrowmaerd.config
 [17:50:13] [Server thread/INFO] [journeymap/]: the_wonderland~dlrowmaerd (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.the_wonderland~dlrowmaerd.config
@@ -348,3 +290,61 @@
 [18:13:50] [Worker-Main-3/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [33, -8], pos: BlockPos{x=534, y=72, z=-128}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
 [18:13:55] [Worker-Main-3/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [32, -10], pos: BlockPos{x=521, y=72, z=-160}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
 [18:13:55] [Worker-Main-3/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [33, -10], pos: BlockPos{x=534, y=72, z=-160}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
+[18:16:07] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> OH
+[18:16:07] [Server thread/INFO] [minecraft/MinecraftServer]: illkob has reached the goal [Feeling Watched]
+[18:16:10] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> Wonderland
+[18:16:12] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> hi
+[18:16:21] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:21] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:21] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:21] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:21] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:21] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:21] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:21] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:21] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:21] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:23] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:23] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:23] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:25] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:25] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:25] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:25] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:25] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:27] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:27] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:27] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:27] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:27] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:28] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:28] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:28] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:28] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:28] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:28] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:28] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:28] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:28] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:28] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:28] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:28] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:28] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:28] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:28] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:28] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:28] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:28] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:28] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:28] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:28] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:28] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:28] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:28] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:30] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:30] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:30] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:31] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:31] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
+[18:16:34] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP was slain by Man From The Fog
+[18:16:50] [Server thread/INFO] [minecraft/MinecraftServer]: illkob has made the advancement [Getting an Upgrade]
