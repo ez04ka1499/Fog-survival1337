@@ -1,4 +1,3 @@
-[17:53:52] [Worker-Main-3/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [-8, 1], pos: BlockPos{x=-128, y=72, z=22}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
 [17:53:56] [Worker-Main-3/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [-10, 0], pos: BlockPos{x=-160, y=72, z=9}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
 [17:53:56] [Worker-Main-3/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [-10, 1], pos: BlockPos{x=-160, y=72, z=22}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
 [17:54:01] [Worker-Main-3/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [-12, 0], pos: BlockPos{x=-192, y=72, z=9}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
@@ -348,3 +347,4 @@
 [19:01:34] [Server thread/INFO] [minecraft/MinecraftServer]: [TWIX_EXTRATOP: Set own game mode to Creative Mode]
 [19:03:26] [Server thread/INFO] [minecraft/MinecraftServer]: [TWIX_EXTRATOP: Set own game mode to Survival Mode]
 [19:03:35] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: illkob moved wrongly!
+[19:04:19] [Server thread/INFO] [minecraft/MinecraftServer]: [TWIX_EXTRATOP: Set own game mode to Creative Mode]
