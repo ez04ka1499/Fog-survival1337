@@ -1,7 +1,3 @@
-[17:18:15] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: voxelized_furniture:toaster_cyan Expected: 4485 Got: 6603
-[17:18:15] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: voxelized_furniture:toaster_gray Expected: 4486 Got: 6604
-[17:18:15] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: voxelized_furniture:toaster_green Expected: 4487 Got: 6605
-[17:18:15] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: voxelized_furniture:toaster_light_blue Expected: 4488 Got: 6606
 [17:18:15] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: voxelized_furniture:toaster_light_gray Expected: 4489 Got: 6607
 [17:18:15] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: voxelized_furniture:toaster_lime Expected: 4490 Got: 6608
 [17:18:15] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: voxelized_furniture:toaster_magenta Expected: 4491 Got: 6609
@@ -348,3 +344,7 @@
 [manager] Server ready
 [manager] Starting Pinggy (token supplied)
 [manager] Tunnel: tcp://lalmy-18-233-87-154.run.pinggy-free.link:37177
+[17:20:52] [Server thread/INFO] [minecraft/PlayerList]: TWIX_EXTRATOP[/127.0.0.1:35082] logged in with entity id 244 at (-292.5097832484598, 75.0, -470.78056723549474)
+[17:20:52] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP joined the game
+[17:20:52] [Server thread/INFO] [Jade/]: Syncing config to TWIX_EXTRATOP (173072de-cda8-33d1-9173-1d7b95d87ae2)
+[17:20:52] [Server thread/INFO] [burnt_additions/]: [Toxic Smoke] Create detected - a diving helmet with air in the backtank now keeps smoke out.
