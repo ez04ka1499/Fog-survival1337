@@ -1,12 +1,3 @@
-[17:39:10] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at xfacthd.framedblocks.common.compat.jade.FramedJadePlugin
-[17:39:10] [main/INFO] [citadel/]: adding citadel surface rules via terrablender...
-[17:39:10] [main/INFO] [citadel/]: Added 0 vanilla biome surface rule types via terrablender
-[17:39:10] [main/INFO] [citadel/]: Added 0 modded biome surface rule types via terrablender
-[17:39:11] [main/INFO] [mojang/YggdrasilAuthenticationService]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
-[17:39:11] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/home/runner/work/Fog-survival1337/Fog-survival1337/srv/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23219!/assets/.mcassetsroot' uses unexpected schema
-[17:39:11] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/home/runner/work/Fog-survival1337/Fog-survival1337/srv/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23219!/data/.mcassetsroot' uses unexpected schema
-[17:39:11] [main/INFO] [co.si.cr.Create/]: Created 436 recipes which will be injected into the game
-[17:39:11] [main/INFO] [co.si.cr.Create/]: Created 31 tags which will be injected into the game
 [17:39:11] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file /home/runner/work/Fog-survival1337/Fog-survival1337/srv/tacz/tacz-pre.toml is not correct. Correcting
 [17:39:11] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gunpack was corrected from null to its default, SimpleCommentedConfig:{}.
 [17:39:11] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gunpack.DefaultPackDebug was corrected from null to its default, false.
@@ -348,3 +339,12 @@
 [17:39:47] [Server thread/INFO] [burnt/]: [Burnt] Weather2 detected - wind system bridged.
 [manager] Server ready
 [manager] Starting Pinggy (token supplied)
+[manager] Tunnel: tcp://toshn-3-42-157-126.run.pinggy-free.link:46065
+[17:40:07] [Server thread/INFO] [minecraft/PlayerList]: TWIX_EXTRATOP[/127.0.0.1:54904] logged in with entity id 74 at (13.5, 81.0, 10.5)
+[17:40:08] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP joined the game
+[17:40:08] [Server thread/INFO] [Jade/]: Syncing config to TWIX_EXTRATOP (173072de-cda8-33d1-9173-1d7b95d87ae2)
+[17:40:08] [Server thread/INFO] [burnt_additions/]: [Toxic Smoke] Create detected - a diving helmet with air in the backtank now keeps smoke out.
+[17:40:08] [Server thread/INFO] [coroutil/]: CoroUtil detected Serene Seasons Installed for use
+[17:40:32] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP has made the advancement [Alex's Mobs]
+[17:40:56] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: TWIX_EXTRATOP lost connection: Disconnected
+[17:40:56] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP left the game
