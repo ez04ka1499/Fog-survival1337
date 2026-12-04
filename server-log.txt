@@ -1,9 +1,3 @@
-[17:49:39] [Server thread/WARN] [minecraft/DedicatedServer]: The server will make no attempt to authenticate usernames. Beware.
-[17:49:39] [Server thread/WARN] [minecraft/DedicatedServer]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
-[17:49:39] [Server thread/WARN] [minecraft/DedicatedServer]: To change this, set "online-mode" to "true" in the server.properties file.
-[17:49:39] [Server thread/INFO] [journeymap/]: Loading JourneyMap Forge Configs
-[17:49:39] [Server thread/INFO] [Framework/]: Loading server configs...
-[17:49:39] [Server thread/INFO] [terrablender/]: Initialized TerraBlender biomes for level stem minecraft:the_nether
 [17:49:40] [Server thread/INFO] [terrablender/]: Initialized TerraBlender biomes for level stem minecraft:overworld
 [17:49:40] [Server thread/INFO] [minecraft/DedicatedServer]: Preparing level "world"
 [17:49:47] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
@@ -348,3 +342,9 @@
 [17:54:49] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP has made the advancement [Getting an Upgrade]
 [17:54:52] [Worker-Main-1/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [-22, 0], pos: BlockPos{x=-352, y=72, z=9}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
 [17:54:52] [Worker-Main-1/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [-22, 1], pos: BlockPos{x=-352, y=72, z=22}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
+[17:58:57] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> Wonderland
+[17:59:03] [Server thread/INFO] [minecraft/MinecraftServer]: < > .revoc sti yb koob a tsurt t'noD
+[17:59:12] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> wonderland ты мазер факер
+[17:59:18] [Server thread/INFO] [minecraft/MinecraftServer]: < > .revoc sti yb koob a tsurt t'noD
+[17:59:41] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> Wonderland спасибо за мудрые советы
+[17:59:47] [Server thread/INFO] [minecraft/MinecraftServer]: < > .revoc sti yb koob a tsurt t'noD
