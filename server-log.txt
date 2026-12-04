@@ -1,24 +1,3 @@
-[18:16:28] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
-[18:16:28] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
-[18:16:28] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
-[18:16:28] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
-[18:16:28] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
-[18:16:28] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
-[18:16:28] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
-[18:16:28] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
-[18:16:28] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
-[18:16:28] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
-[18:16:28] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
-[18:16:28] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
-[18:16:28] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
-[18:16:28] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
-[18:16:28] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
-[18:16:28] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
-[18:16:28] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
-[18:16:30] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
-[18:16:30] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
-[18:16:30] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
-[18:16:31] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
 [18:16:31] [Server thread/INFO] [minecraft/MinecraftServer]: 4c 4f 4f 4b 20 41 54 20 57 48 41 54 20 49 54 20 44 49 44 20 54 4f 20 4d 45
 [18:16:34] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP was slain by Man From The Fog
 [18:16:50] [Server thread/INFO] [minecraft/MinecraftServer]: illkob has made the advancement [Getting an Upgrade]
@@ -348,3 +327,24 @@
 [19:10:26] [Worker-Main-41/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [44, 33], pos: BlockPos{x=704, y=72, z=534}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
 [19:10:27] [Worker-Main-41/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [42, 32], pos: BlockPos{x=672, y=72, z=521}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
 [19:10:27] [Worker-Main-41/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [42, 33], pos: BlockPos{x=672, y=72, z=534}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
+[19:10:29] [Worker-Main-39/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [40, 32], pos: BlockPos{x=640, y=72, z=521}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
+[19:10:29] [Worker-Main-39/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [40, 33], pos: BlockPos{x=640, y=72, z=534}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
+[19:10:30] [Worker-Main-39/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [38, 32], pos: BlockPos{x=608, y=72, z=521}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
+[19:10:30] [Worker-Main-39/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [38, 33], pos: BlockPos{x=608, y=72, z=534}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
+[19:10:31] [Worker-Main-39/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [36, 32], pos: BlockPos{x=576, y=72, z=521}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
+[19:10:31] [Worker-Main-39/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [36, 33], pos: BlockPos{x=576, y=72, z=534}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
+[19:10:33] [Worker-Main-40/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [34, 32], pos: BlockPos{x=544, y=72, z=521}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
+[19:10:33] [Worker-Main-40/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [34, 33], pos: BlockPos{x=544, y=72, z=534}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
+[19:10:35] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <illkob> красиво
+[19:10:53] [Worker-Main-39/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [34, 64], pos: BlockPos{x=544, y=72, z=1033}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
+[19:10:53] [Worker-Main-39/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [34, 65], pos: BlockPos{x=544, y=72, z=1046}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
+[19:10:53] [Worker-Main-39/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [32, 64], pos: BlockPos{x=512, y=72, z=1033}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
+[19:10:53] [Worker-Main-39/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [32, 65], pos: BlockPos{x=512, y=72, z=1046}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
+[19:10:53] [Worker-Main-39/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [28, 64], pos: BlockPos{x=448, y=72, z=1033}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
+[19:10:53] [Worker-Main-39/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [28, 65], pos: BlockPos{x=448, y=72, z=1046}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
+[19:10:54] [Worker-Main-40/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [26, 64], pos: BlockPos{x=416, y=72, z=1033}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
+[19:10:54] [Worker-Main-40/ERROR] [minecraft/Util]: Detected setBlock in a far chunk [26, 65], pos: BlockPos{x=416, y=72, z=1046}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / just_highways:highway]
+[19:11:06] [Server thread/WARN] [minecraft/LevelChunk]: Tried to load a DUMMY block entity @ BlockPos{x=513, y=65, z=1326} but found not block entity block Block{minecraft:air} at location
+[19:11:06] [Server thread/WARN] [minecraft/LevelChunk]: Tried to load a block entity for block Block{minecraft:air} but failed at location BlockPos{x=513, y=65, z=1326}
+[19:11:12] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <illkob> круто то что не лагает
+[19:11:24] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <illkob> о слоны
