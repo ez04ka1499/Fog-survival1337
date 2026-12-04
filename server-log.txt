@@ -1,8 +1,3 @@
-[17:50:13] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:depths
-[17:50:13] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:dlrowmaerd
-[17:50:13] [Server thread/INFO] [underlay/]: No existing overlay save file found
-[17:50:13] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:dlrowmaerd
-[17:50:13] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:the_vault
 [17:50:13] [Server thread/INFO] [underlay/]: No existing overlay save file found
 [17:50:13] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:the_vault
 [17:50:13] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:catacombs
@@ -348,3 +343,8 @@
 [18:50:18] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: TWIX_EXTRATOP lost connection: Disconnected
 [18:50:18] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP left the game
 [manager] Pinggy disconnected/timeout; reconnecting without stopping Minecraft
+[manager] Starting Pinggy (token supplied)
+[manager] Tunnel: tcp://ceuap-3-42-157-26.run.pinggy-free.link:40007
+[18:50:59] [Server thread/INFO] [minecraft/PlayerList]: illkob[/127.0.0.1:33324] logged in with entity id 6734 at (443.9372386502208, 69.0, 16.30000001192093)
+[18:50:59] [Server thread/INFO] [minecraft/MinecraftServer]: illkob joined the game
+[18:50:59] [Server thread/INFO] [Jade/]: Syncing config to illkob (3af298a5-adc6-3c7b-9e33-85fca7bfd479)
