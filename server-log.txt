@@ -1,6 +1,3 @@
-[17:39:11] [main/INFO] [minecraft/MinecraftServer]: Found new data pack create:dynamic_data, loading it automatically
-[17:39:11] [main/INFO] [minecraft/MinecraftServer]: Found new data pack tacz_resources, loading it automatically
-[17:39:12] [main/INFO] [Moonlight/]: Starting runtime resource generation for pack type SERVER_DATA with generators from mods [immersive_weathering]: [com.ordana.immersive_weathering.dynamicpack.ServerDynamicResourcesHandler@57114efe]
 [17:39:12] [main/INFO] [Moonlight/]: Generating runtime assets for pack Immersive Weathering Generated Pack (immersive_weathering)
 [17:39:12] [main/INFO] [co.or.im.ImmersiveWeathering/]: Generated runtime SERVER_DATA for pack Immersive Weathering Generated Pack (immersive_weathering) in: 53 ms (multithreaded)
 [17:39:12] [main/INFO] [Moonlight/]: Finished runtime resources generation for 1 packs in a total of 54 ms
@@ -348,3 +345,6 @@
 [17:41:41] [Server thread/INFO] [Jade/]: Syncing config to TWIX_EXTRATOP (173072de-cda8-33d1-9173-1d7b95d87ae2)
 [17:41:53] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: TWIX_EXTRATOP lost connection: Disconnected
 [17:41:53] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP left the game
+[17:42:19] [Server thread/INFO] [minecraft/PlayerList]: illkob[/127.0.0.1:53650] logged in with entity id 232 at (23.5, 79.0, -9.5)
+[17:42:19] [Server thread/INFO] [minecraft/MinecraftServer]: illkob joined the game
+[17:42:19] [Server thread/INFO] [Jade/]: Syncing config to illkob (3af298a5-adc6-3c7b-9e33-85fca7bfd479)
