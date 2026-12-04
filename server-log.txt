@@ -1,10 +1,4 @@
 [17:50:13] [Server thread/INFO] [underlay/]: No existing overlay save file found
-[17:50:13] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:accountability
-[17:50:13] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:compliance
-[17:50:13] [Server thread/INFO] [underlay/]: No existing overlay save file found
-[17:50:13] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:compliance
-[17:50:13] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:lapis_labyrinth
-[17:50:13] [Server thread/INFO] [underlay/]: No existing overlay save file found
 [17:50:13] [Server thread/INFO] [underlay/]: Loaded 0 overlays for dimension the_wonderland:lapis_labyrinth
 [17:50:13] [Server thread/INFO] [underlay/]: Loading overlays for world: the_wonderland:sarcophagus
 [17:50:13] [Server thread/INFO] [underlay/]: No existing overlay save file found
@@ -348,3 +342,9 @@
 [18:53:48] [Server thread/INFO] [minecraft/MinecraftServer]: < > dneirf ruoY
 [18:53:53] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> do you watch skibidi toilet?
 [18:54:02] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> Wonderland?
+[18:54:41] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP fell from a high place
+[18:55:07] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: entity.riautomobility.riautomobile (vehicle of TWIX_EXTRATOP) moved wrongly! 0.3740476347688855
+[18:55:07] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: entity.riautomobility.riautomobile (vehicle of TWIX_EXTRATOP) moved wrongly! 0.5129377009903919
+[18:55:07] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: entity.riautomobility.riautomobile (vehicle of TWIX_EXTRATOP) moved wrongly! 0.6485460427965108
+[18:55:07] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: entity.riautomobility.riautomobile (vehicle of TWIX_EXTRATOP) moved wrongly! 0.9535723897128037
+[18:55:07] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP was slain by Man From The Fog
