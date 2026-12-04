@@ -27,8 +27,10 @@
     "criteria": {
       "jacaranda_glade": "2026-12-04 18:13:23 +0000",
       "orchard": "2026-12-04 17:51:14 +0000",
+      "coniferous_forest": "2026-12-04 19:07:42 +0000",
       "redwood_forest": "2026-12-04 17:50:51 +0000",
       "dune_beach": "2026-12-04 17:59:44 +0000",
+      "pasture": "2026-12-04 18:51:58 +0000",
       "lavender_field": "2026-12-04 18:08:57 +0000",
       "prairie": "2026-12-04 18:24:12 +0000"
     },
@@ -1023,7 +1025,9 @@
       "minecraft:deep_ocean": "2026-12-04 17:54:16 +0000",
       "minecraft:beach": "2026-12-04 17:59:46 +0000",
       "minecraft:river": "2026-12-04 18:13:10 +0000",
-      "minecraft:ocean": "2026-12-04 17:53:58 +0000"
+      "minecraft:cold_ocean": "2026-12-04 19:07:59 +0000",
+      "minecraft:ocean": "2026-12-04 17:53:58 +0000",
+      "minecraft:plains": "2026-12-04 18:59:01 +0000"
     },
     "done": false
   },
@@ -1305,6 +1309,7 @@
   },
   "immersive_weathering:immersive_weathering/dirts": {
     "criteria": {
+      "grass": "2026-12-04 19:03:11 +0000",
       "dirt": "2026-12-04 17:55:49 +0000"
     },
     "done": false
@@ -3287,6 +3292,265 @@
   "another_furniture:recipes/service_bell": {
     "criteria": {
       "has_nugget": "2026-12-04 18:22:56 +0000"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/building_blocks/jacaranda_slab": {
+    "criteria": {
+      "has_planks": "2026-12-04 18:57:54 +0000"
+    },
+    "done": true
+  },
+  "mcwwindows:recipes/diorite": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 18:52:48 +0000"
+    },
+    "done": true
+  },
+  "mcwwindows:recipes/warped": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 18:52:48 +0000"
+    },
+    "done": true
+  },
+  "mcwwindows:recipes/dark_oak": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 18:52:48 +0000"
+    },
+    "done": true
+  },
+  "mcwwindows:recipes/dark_prismarine": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 18:52:48 +0000"
+    },
+    "done": true
+  },
+  "mcwwindows:recipes/components": {
+    "criteria": {
+      "has_wood": "2026-12-04 18:52:48 +0000"
+    },
+    "done": true
+  },
+  "mcwwindows:recipes/birch": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 18:52:48 +0000"
+    },
+    "done": true
+  },
+  "mcwwindows:recipes/cherry": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 18:52:48 +0000"
+    },
+    "done": true
+  },
+  "mcwstairs:recipes/oak": {
+    "criteria": {
+      "has_planks": "2026-12-04 18:52:48 +0000"
+    },
+    "done": true
+  },
+  "mcwwindows:recipes/quartz": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 18:52:48 +0000"
+    },
+    "done": true
+  },
+  "mcwwindows:recipes/spruce": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 18:52:48 +0000"
+    },
+    "done": true
+  },
+  "mca:root": {
+    "criteria": {
+      "village_plains": "2026-12-04 18:59:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/oak_planks": {
+    "criteria": {
+      "has_logs": "2026-12-04 18:52:48 +0000"
+    },
+    "done": true
+  },
+  "mcwfurnitures:recipes/oak": {
+    "criteria": {
+      "has_wood": "2026-12-04 18:52:48 +0000"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/redstone/jacaranda_pressure_plate": {
+    "criteria": {
+      "has_planks": "2026-12-04 18:57:54 +0000"
+    },
+    "done": true
+  },
+  "mcwwindows:recipes/stone": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 18:52:48 +0000"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/building_blocks/jacaranda_wood": {
+    "criteria": {
+      "has_log": "2026-12-04 18:56:53 +0000"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/redstone/jacaranda_door": {
+    "criteria": {
+      "has_planks": "2026-12-04 18:57:54 +0000"
+    },
+    "done": true
+  },
+  "mcwwindows:recipes/crimson": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 18:52:48 +0000"
+    },
+    "done": true
+  },
+  "mcwwindows:recipes/deepslate": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 18:52:48 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/oak_wood": {
+    "criteria": {
+      "has_log": "2026-12-04 18:52:48 +0000"
+    },
+    "done": true
+  },
+  "mcwwindows:recipes/jungle": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 18:52:48 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/misc/family_tree": {
+    "criteria": {
+      "has_item": "2026-12-04 18:54:06 +0000"
+    },
+    "done": true
+  },
+  "voxelized_furniture:recipes/pgp_recipe": {
+    "criteria": {
+      "has_ingredient_1": "2026-12-04 19:03:11 +0000"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/decorations/jacaranda_fence": {
+    "criteria": {
+      "has_planks": "2026-12-04 18:57:54 +0000"
+    },
+    "done": true
+  },
+  "mcwwindows:recipes/oak": {
+    "criteria": {
+      "has_wood": "2026-12-04 18:52:48 +0000",
+      "has_the_recipe": "2026-12-04 18:52:48 +0000"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/redstone/jacaranda_button": {
+    "criteria": {
+      "has_planks": "2026-12-04 18:57:54 +0000"
+    },
+    "done": true
+  },
+  "mcwwindows:recipes/blackstone": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 18:52:48 +0000"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/building_blocks/jacaranda_planks": {
+    "criteria": {
+      "has_logs": "2026-12-04 18:56:53 +0000"
+    },
+    "done": true
+  },
+  "mcwwindows:recipes/sandstone": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 18:52:48 +0000"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/redstone/jacaranda_fence_gate": {
+    "criteria": {
+      "has_planks": "2026-12-04 18:57:54 +0000"
+    },
+    "done": true
+  },
+  "voxelized_furniture:recipes/gdf_recipe": {
+    "criteria": {
+      "has_ingredient_1": "2026-12-04 19:03:11 +0000"
+    },
+    "done": true
+  },
+  "mcwwindows:recipes/andesite": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 18:52:48 +0000"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/decorations/jacaranda_sign": {
+    "criteria": {
+      "has_planks": "2026-12-04 18:57:54 +0000"
+    },
+    "done": true
+  },
+  "mcwwindows:recipes/mangrove": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 18:52:48 +0000"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/building_blocks/jacaranda_stairs": {
+    "criteria": {
+      "has_planks": "2026-12-04 18:57:54 +0000"
+    },
+    "done": true
+  },
+  "mcwwindows:recipes/red_sandstone": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 18:52:48 +0000"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/redstone/jacaranda_trapdoor": {
+    "criteria": {
+      "has_planks": "2026-12-04 18:57:54 +0000"
+    },
+    "done": true
+  },
+  "mcwwindows:recipes/acacia": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 18:52:48 +0000"
+    },
+    "done": true
+  },
+  "mcwwindows:recipes/bricks": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 18:52:48 +0000"
+    },
+    "done": true
+  },
+  "mcwdoors:recipes/oak": {
+    "criteria": {
+      "has_wood": "2026-12-04 18:52:48 +0000"
+    },
+    "done": true
+  },
+  "mcwwindows:recipes/prismarine": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 18:52:48 +0000"
+    },
+    "done": true
+  },
+  "voxelized_furniture:recipes/gzf_recipe": {
+    "criteria": {
+      "has_ingredient_1": "2026-12-04 19:03:11 +0000"
     },
     "done": true
   },
