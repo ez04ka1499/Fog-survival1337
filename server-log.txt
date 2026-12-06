@@ -1,61 +1,350 @@
-[manager] Imported world.zip
-[manager] No mods.tar.gz in release mods-pack
-[manager] Mod: ArPhEx-4-pre2-5.0-forge-1.20.1.jar
-[manager] Mod: BiomesOPlenty-forge-1.20.1-19.0.0.96.jar
-[manager] Mod: FramedBlocks-9.4.2.jar
-[manager] Mod: GlitchCore-forge-1.20.1-0.0.1.1.jar
-[manager] Mod: ImmediatelyFast-Forge-1.5.0+1.20.4.jar
-[manager] Mod: IntenseHorror-forge-1.20.1-2.0.jar
-[manager] Mod: Jade-1.20.1-Forge-11.13.2.jar
-[manager] Mod: SereneSeasons-forge-1.20.1-9.1.0.2.jar
-[manager] Mod: TerraBlender-forge-1.20.1-3.0.1.10.jar
-[manager] Mod: The Man From The Shadow 2.3 NP 1.20.1.jar
-[manager] Mod: The-Man-From-The-Fog-1.4-1.20.1.jar
-[manager] Mod: ToughAsNails-forge-1.20.1-9.2.0.171.jar
-[manager] Mod: V0ID-1.20.1.jar
-[manager] Mod: aaa_particles-1.20.1-1.4.11-forge.jar
-[manager] Mod: alexsmobs-1.22.9.jar
-[manager] Mod: amendments-1.20-2.2.3.jar
-[manager] Mod: another_furniture-forge-1.20.1-3.0.2.jar
-[manager] Mod: antlers-1.0.0.jar
-[manager] Mod: architectury-9.2.14-forge.jar
-[manager] Mod: automobility-0.4.2+1.20.1-forge.jar
-[manager] Mod: booneforgeapi-1.20.1-1.2.jar
-[manager] Mod: burnt-1.9.1.4-forge-1.20.1.jar
-[manager] Mod: citadel-2.6.2-1.20.1.jar
-[manager] Mod: cloth-config-11.1.136-forge.jar
-[manager] Mod: coroutil-forge-1.20.1-1.3.7.jar
-[manager] Mod: corpse-forge-1.20.1-1.0.21.jar
-[manager] Mod: dynamiclights-1.20.1.2.jar
-[manager] Mod: embeddium-0.3.31mc1.20.1.jar
-[manager] Mod: entityculling-forge-1.7.4-mc1.20.1.jar
-[manager] Mod: epicterrain-0.2.5.jar
-[manager] Mod: ferritecore-6.0.1-forge.jar
-[manager] Mod: framework-forge-1.20.1-0.7.15.jar
-[manager] Mod: geckolib-forge-1.20.1-4.8.2.jar
-[manager] Mod: immersive_optimization-forge-1.20.1-0.0.3.jar
-[manager] Mod: jei-1.20.1-forge-15.20.0.112.jar
-[manager] Mod: journeymap-1.20.1-5.10.3-forge.jar
-[manager] Mod: kotlinforforge-4.11.0-all.jar
-[manager] Mod: mcw-doors-1.1.2-mc1.20.1forge.jar
-[manager] Mod: mcw-furniture-3.3.0-mc1.20.1forge (1).jar
-[manager] Mod: mcw-furniture-3.3.0-mc1.20.1forge.jar
-[manager] Mod: mcw-mcwwindows-2.4.1-mc1.20.1forge.jar
-[manager] Mod: mcw-stairs-1.0.1-1.20.1forge.jar
-[manager] Mod: mcw-trapdoors-1.1.5-mc1.20.1forge.jar
-[manager] Mod: mcw-windows-2.4.0-1.20.1forge.jar
-[manager] Mod: minecraft-comes-alive-7.6.11+1.20.1-universal.jar
-[manager] Mod: minecraft-comes-alive-7.6.12+1.20.1-universal.jar
-[manager] Mod: modernfix-forge-5.21.0+mc1.20.1.jar
-[manager] Mod: moonlight-1.20-2.16.15-forge.jar
-[manager] Mod: moonlight-1.20-2.16.5-forge.jar
-[manager] Mod: noisium-forge-2.3.0+mc1.20-1.20.1.jar
-[manager] Mod: refurbished_furniture-forge-1.20.1-1.0.20.jar
-[manager] Mod: skinlayers3d-forge-1.9.0-mc1.20.1.jar
-[manager] Mod: tacz-1.20.1-1.1.6-hotfix.jar
-[manager] Mod: tacz-1.20.1-1.1.7-release.jar
-[manager] Mod: the-man-that-can-mimic.jar
-[manager] Mod: the_boiled_one-2.1.0-forge-1.20.1.jar
-[manager] Mod: the_knocker-1.5.0-forge-1.20.1.jar
-[manager] Mod: weather2-1.20.1-2.8.3.jar
-[manager] Mod: worldedit-mod-7.2.15.jar
+[19:29:57] [main/WARN] [mixin/]: Error loading class: vectorwing/farmersdelight/common/block/WallCanvasSignBlock (java.lang.ClassNotFoundException: vectorwing.farmersdelight.common.block.WallCanvasSignBlock)
+[19:29:57] [main/WARN] [mixin/]: Error loading class: net/mehvahdjukaar/supplementaries/common/entities/SlimeBallEntity (java.lang.ClassNotFoundException: net.mehvahdjukaar.supplementaries.common.entities.SlimeBallEntity)
+[19:29:59] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.4.1).
+[19:30:00] [main/INFO] [minecraft/Bootstrap]: ModernFix reached bootstrap stage (10.45 s after launch)
+[19:30:00] [main/WARN] [mixin/]: @Final field delegatesByName:Ljava/util/Map; in modernfix-forge.mixins.json:perf.forge_registry_alloc.ForgeRegistryMixin should be final
+[19:30:00] [main/WARN] [mixin/]: @Final field delegatesByValue:Ljava/util/Map; in modernfix-forge.mixins.json:perf.forge_registry_alloc.ForgeRegistryMixin should be final
+[19:30:02] [main/INFO] [minecraft/Bootstrap]: Vanilla bootstrap took 1383 milliseconds
+[19:30:03] [main/WARN] [mixin/]: @Inject(@At("INVOKE_ASSIGN")) Shift.BY=2 on refurbished_furniture.common.mixins.json:LevelChunkMixin::handler$zkm000$refurbishedFurniture$AfterRemoveBlockEntity exceeds the maximum allowed value: 0. Increase the value of maxShiftBy to suppress this warning.
+[19:30:04] [main/WARN] [mixin/]: Static binding violation: PRIVATE @Overwrite method m_47505_ in modernfix-common.mixins.json:perf.remove_biome_temperature_cache.BiomeMixin cannot reduce visibiliy of PUBLIC target method, visibility will be upgraded.
+[19:30:05] [modloading-worker-0/INFO] [ne.ti.mo.ModifyDropsAPI/]: ModifyDropsAPI initialized!
+[19:30:05] [modloading-worker-0/INFO] [de.ar.ne.fo.NetworkManagerImpl/]: Registering C2S receiver with id architectury:sync_ids
+[19:30:05] [modloading-worker-0/INFO] [de.ar.ne.fo.NetworkManagerImpl/]: Registering C2S receiver with id aaa_particles:main/2b101225a0983c178c43c737d76def52
+[19:30:05] [modloading-worker-0/INFO] [de.ar.ne.fo.NetworkManagerImpl/]: Registering C2S receiver with id aaa_particles:main/878ba3ad853235668eff51eb0a40c900
+[19:30:05] [modloading-worker-0/INFO] [de.ar.ne.fo.NetworkManagerImpl/]: Registering C2S receiver with id aaa_particles:main/878ba3ad853235668eff51eb0a40c900
+[19:30:05] [modloading-worker-0/INFO] [de.ar.ne.fo.NetworkManagerImpl/]: Registering C2S receiver with id aaa_particles:main/9b5bc39f00d53db2acf81d859b596583
+[19:30:05] [modloading-worker-0/INFO] [coroutil/]: forge loader environment detected
+[19:30:05] [modloading-worker-0/INFO] [ne.mi.co.ForgeMod/FORGEMOD]: Forge mod loading, version 47.4.0, for MC 1.20.1 with MCP 20230612.114412
+[19:30:05] [modloading-worker-0/INFO] [ne.mi.co.MinecraftForge/FORGE]: MinecraftForge v47.4.0 Initialized
+[19:30:06] [modloading-worker-0/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file /home/runner/work/Fog-survival1337/Fog-survival1337/srv/config/moonlight-common.toml is not correct. Correcting
+[19:30:06] [modloading-worker-0/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key general.multi_threaded_generation was corrected from true to its default, null.
+[19:30:06] [modloading-worker-0/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key general.global_datapacks_folder was corrected from moonlight-global-datapacks to its default, null.
+[19:30:06] [modloading-worker-0/INFO] [th.ko.te.KotlinForForge/]: Kotlin For Forge Enabled!
+[19:30:06] [modloading-worker-0/INFO] [toughasnails/]: Serene Seasons detected. Enabling season modifier.
+[19:30:06] [modloading-worker-0/INFO] [noisium/]: Loading Noisium.
+[19:30:10] [main/INFO] [Moonlight/]: Initialized block sets in 33ms
+[19:30:11] [main/INFO] [ModernFix/]: Bypassed Mojang DFU
+[19:30:11] [main/INFO] [ModernFix/]: Instantiating Mojang DFU
+[19:30:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[19:30:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[19:30:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[19:30:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[19:30:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[19:30:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[19:30:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[19:30:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CEnumParameter
+[19:30:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[19:30:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[19:30:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[19:30:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[19:30:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[19:30:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[19:30:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[19:30:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[19:30:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[19:30:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[19:30:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[19:30:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CEnumParameter
+[19:30:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[19:30:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[19:30:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CEnumParameter
+[19:30:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[19:30:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CEnumParameter
+[19:30:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CEnumParameter
+[19:30:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[19:30:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[19:30:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[19:30:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[19:30:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[19:30:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[19:30:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[19:30:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[19:30:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[19:30:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[19:30:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[19:30:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.GrimReaperEntity from class forge.net.mca.util.network.datasync.CEnumParameter
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file /home/runner/work/Fog-survival1337/Fog-survival1337/srv/config/knocker.toml is not correct. Correcting
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server and client was corrected from null to its default, SimpleCommentedConfig:{}.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server and client.spawn_rate was corrected from null to its default, common.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server and client.respect_difficulty was corrected from null to its default, true.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server and client.spawn_sound was corrected from null to its default, false.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file /home/runner/work/Fog-survival1337/Fog-survival1337/srv/config/ArPhEx Configurations.toml is not correct. Correcting
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Spawning was corrected from null to its default, SimpleCommentedConfig:{}.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Spawning.Bosses require weather? was corrected from null to its default, true.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Spawning.Boss natural spawning was corrected from null to its default, true.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Spawning.Boss rarity was corrected from null to its default, 2.0.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Spawning.Boss inclusion was corrected from null to its default, true.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Spawning.Non-boss global spawnrates (biome-specific) was corrected from null to its default, 5.0.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Spawning.Random-system spawnrates (not biome-specific) was corrected from null to its default, 5.0.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Spawning.All entities enabled/disabled was corrected from null to its default, true.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Spawning.Max tamed ants per player was corrected from null to its default, 20.0.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Spawning.Crawling-restrict all mobs was corrected from null to its default, false.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Spawning.Disable Tormentor was corrected from null to its default, false.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Spawning.Spawn in other dimensions was corrected from null to its default, false.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Spawning.Tormentor initial natural spawning was corrected from null to its default, true.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Spawning.Insanity Mode was corrected from null to its default, false.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Spawning.Disable Specific Mobs was corrected from null to its default, [mob_id, mob_id, mob_id (add as many as needed, e.g. spider_snatcher)].
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Spawning.Enable non-boss hallucination spawning was corrected from null to its default, true.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Spawning.Vanilla Replacement Mode was corrected from null to its default, 1.0.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Spawning.Vanilla Animal Replacements was corrected from null to its default, false.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Difficulty was corrected from null to its default, SimpleCommentedConfig:{}.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Difficulty.Boss easy-mode was corrected from null to its default, false.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Difficulty.Extra Difficulty Control was corrected from null to its default, 0.0.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Difficulty.Lower Difficulty Control was corrected from null to its default, 0.0.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Difficulty.Tormentor Max Health was corrected from null to its default, 1024.0.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Difficulty.Tormentor Damage Speed Limit was corrected from null to its default, 20.0.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Difficulty.Friendly Mode was corrected from null to its default, false.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Difficulty.Tormentor Follow Speed was corrected from null to its default, 25.0.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Difficulty.Include End Access from Crawling was corrected from null to its default, true.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Other was corrected from null to its default, SimpleCommentedConfig:{}.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Other.Welcome message was corrected from null to its default, true.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Other.Structure generation toggle was corrected from null to its default, true.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Other.Special Tormentor rendering was corrected from null to its default, true.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Other.Limit Tormented Wrath Power was corrected from null to its default, 100.0.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Other.Allow Ethereal Staff wall bypassing was corrected from null to its default, true.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Other.Ant Queen outside damage was corrected from null to its default, true.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Other.Tormentor Particles was corrected from null to its default, true.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Other.Tormentor Shaders was corrected from null to its default, true.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Other.Bonus Tormentor Chat Messages was corrected from null to its default, [I am here, mortal, Your torment is inevitable].
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Other.Tormentor Response Cooldown was corrected from null to its default, 2400.0.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Other.ArPhEx Griefing was corrected from null to its default, true.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Other.Tormentor Griefing was corrected from null to its default, true.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Other.Crawling Castle Surface was corrected from null to its default, true.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Other.Arphex Item Griefing was corrected from null to its default, true.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Other.Arphex Block Griefing was corrected from null to its default, true.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Other.Spacetime Flight View Tilt was corrected from null to its default, true.
+[19:30:12] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Other.Show Boss Scare Popups was corrected from null to its default, true.
+[19:30:13] [Thread-0/INFO] [ModernFix/]: Please use /mfsrc to reload any changed mod config files
+[19:30:13] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mcwwindows] Starting version check at https://raw.githubusercontent.com/sketchmacaw/macawsmods/master/window.json
+[19:30:13] [modloading-worker-0/INFO] [co.sk.wo.ex.pl.PlatformManager/]: Got request to register class com.sk89q.worldedit.forge.ForgePlatform with WorldEdit [com.sk89q.worldedit.extension.platform.PlatformManager@4552eb71]
+[19:30:13] [modloading-worker-0/INFO] [co.sk.wo.fo.ForgeWorldEdit/]: WorldEdit for Forge (version 7.2.15+6463-5ca4dff) is loaded
+[19:30:13] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mcwwindows] Found status: OUTDATED Current: 2.4.1 Target: 2.4.2
+[19:30:13] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [journeymap] Starting version check at https://forge.curseupdate.com/32274/journeymap
+[19:30:13] [main/INFO] [journeymap/]: Initializing Packet Registries
+[19:30:13] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:shoot_cool_down for minecraft:living_entity
+[19:30:13] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:melee_cool_down for minecraft:living_entity
+[19:30:13] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:reload_state for minecraft:living_entity
+[19:30:13] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:aiming_progress for minecraft:living_entity
+[19:30:13] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:draw_cool_down for minecraft:living_entity
+[19:30:13] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:is_aiming for minecraft:living_entity
+[19:30:13] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:sprint_time for minecraft:living_entity
+[19:30:13] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:is_bolting for minecraft:living_entity
+[19:30:13] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:throwable_using for minecraft:living_entity
+[19:30:14] [main/INFO] [Moonlight/]: Initialized color sets in 42ms
+[19:30:14] [main/INFO] [terrablender/]: Registered region minecraft:overworld to index 0 for type OVERWORLD
+[19:30:14] [main/INFO] [terrablender/]: Registered region minecraft:nether to index 0 for type NETHER
+[19:30:14] [main/INFO] [terrablender/]: Registered region biomesoplenty:overworld_primary to index 1 for type OVERWORLD
+[19:30:14] [main/INFO] [terrablender/]: Registered region biomesoplenty:overworld_secondary to index 2 for type OVERWORLD
+[19:30:14] [main/INFO] [terrablender/]: Registered region biomesoplenty:overworld_rare to index 3 for type OVERWORLD
+[19:30:14] [main/INFO] [terrablender/]: Registered region biomesoplenty:nether_common to index 1 for type NETHER
+[19:30:14] [main/INFO] [terrablender/]: Registered region biomesoplenty:nether_rare to index 2 for type NETHER
+[19:30:14] [main/INFO] [Framework/SYNCED_ENTITY_DATA]: Registered synced data key refurbished_furniture:lock_yaw for refurbished_furniture:seat
+[19:30:14] [modloading-worker-0/INFO] [we.Weather/]: Got IMC []
+[19:30:14] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at de.maxhenkel.corpse.integration.waila.PluginCorpse
+[19:30:14] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at snownee.jade.addon.vanilla.VanillaPlugin
+[19:30:14] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at snownee.jade.addon.universal.UniversalPlugin
+[19:30:14] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at snownee.jade.addon.core.CorePlugin
+[19:30:14] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at xfacthd.framedblocks.common.compat.jade.FramedJadePlugin
+[19:30:14] [main/INFO] [citadel/]: adding citadel surface rules via terrablender...
+[19:30:14] [main/INFO] [citadel/]: Added 0 vanilla biome surface rule types via terrablender
+[19:30:14] [main/INFO] [citadel/]: Added 0 modded biome surface rule types via terrablender
+[19:30:15] [main/INFO] [mojang/YggdrasilAuthenticationService]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[19:30:15] [main/WARN] [ne.mi.co.ForgeHooks/WP]: The following mods have version differences that were not resolved:
+another_furniture (version 1.20.1-3.0.4 -> 1.20.1-3.0.2)
+corpse (version 1.20.1-1.0.23 -> 1.20.1-1.0.21)
+forge (version 47.4.28 -> 47.4.0)
+mcwtrpdoors (version 1.1.4 -> 1.1.5)
+tacz (version 1.1.6-hotfix -> 1.1.7)
+Things may not work well.
+[19:30:16] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/home/runner/work/Fog-survival1337/Fog-survival1337/srv/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23219!/assets/.mcassetsroot' uses unexpected schema
+[19:30:16] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/home/runner/work/Fog-survival1337/Fog-survival1337/srv/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23219!/data/.mcassetsroot' uses unexpected schema
+[19:30:16] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file /home/runner/work/Fog-survival1337/Fog-survival1337/srv/tacz/tacz-pre.toml is not correct. Correcting
+[19:30:16] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gunpack was corrected from null to its default, SimpleCommentedConfig:{}.
+[19:30:16] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gunpack.DefaultPackDebug was corrected from null to its default, false.
+[19:30:16] [main/INFO] [tacz/GunPackFinder]: Start scanning for gun packs in /home/runner/work/Fog-survival1337/Fog-survival1337/srv/tacz
+[19:30:16] [main/INFO] [tacz/GunPackFinder]: - tacz_default_gun, Main namespace: tacz
+[19:30:16] [main/INFO] [tacz/GunPackFinder]: Found 1 possible gunpack(s) and added them to resource set.
+[19:30:16] [main/INFO] [Moonlight/]: Starting runtime resource generation for pack type SERVER_DATA with generators from mods []: []
+[19:30:16] [main/INFO] [Moonlight/]: Finished runtime resources generation for 0 packs in a total of 0 ms
+[19:30:19] [main/INFO] [co.sk.wo.ex.pl.PlatformCommandManager/]: Registering commands with com.sk89q.worldedit.forge.ForgePlatform
+[19:30:19] [main/INFO] [co.gi.al.al.AlexsMobs/]: Adding datapack listener capsid_recipes
+[19:30:19] [Worker-Main-2/ERROR] [minecraft/TagLoader]: Couldn't load tag burnt:flesh as it is missing following references: the_flesh_that_hates:flesh_coublestone (from burnt-1.9.1.4-forge-1.20.1.jar),
+	the_flesh_that_hates:flesh_block (from burnt-1.9.1.4-forge-1.20.1.jar),
+	the_flesh_that_hates:flesh_sand (from burnt-1.9.1.4-forge-1.20.1.jar),
+	the_flesh_that_hates:flesh_tree (from burnt-1.9.1.4-forge-1.20.1.jar),
+	the_flesh_that_hates:flesh_bricks (from burnt-1.9.1.4-forge-1.20.1.jar),
+	the_flesh_that_hates:flesh_pile (from burnt-1.9.1.4-forge-1.20.1.jar),
+	the_flesh_that_hates:tumor (from burnt-1.9.1.4-forge-1.20.1.jar),
+	the_flesh_that_hates:purulent_tumor (from burnt-1.9.1.4-forge-1.20.1.jar),
+	the_flesh_that_hates:purulent (from burnt-1.9.1.4-forge-1.20.1.jar),
+	the_flesh_that_hates:flesh_foliage (from burnt-1.9.1.4-forge-1.20.1.jar),
+	the_flesh_that_hates:flesh_terns (from burnt-1.9.1.4-forge-1.20.1.jar),
+	the_flesh_that_hates:flesh_spike_grass (from burnt-1.9.1.4-forge-1.20.1.jar),
+	the_flesh_that_hates:flesh_grass (from burnt-1.9.1.4-forge-1.20.1.jar),
+	the_flesh_that_hates:flesh_small_grass (from burnt-1.9.1.4-forge-1.20.1.jar)
+[19:30:19] [Worker-Main-2/ERROR] [minecraft/TagLoader]: Couldn't load tag biomeswevegone:grass_blocks as it is missing following references: biomeswevegone:lush_grass_block (from burnt-1.9.1.4-forge-1.20.1.jar)
+[19:30:19] [Worker-Main-2/ERROR] [minecraft/TagLoader]: Couldn't load tag immersive_weathering:grass_blocks as it is missing following references: immersive_weathering:rooted_grass_block (from burnt-1.9.1.4-forge-1.20.1.jar)
+[19:30:19] [Worker-Main-2/ERROR] [minecraft/TagLoader]: Couldn't load tag regions_unexplored:grass_blocks as it is missing following references: regions_unexplored:alpha_grass_block (from burnt-1.9.1.4-forge-1.20.1.jar),
+	regions_unexplored:peat_grass_block (from burnt-1.9.1.4-forge-1.20.1.jar),
+	regions_unexplored:silt_grass_block (from burnt-1.9.1.4-forge-1.20.1.jar)
+[19:30:19] [Worker-Main-2/ERROR] [minecraft/TagLoader]: Couldn't load tag fabric:needs_tool_level_1 as it is missing following references: burnt:burnt_log_smooth (from burnt-1.9.1.4-forge-1.20.1.jar),
+	burnt:burnt_log_broken (from burnt-1.9.1.4-forge-1.20.1.jar),
+	burnt:burning_grass (from burnt-1.9.1.4-forge-1.20.1.jar)
+[19:30:20] [Worker-Main-1/ERROR] [ne.mi.co.ForgeHooks/]: Couldn't parse element loot_tables:burnt:sulphur_loot_ac
+com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown string 'alexscaves:sulfur_dust'
+	at net.minecraft.util.GsonHelper.m_13866_(GsonHelper.java:145) ~[server-1.20.1-20230612.114412-srg.jar%23219!/:?] {re:classloading}
+	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?] {re:mixin}
+	at net.minecraft.util.GsonHelper.m_13874_(GsonHelper.java:145) ~[server-1.20.1-20230612.114412-srg.jar%23219!/:?] {re:classloading}
+	at net.minecraft.util.GsonHelper.m_13909_(GsonHelper.java:153) ~[server-1.20.1-20230612.114412-srg.jar%23219!/:?] {re:classloading}
+	at net.minecraft.world.level.storage.loot.entries.LootItem$Serializer.m_7267_(LootItem.java:55) ~[server-1.20.1-20230612.114412-srg.jar%23219!/:?] {re:classloading}
+	at net.minecraft.world.level.storage.loot.entries.LootItem$Serializer.m_7267_(LootItem.java:40) ~[server-1.20.1-20230612.114412-srg.jar%23219!/:?] {re:classloading}
+	at net.minecraft.world.level.storage.loot.entries.LootPoolSingletonContainer$Serializer.m_5921_(LootPoolSingletonContainer.java:151) ~[server-1.20.1-20230612.114412-srg.jar%23219!/:?] {re:classloading}
+	at net.minecraft.world.level.storage.loot.entries.LootPoolSingletonContainer$Serializer.m_5921_(LootPoolSingletonContainer.java:129) ~[server-1.20.1-20230612.114412-srg.jar%23219!/:?] {re:classloading}
+	at net.minecraft.world.level.storage.loot.entries.LootPoolEntryContainer$Serializer.m_7561_(LootPoolEntryContainer.java:86) ~[server-1.20.1-20230612.114412-srg.jar%23219!/:?] {re:classloading}
+	at net.minecraft.world.level.storage.loot.entries.LootPoolEntryContainer$Serializer.m_7561_(LootPoolEntryContainer.java:74) ~[server-1.20.1-20230612.114412-srg.jar%23219!/:?] {re:classloading}
+	at net.minecraft.world.level.storage.loot.GsonAdapterFactory$JsonAdapter.deserialize(GsonAdapterFactory.java:102) ~[server-1.20.1-20230612.114412-srg.jar%23219!/:?] {re:classloading}
+	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?] {}
+	at com.google.gson.internal.bind.TypeAdapterRuntimeTypeWrapper.read(TypeAdapterRuntimeTypeWrapper.java:40) ~[gson-2.10.jar%2372!/:?] {}
+	at com.google.gson.internal.bind.ArrayTypeAdapter.read(ArrayTypeAdapter.java:72) ~[gson-2.10.jar%2372!/:?] {}
+	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?] {}
+	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?] {}
+	at com.google.gson.Gson.fromJson(Gson.java:1290) ~[gson-2.10.jar%2372!/:?] {}
+	at com.google.gson.internal.bind.TreeTypeAdapter$GsonContextImpl.deserialize(TreeTypeAdapter.java:179) ~[gson-2.10.jar%2372!/:?] {}
+	at net.minecraft.util.GsonHelper.m_13808_(GsonHelper.java:463) ~[server-1.20.1-20230612.114412-srg.jar%23219!/:?] {re:classloading}
+	at net.minecraft.util.GsonHelper.m_13836_(GsonHelper.java:471) ~[server-1.20.1-20230612.114412-srg.jar%23219!/:?] {re:classloading}
+	at net.minecraft.world.level.storage.loot.LootPool$Serializer.deserialize(LootPool.java:192) ~[server-1.20.1-20230612.114412-srg.jar%23219!/:?] {re:classloading}
+	at net.minecraft.world.level.storage.loot.LootPool$Serializer.deserialize(LootPool.java:189) ~[server-1.20.1-20230612.114412-srg.jar%23219!/:?] {re:classloading}
+	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?] {}
+	at com.google.gson.internal.bind.TypeAdapterRuntimeTypeWrapper.read(TypeAdapterRuntimeTypeWrapper.java:40) ~[gson-2.10.jar%2372!/:?] {}
+	at com.google.gson.internal.bind.ArrayTypeAdapter.read(ArrayTypeAdapter.java:72) ~[gson-2.10.jar%2372!/:?] {}
+	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?] {}
+	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?] {}
+	at com.google.gson.Gson.fromJson(Gson.java:1290) ~[gson-2.10.jar%2372!/:?] {}
+	at com.google.gson.internal.bind.TreeTypeAdapter$GsonContextImpl.deserialize(TreeTypeAdapter.java:179) ~[gson-2.10.jar%2372!/:?] {}
+	at net.minecraft.util.GsonHelper.m_13808_(GsonHelper.java:463) ~[server-1.20.1-20230612.114412-srg.jar%23219!/:?] {re:classloading}
+	at net.minecraft.util.GsonHelper.m_13845_(GsonHelper.java:481) ~[server-1.20.1-20230612.114412-srg.jar%23219!/:?] {re:classloading}
+	at net.minecraft.world.level.storage.loot.LootTable$Serializer.deserialize(LootTable.java:294) ~[server-1.20.1-20230612.114412-srg.jar%23219!/:?] {re:classloading}
+	at net.minecraft.world.level.storage.loot.LootTable$Serializer.deserialize(LootTable.java:291) ~[server-1.20.1-20230612.114412-srg.jar%23219!/:?] {re:classloading}
+	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?] {}
+	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?] {}
+	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?] {}
+	at com.google.gson.Gson.fromJson(Gson.java:1261) ~[gson-2.10.jar%2372!/:?] {}
+	at net.minecraftforge.common.ForgeHooks.loadLootTable(ForgeHooks.java:871) ~[forge-1.20.1-47.4.0-universal.jar%23224!/:?] {re:classloading}
+	at net.minecraftforge.common.ForgeHooks.lambda$getLootTableDeserializer$3(ForgeHooks.java:848) ~[forge-1.20.1-47.4.0-universal.jar%23224!/:?] {re:classloading}
+	at net.minecraft.world.level.storage.loot.LootDataType.deserialize(LootDataType.java:45) ~[server-1.20.1-20230612.114412-srg.jar%23219!/:?] {re:classloading}
+	at net.minecraft.world.level.storage.loot.LootDataManager.lambda$scheduleElementParse$4(LootDataManager.java:56) ~[server-1.20.1-20230612.114412-srg.jar%23219!/:?] {re:mixin,re:classloading,pl:mixin:APP:architectury.mixins.json:MixinLootDataManager,pl:mixin:A}
+	at java.util.HashMap.forEach(HashMap.java:1421) ~[?:?] {re:mixin}
+	at net.minecraft.world.level.storage.loot.LootDataManager.m_278660_(LootDataManager.java:55) ~[server-1.20.1-20230612.114412-srg.jar%23219!/:?] {re:mixin,re:classloading,pl:mixin:APP:architectury.mixins.json:MixinLootDataManager,pl:mixin:A}
+	at java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1804) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$AsyncRun.exec(CompletableFuture.java:1796) ~[?:?] {}
+	at java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:373) ~[?:?] {}
+	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1182) ~[?:?] {}
+	at java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1655) ~[?:?] {re:mixin,re:computing_frames}
+	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1622) ~[?:?] {re:mixin,re:computing_frames}
+	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:165) ~[?:?] {re:mixin}
+[19:30:20] [main/WARN] [minecraft/LootDataManager]: Found loot table element validation problem in {loot_tables:arphex:entities/long_legs}.pools[0].entries[0].functions[1]: Parameters [<parameter minecraft:tool>] are not provided in this context
+[19:30:20] [main/WARN] [minecraft/LootDataManager]: Found loot table element validation problem in {loot_tables:arphex:entities/silverfish_spectre}.pools[0].entries[0].functions[1]: Parameters [<parameter minecraft:tool>] are not provided in this context
+[19:30:20] [main/WARN] [minecraft/LootDataManager]: Found loot table element validation problem in {loot_tables:arphex:entities/ant_arsonist}.pools[0].entries[0].functions[1]: Parameters [<parameter minecraft:tool>] are not provided in this context
+[19:30:20] [main/WARN] [minecraft/LootDataManager]: Found loot table element validation problem in {loot_tables:arphex:entities/millipede_marauder}.pools[0].entries[0].functions[1]: Parameters [<parameter minecraft:tool>] are not provided in this context
+[19:30:20] [main/ERROR] [minecraft/RecipeManager]: Parsing error loading recipe burnt:fire_barrel_recipe_ac: com.google.gson.JsonSyntaxException: Unknown item 'alexscaves:sulfur_dust'
+[19:30:20] [main/ERROR] [minecraft/RecipeManager]: Parsing error loading recipe burnt:blaze_barrel_recipe_ac: com.google.gson.JsonSyntaxException: Unknown item 'alexscaves:sulfur'
+[19:30:20] [main/INFO] [minecraft/RecipeManager]: Loaded 19 recipes
+[19:30:20] [main/INFO] [minecraft/AdvancementList]: Loaded 3468 advancements
+[19:30:20] [main/INFO] [at.dy.se.ItemLightLevels/]: Clearing item tag to light level mapping cache
+[19:30:21] [main/WARN] [minecraft/MappedRegistry]: Not all defined tags for registry ResourceKey[minecraft:root / minecraft:worldgen/biome] are present in data pack: mod:crawling_biomes
+[19:30:21] [Server thread/INFO] [minecraft/DedicatedServer]: Starting minecraft server version 1.20.1
+[19:30:21] [Server thread/INFO] [minecraft/DedicatedServer]: Loading properties
+[19:30:21] [Server thread/INFO] [minecraft/DedicatedServer]: Default game type: SURVIVAL
+[19:30:21] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
+[19:30:21] [Server thread/INFO] [minecraft/DedicatedServer]: Starting Minecraft server on *:25565
+[19:30:21] [Server thread/INFO] [minecraft/ServerConnectionListener]: Using epoll channel type
+[19:30:21] [Server thread/WARN] [minecraft/DedicatedServer]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[19:30:21] [Server thread/WARN] [minecraft/DedicatedServer]: The server will make no attempt to authenticate usernames. Beware.
+[19:30:21] [Server thread/WARN] [minecraft/DedicatedServer]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[19:30:21] [Server thread/WARN] [minecraft/DedicatedServer]: To change this, set "online-mode" to "true" in the server.properties file.
+[19:30:21] [Server thread/INFO] [journeymap/]: Loading JourneyMap Forge Configs
+[19:30:21] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file ./world/serverconfig/jei-server.toml is not correct. Correcting
+[19:30:21] [Server thread/INFO] [at.dy.se.mo.PlayerSelfLightSource/]: item config parser identified itemstack 1 torch
+[19:30:21] [Server thread/INFO] [at.dy.se.mo.PlayerSelfLightSource/]: item config parser identified itemstack 1 glowstone
+[19:30:21] [Server thread/INFO] [at.dy.se.mo.PlayerSelfLightSource/]: item config parser finished, item count: 2
+[19:30:21] [Server thread/INFO] [at.dy.se.mo.PlayerSelfLightSource/]: item config parser identified itemstack 1 torch
+[19:30:21] [Server thread/INFO] [at.dy.se.mo.PlayerSelfLightSource/]: item config parser finished, item count: 1
+[19:30:21] [Server thread/INFO] [at.dy.se.mo.DroppedItemsLightSource/]: item config parser identified itemstack 1 torch
+[19:30:21] [Server thread/INFO] [at.dy.se.mo.DroppedItemsLightSource/]: item config parser identified itemstack 1 glowstone
+[19:30:21] [Server thread/INFO] [at.dy.se.mo.DroppedItemsLightSource/]: item config parser finished, item count: 2
+[19:30:21] [Server thread/INFO] [at.dy.se.mo.DroppedItemsLightSource/]: item config parser identified itemstack 1 torch
+[19:30:21] [Server thread/INFO] [at.dy.se.mo.DroppedItemsLightSource/]: item config parser finished, item count: 1
+[19:30:21] [Server thread/INFO] [Framework/]: Loading server configs...
+[19:30:22] [Server thread/INFO] [terrablender/]: Initialized TerraBlender biomes for level stem minecraft:overworld11
+[19:30:22] [Server thread/INFO] [terrablender/]: Initialized TerraBlender biomes for level stem minecraft:overworld
+[19:30:22] [Server thread/INFO] [terrablender/]: Initialized TerraBlender biomes for level stem minecraft:the_nether
+[19:30:22] [Server thread/INFO] [minecraft/DedicatedServer]: Preparing level "world"
+[19:30:23] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
+[19:30:24] [Server thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[19:30:24] [Server thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[19:30:24] [Server thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[19:30:24] [Server thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[19:30:25] [Server thread/INFO] [minecraft/LoggerChunkProgressListener]: Time elapsed: 2249 ms
+[19:30:25] [Server thread/INFO] [minecraft/DedicatedServer]: Done (3.882s)! For help, type "help"
+[19:30:25] [Server thread/INFO] [ne.mi.se.pe.PermissionAPI/]: Successfully initialized permission handler forge:default_handler
+[19:30:25] [Server thread/INFO] [journeymap/]: global (FirstLoaded) Setting config file to version "5.10.3": journeymap.server.global.config
+[19:30:25] [Server thread/INFO] [journeymap/]: global (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.global.config
+[19:30:25] [Server thread/INFO] [journeymap/]: default (FirstLoaded) Setting config file to version "5.10.3": journeymap.server.default.config
+[19:30:25] [Server thread/INFO] [journeymap/]: default (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.default.config
+[19:30:25] [Server thread/INFO] [journeymap/]: minecraft~overworld (Initialized) Setting config file to version "5.10.3": journeymap.server.minecraft~overworld.config
+[19:30:25] [Server thread/INFO] [journeymap/]: minecraft~overworld (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.minecraft~overworld.config
+[19:30:25] [Server thread/INFO] [journeymap/]: arphex~the_webrooms (Initialized) Setting config file to version "5.10.3": journeymap.server.arphex~the_webrooms.config
+[19:30:25] [Server thread/INFO] [journeymap/]: arphex~the_webrooms (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.arphex~the_webrooms.config
+[19:30:25] [Server thread/INFO] [journeymap/]: minecraft~overworld11 (Initialized) Setting config file to version "5.10.3": journeymap.server.minecraft~overworld11.config
+[19:30:25] [Server thread/INFO] [journeymap/]: minecraft~overworld11 (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.minecraft~overworld11.config
+[19:30:25] [Server thread/INFO] [journeymap/]: minecraft~the_end (Initialized) Setting config file to version "5.10.3": journeymap.server.minecraft~the_end.config
+[19:30:25] [Server thread/INFO] [journeymap/]: minecraft~the_end (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.minecraft~the_end.config
+[19:30:25] [Server thread/INFO] [journeymap/]: minecraft~the_nether (Initialized) Setting config file to version "5.10.3": journeymap.server.minecraft~the_nether.config
+[19:30:25] [Server thread/INFO] [journeymap/]: minecraft~the_nether (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.minecraft~the_nether.config
+[19:30:25] [Server thread/INFO] [journeymap/]: arphex~the_crawling (Initialized) Setting config file to version "5.10.3": journeymap.server.arphex~the_crawling.config
+[19:30:25] [Server thread/INFO] [journeymap/]: arphex~the_crawling (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.arphex~the_crawling.config
+[manager] Server ready
+[19:30:27] [Netty Epoll Server IO #1/INFO] [ne.mi.se.ServerLifecycleHooks/SERVERHOOKS]: Disconnecting Player (server is still starting): literal{Server is still starting! Please wait before reconnecting.}
+[manager] Minecraft status check failed: Invalid Minecraft status JSON
+[manager] Starting Pinggy (token supplied)
+[19:30:28] [Forge Version Check/WARN] [ne.mi.fm.VersionChecker/]: Failed to process update information
+java.net.http.HttpTimeoutException: request timed out
+	at jdk.internal.net.http.HttpClientImpl.send(HttpClientImpl.java:898) ~[java.net.http:?] {}
+	at jdk.internal.net.http.HttpClientFacade.send(HttpClientFacade.java:133) ~[java.net.http:?] {}
+	at net.minecraftforge.fml.VersionChecker$1.openUrlString(VersionChecker.java:142) ~[fmlcore-1.20.1-47.4.0.jar%23220!/:?] {}
+	at net.minecraftforge.fml.VersionChecker$1.process(VersionChecker.java:180) ~[fmlcore-1.20.1-47.4.0.jar%23220!/:?] {}
+	at java.lang.Iterable.forEach(Iterable.java:75) ~[?:?] {re:mixin}
+	at net.minecraftforge.fml.VersionChecker$1.run(VersionChecker.java:117) ~[fmlcore-1.20.1-47.4.0.jar%23220!/:?] {}
+[19:30:28] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mcwstairs] Starting version check at https://raw.githubusercontent.com/sketchmacaw/macawsmods/master/stairs.json
+[19:30:28] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mcwstairs] Found status: OUTDATED Current: 1.0.1 Target: 1.0.2
+[19:30:28] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mr_epicterrain] Starting version check at https://api.modrinth.com/updates/7qSJGSHp/forge_updates.json
+[19:30:28] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mr_epicterrain] Found status: BETA_OUTDATED Current: 0.2.5 Target: 0.3.0+mod
+[19:30:28] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mcwdoors] Starting version check at https://raw.githubusercontent.com/sketchmacaw/macawsmods/master/doors.json
+[19:30:28] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mcwdoors] Found status: UP_TO_DATE Current: 1.1.2 Target: null
+[19:30:28] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
+[19:30:28] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [forge] Found status: OUTDATED Current: 47.4.0 Target: 47.4.28
+[19:30:28] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [corpse] Starting version check at https://update.maxhenkel.de/forge/corpse
+[19:30:29] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [corpse] Found status: OUTDATED Current: 1.20.1-1.0.21 Target: 1.20.1-1.0.23
+[19:30:29] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [burnt] Starting version check at https://github.com/pxlbnk/burnt-1.8.0/blob/8a532a9be3385ab08c74f55f21cd8f25f5a2f031/burnt_update.json
+[19:30:30] [Forge Version Check/WARN] [ne.mi.fm.VersionChecker/]: Failed to process update information
+com.google.gson.JsonSyntaxException: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was STRING at line 9 column 1 path $
+	at com.google.gson.Gson.fromJson(Gson.java:1226) ~[gson-2.10.jar%2372!/:?] {}
+	at com.google.gson.Gson.fromJson(Gson.java:1124) ~[gson-2.10.jar%2372!/:?] {}
+	at com.google.gson.Gson.fromJson(Gson.java:1034) ~[gson-2.10.jar%2372!/:?] {}
+	at com.google.gson.Gson.fromJson(Gson.java:969) ~[gson-2.10.jar%2372!/:?] {}
+	at net.minecraftforge.fml.VersionChecker$1.process(VersionChecker.java:186) ~[fmlcore-1.20.1-47.4.0.jar%23220!/:?] {}
+	at java.lang.Iterable.forEach(Iterable.java:75) ~[?:?] {re:mixin}
+	at net.minecraftforge.fml.VersionChecker$1.run(VersionChecker.java:117) ~[fmlcore-1.20.1-47.4.0.jar%23220!/:?] {}
+Caused by: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was STRING at line 9 column 1 path $
+	at com.google.gson.stream.JsonReader.beginObject(JsonReader.java:393) ~[gson-2.10.jar%2372!/:?] {}
+	at com.google.gson.internal.bind.MapTypeAdapterFactory$Adapter.read(MapTypeAdapterFactory.java:182) ~[gson-2.10.jar%2372!/:?] {}
+	at com.google.gson.internal.bind.MapTypeAdapterFactory$Adapter.read(MapTypeAdapterFactory.java:144) ~[gson-2.10.jar%2372!/:?] {}
+	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?] {}
+	... 6 more
+[19:30:30] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mcwtrpdoors] Starting version check at https://raw.githubusercontent.com/sketchmacaw/macawsmods/master/trapdoors.json
+[19:30:30] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mcwtrpdoors] Found status: UP_TO_DATE Current: 1.1.5 Target: null
+[19:30:30] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mcwfurnitures] Starting version check at https://raw.githubusercontent.com/sketchmacaw/macawsmods/master/furniture.json
+[19:30:30] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mcwfurnitures] Found status: OUTDATED Current: 3.3.0 Target: 3.4.1
+[manager] Tunnel: tcp://amagy-20-125-228-212.run.pinggy-free.link:46001
+[19:30:42] [Server thread/WARN] [ModernFix/]: Dedicated server took 51.701 seconds to load
+[19:30:44] [Server thread/INFO] [coroutil/]: CoroUtil detected Serene Seasons Installed for use
