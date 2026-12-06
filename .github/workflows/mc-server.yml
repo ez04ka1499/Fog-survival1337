@@ -193,12 +193,20 @@ jobs:
 
           def extract_mods(archive):
               destination = SRV / "mods"
-              with tarfile.open(archive, "r:gz") as bundle:
-                  for member in bundle.getmembers():
-                      safe_target(destination, member.name)
-                      if not (member.isfile() or member.isdir()):
-                          raise RuntimeError("Links/special files not allowed in mods archive")
-                  bundle.extractall(destination, filter="data")
+              if archive.suffix == ".zip":
+                  with zipfile.ZipFile(archive) as bundle:
+                      for info in bundle.infolist():
+                          safe_target(destination, info.filename)
+                          if info.is_dir():
+                              continue
+                      bundle.extractall(destination)
+              else:
+                  with tarfile.open(archive, "r:gz") as bundle:
+                      for member in bundle.getmembers():
+                          safe_target(destination, member.name)
+                          if not (member.isfile() or member.isdir()):
+                              raise RuntimeError("Links/special files not allowed in mods archive")
+                      bundle.extractall(destination, filter="data")
               if any(p.parent != destination for p in destination.rglob("*.jar")):
                   raise RuntimeError("JAR files must be at archive root")
 
@@ -307,7 +315,11 @@ jobs:
               (SRV / "mods").mkdir(exist_ok=True)
               copy_tree(ROOT / "mods", SRV / "mods")
               archive = Path("/tmp/mods.tar.gz")
-              if release_asset("mods-pack", "mods.tar.gz", archive, optional=True):
+              loaded = release_asset("mods-pack", "mods.tar.gz", archive, optional=True)
+              if not loaded:
+                  archive = Path("/tmp/mods.zip")
+                  loaded = release_asset("mods-pack", "mods.zip", archive, optional=True)
+              if loaded:
                   extract_mods(archive)
               for jar in sorted((SRV / "mods").glob("*.jar")):
                   message("Mod: " + jar.name)
@@ -541,7 +553,6 @@ jobs:
               health_failed_since = None
               configs_exported = False
               queue_address("")
-              next_world_save = time.monotonic() + 20 * 60
               while process.poll() is None and not stopping.is_set():
                   now = time.monotonic()
                   if server_shutdown.is_set():
@@ -582,15 +593,6 @@ jobs:
                           poll_command()
                       except Exception as error:
                           message("Command relay: " + str(error))
-                      if now >= next_world_save and not stopping.is_set():
-                          try:
-                              send("save-all flush")
-                              time.sleep(8)
-                              if not stopping.is_set():
-                                  push_world("MC: autosave world [skip ci]")
-                          except Exception as error:
-                              message("World autosave failed: " + str(error))
-                          next_world_save = time.monotonic() + 20 * 60
                   if now >= next_log and not stopping.is_set():
                       try:
                           publish_logs()
@@ -626,36 +628,6 @@ jobs:
           def git(*args):
               subprocess.run(["git", *args], check=True, timeout=180)
 
-          def push_world(commit_message):
-              if not (SRV / "world/level.dat").is_file():
-                  message("World autosave skipped: srv/world/level.dat missing")
-                  return False
-              git("fetch", "origin", BRANCH)
-              git("reset", "--hard", "FETCH_HEAD")
-              target = ROOT / "world"
-              if target.exists():
-                  shutil.rmtree(target)
-              copy_tree(SRV / "world", target)
-              (target / "session.lock").unlink(missing_ok=True)
-              git("config", "user.name", "MC Bot")
-              git("config", "user.email", "mc-bot@users.noreply.github.com")
-              git("add", "-f", "--", "world")
-              result = subprocess.run(["git", "diff", "--cached", "--quiet"], timeout=30)
-              if result.returncode == 0:
-                  message("World unchanged since last save")
-                  return True
-              if result.returncode != 1:
-                  raise RuntimeError("git diff failed")
-              git("commit", "-m", commit_message)
-              for attempt in range(5):
-                  result = subprocess.run(["git", "push", "origin", f"HEAD:refs/heads/{BRANCH}"], timeout=180)
-                  if result.returncode == 0:
-                      message("World saved to repository")
-                      return True
-                  git("pull", "--rebase", "origin", BRANCH)
-                  time.sleep(3)
-              raise RuntimeError("World push failed after retries; will retry on next autosave")
-
           def save_repository(clean_shutdown):
               git("fetch", "origin", BRANCH)
               git("reset", "--hard", "FETCH_HEAD")
@@ -668,16 +640,14 @@ jobs:
               for name in ("ops.json", "whitelist.json", "banned-players.json", "banned-ips.json"):
                   if not (ROOT / name).exists() and (SRV / name).exists():
                       shutil.copy2(SRV / name, ROOT / name)
-              if (SRV / "world/level.dat").is_file():
+              if clean_shutdown and (SRV / "world/level.dat").is_file():
                   target = ROOT / "world"
                   if target.exists():
                       shutil.rmtree(target)
                   copy_tree(SRV / "world", target)
                   (target / "session.lock").unlink(missing_ok=True)
-                  if not clean_shutdown:
-                      message("Unclean shutdown detected; saving world anyway")
               else:
-                  message("Not replacing repository world: level.dat missing; use recovery artifact")
+                  message("Not replacing repository world: shutdown unclean or level.dat missing; use recovery artifact")
               (ROOT / "tunnel.txt").write_text("")
               (ROOT / "command.txt").write_text("\n")
               with log_lock:
@@ -760,44 +730,6 @@ jobs:
       - name: Run Minecraft and save data
         timeout-minutes: 330
         run: python3 -u /tmp/mc-manager.py
-
-      - name: Emergency save world
-        if: always()
-        continue-on-error: true
-        timeout-minutes: 10
-        run: |
-          set -uo pipefail
-          if [ ! -f srv/world/level.dat ]; then
-            echo "No srv/world/level.dat; nothing to save"
-            exit 0
-          fi
-          git config user.name "MC Bot"
-          git config user.email "mc-bot@users.noreply.github.com"
-          rm -f .git/index.lock
-          git rebase --abort 2>/dev/null || true
-          git fetch origin "${GITHUB_REF_NAME}" || true
-          git reset --hard FETCH_HEAD || true
-          rm -rf world
-          mkdir -p world
-          cp -a srv/world/. world/
-          rm -f world/session.lock
-          git add -f -- world
-          if git diff --cached --quiet; then
-            echo "World already up to date"
-            exit 0
-          fi
-          git commit -m "MC: emergency world save [skip ci]"
-          for i in 1 2 3 4 5; do
-            if git push origin "HEAD:refs/heads/${GITHUB_REF_NAME}"; then
-              echo "World saved"
-              exit 0
-            fi
-            git fetch origin "${GITHUB_REF_NAME}" || true
-            git pull --rebase origin "${GITHUB_REF_NAME}" || true
-            sleep 3
-          done
-          echo "World push failed"
-          exit 1
 
       - name: Prepare recovery archive
         if: always()
