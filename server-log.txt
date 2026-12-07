@@ -1,79 +1,3 @@
-[11:26:05] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:is_aiming for minecraft:living_entity
-[11:26:05] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:sprint_time for minecraft:living_entity
-[11:26:05] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:is_bolting for minecraft:living_entity
-[11:26:05] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:throwable_using for minecraft:living_entity
-[11:26:05] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [journeymap] Found status: AHEAD Current: 5.10.3 Target: null
-[11:26:05] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mcwstairs] Starting version check at https://raw.githubusercontent.com/sketchmacaw/macawsmods/master/stairs.json
-[11:26:06] [main/INFO] [Moonlight/]: Initialized color sets in 28ms
-[11:26:06] [main/INFO] [terrablender/]: Registered region minecraft:overworld to index 0 for type OVERWORLD
-[11:26:06] [main/INFO] [terrablender/]: Registered region minecraft:nether to index 0 for type NETHER
-[11:26:06] [main/INFO] [terrablender/]: Registered region biomesoplenty:overworld_primary to index 1 for type OVERWORLD
-[11:26:06] [main/INFO] [terrablender/]: Registered region biomesoplenty:overworld_secondary to index 2 for type OVERWORLD
-[11:26:06] [main/INFO] [terrablender/]: Registered region biomesoplenty:overworld_rare to index 3 for type OVERWORLD
-[11:26:06] [main/INFO] [terrablender/]: Registered region biomesoplenty:nether_common to index 1 for type NETHER
-[11:26:06] [main/INFO] [terrablender/]: Registered region biomesoplenty:nether_rare to index 2 for type NETHER
-[11:26:06] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mcwstairs] Found status: OUTDATED Current: 1.0.1 Target: 1.0.2
-[11:26:06] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mr_epicterrain] Starting version check at https://api.modrinth.com/updates/7qSJGSHp/forge_updates.json
-[11:26:06] [main/INFO] [Framework/SYNCED_ENTITY_DATA]: Registered synced data key refurbished_furniture:lock_yaw for refurbished_furniture:seat
-[11:26:06] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mr_epicterrain] Found status: BETA_OUTDATED Current: 0.2.5 Target: 0.3.0+mod
-[11:26:06] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mcwdoors] Starting version check at https://raw.githubusercontent.com/sketchmacaw/macawsmods/master/doors.json
-[11:26:06] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mcwdoors] Found status: UP_TO_DATE Current: 1.1.2 Target: null
-[11:26:06] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
-[11:26:06] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [forge] Found status: OUTDATED Current: 47.4.0 Target: 47.4.28
-[11:26:06] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [corpse] Starting version check at https://update.maxhenkel.de/forge/corpse
-[11:26:06] [modloading-worker-0/INFO] [we.Weather/]: Got IMC []
-[11:26:06] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at de.maxhenkel.corpse.integration.waila.PluginCorpse
-[11:26:06] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at snownee.jade.addon.vanilla.VanillaPlugin
-[11:26:06] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at snownee.jade.addon.universal.UniversalPlugin
-[11:26:06] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at snownee.jade.addon.core.CorePlugin
-[11:26:06] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at xfacthd.framedblocks.common.compat.jade.FramedJadePlugin
-[11:26:06] [main/INFO] [citadel/]: adding citadel surface rules via terrablender...
-[11:26:06] [main/INFO] [citadel/]: Added 0 vanilla biome surface rule types via terrablender
-[11:26:06] [main/INFO] [citadel/]: Added 0 modded biome surface rule types via terrablender
-[11:26:07] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [corpse] Found status: OUTDATED Current: 1.20.1-1.0.21 Target: 1.20.1-1.0.23
-[11:26:07] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [burnt] Starting version check at https://github.com/pxlbnk/burnt-1.8.0/blob/8a532a9be3385ab08c74f55f21cd8f25f5a2f031/burnt_update.json
-[11:26:07] [main/INFO] [mojang/YggdrasilAuthenticationService]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
-[11:26:07] [Forge Version Check/WARN] [ne.mi.fm.VersionChecker/]: Failed to process update information
-com.google.gson.JsonSyntaxException: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was STRING at line 9 column 1 path $
-	at com.google.gson.Gson.fromJson(Gson.java:1226) ~[gson-2.10.jar%2372!/:?] {}
-	at com.google.gson.Gson.fromJson(Gson.java:1124) ~[gson-2.10.jar%2372!/:?] {}
-	at com.google.gson.Gson.fromJson(Gson.java:1034) ~[gson-2.10.jar%2372!/:?] {}
-	at com.google.gson.Gson.fromJson(Gson.java:969) ~[gson-2.10.jar%2372!/:?] {}
-	at net.minecraftforge.fml.VersionChecker$1.process(VersionChecker.java:186) ~[fmlcore-1.20.1-47.4.0.jar%23224!/:?] {}
-	at java.lang.Iterable.forEach(Iterable.java:75) ~[?:?] {re:mixin}
-	at net.minecraftforge.fml.VersionChecker$1.run(VersionChecker.java:117) ~[fmlcore-1.20.1-47.4.0.jar%23224!/:?] {}
-Caused by: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was STRING at line 9 column 1 path $
-	at com.google.gson.stream.JsonReader.beginObject(JsonReader.java:393) ~[gson-2.10.jar%2372!/:?] {}
-	at com.google.gson.internal.bind.MapTypeAdapterFactory$Adapter.read(MapTypeAdapterFactory.java:182) ~[gson-2.10.jar%2372!/:?] {}
-	at com.google.gson.internal.bind.MapTypeAdapterFactory$Adapter.read(MapTypeAdapterFactory.java:144) ~[gson-2.10.jar%2372!/:?] {}
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?] {}
-	... 6 more
-[11:26:07] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mcwtrpdoors] Starting version check at https://raw.githubusercontent.com/sketchmacaw/macawsmods/master/trapdoors.json
-[11:26:07] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mcwtrpdoors] Found status: UP_TO_DATE Current: 1.1.5 Target: null
-[11:26:07] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mcwfurnitures] Starting version check at https://raw.githubusercontent.com/sketchmacaw/macawsmods/master/furniture.json
-[11:26:07] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mcwfurnitures] Found status: OUTDATED Current: 3.3.0 Target: 3.4.1
-[11:26:07] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/home/runner/work/Fog-survival1337/Fog-survival1337/srv/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23223!/assets/.mcassetsroot' uses unexpected schema
-[11:26:07] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/home/runner/work/Fog-survival1337/Fog-survival1337/srv/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23223!/data/.mcassetsroot' uses unexpected schema
-[11:26:07] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file /home/runner/work/Fog-survival1337/Fog-survival1337/srv/tacz/tacz-pre.toml is not correct. Correcting
-[11:26:07] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gunpack was corrected from null to its default, SimpleCommentedConfig:{}.
-[11:26:07] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gunpack.DefaultPackDebug was corrected from null to its default, false.
-[11:26:08] [main/INFO] [tacz/GunPackFinder]: Start scanning for gun packs in /home/runner/work/Fog-survival1337/Fog-survival1337/srv/tacz
-[11:26:08] [main/INFO] [tacz/GunPackFinder]: - tacz_default_gun, Main namespace: tacz
-[11:26:08] [main/INFO] [tacz/GunPackFinder]: Found 1 possible gunpack(s) and added them to resource set.
-[11:26:08] [main/INFO] [Moonlight/]: Starting runtime resource generation for pack type SERVER_DATA with generators from mods [immersive_weathering]: [com.ordana.immersive_weathering.dynamicpack.ServerDynamicResourcesHandler@5f9e3f9d]
-[11:26:08] [main/INFO] [Moonlight/]: Generating runtime assets for pack Immersive Weathering Generated Pack (immersive_weathering)
-[11:26:08] [main/INFO] [co.or.im.ImmersiveWeathering/]: Generated runtime SERVER_DATA for pack Immersive Weathering Generated Pack (immersive_weathering) in: 42 ms (multithreaded)
-[11:26:08] [main/INFO] [Moonlight/]: Finished runtime resources generation for 1 packs in a total of 43 ms
-[11:26:09] [main/INFO] [co.sk.wo.ex.pl.PlatformCommandManager/]: Registering commands with com.sk89q.worldedit.forge.ForgePlatform
-[11:26:09] [main/INFO] [co.gi.al.al.AlexsMobs/]: Adding datapack listener capsid_recipes
-[11:26:09] [Worker-Main-3/ERROR] [minecraft/TagLoader]: Couldn't load tag burnt:flesh as it is missing following references: the_flesh_that_hates:flesh_coublestone (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:flesh_block (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:flesh_sand (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:flesh_tree (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:flesh_bricks (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:flesh_pile (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:tumor (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:purulent_tumor (from burnt-1.9.1.4-forge-1.20.1.jar),
 	the_flesh_that_hates:purulent (from burnt-1.9.1.4-forge-1.20.1.jar),
 	the_flesh_that_hates:flesh_foliage (from burnt-1.9.1.4-forge-1.20.1.jar),
 	the_flesh_that_hates:flesh_terns (from burnt-1.9.1.4-forge-1.20.1.jar),
@@ -348,3 +272,79 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [manager] World and settings saved to repository
 [11:52:26] [Server thread/INFO] [minecraft/MinecraftServer]: [TWIX_EXTRATOP: Set own game mode to Spectator Mode]
 [11:52:44] [Server thread/INFO] [minecraft/MinecraftServer]: [TWIX_EXTRATOP: Set own game mode to Survival Mode]
+[11:53:51] [Server thread/INFO] [minecraft/MinecraftServer]: illkob has made the advancement [The Horror Has Arrived]
+[11:53:51] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:werewolf but it was marked as removed already
+[11:53:52] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:cursed_scarecrow but it was marked as removed already
+[11:53:52] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:cursed_scarecrow but it was marked as removed already
+[11:53:52] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:cursed_scarecrow but it was marked as removed already
+[11:53:52] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:ghost but it was marked as removed already
+[11:53:52] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:freddy_krueger but it was marked as removed already
+[11:53:52] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:freddy_krueger but it was marked as removed already
+[11:53:52] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:freddy_krueger but it was marked as removed already
+[11:53:52] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:fritz but it was marked as removed already
+[11:53:52] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:fritz but it was marked as removed already
+[11:53:52] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:fritz but it was marked as removed already
+[11:53:52] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:werewolf but it was marked as removed already
+[11:53:52] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:treater but it was marked as removed already
+[11:53:52] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:treater but it was marked as removed already
+[11:53:52] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:pinhead but it was marked as removed already
+[11:53:52] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:deadly_sphere but it was marked as removed already
+[11:53:52] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:deadly_sphere but it was marked as removed already
+[11:53:52] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:demon but it was marked as removed already
+[11:53:52] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:witch but it was marked as removed already
+[11:53:52] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:witch but it was marked as removed already
+[11:53:52] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:severed_hand but it was marked as removed already
+[11:53:52] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:vampire_bat but it was marked as removed already
+[11:53:52] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:vampire_bat but it was marked as removed already
+[11:53:52] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:vampire_bat but it was marked as removed already
+[11:53:52] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:vampire_bat but it was marked as removed already
+[11:53:53] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:witch but it was marked as removed already
+[11:53:53] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:witch but it was marked as removed already
+[11:53:53] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:witch but it was marked as removed already
+[11:53:53] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:witch but it was marked as removed already
+[11:53:53] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:ghost but it was marked as removed already
+[11:53:53] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:ghost but it was marked as removed already
+[11:53:53] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:ghost but it was marked as removed already
+[11:53:53] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:swamp_thing but it was marked as removed already
+[11:53:53] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:mad_professor but it was marked as removed already
+[11:53:53] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:mad_professor but it was marked as removed already
+[11:53:53] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:mad_professor but it was marked as removed already
+[11:53:53] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:mad_professor but it was marked as removed already
+[11:53:53] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:ghost but it was marked as removed already
+[11:53:53] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:ghost but it was marked as removed already
+[11:53:53] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:ghost but it was marked as removed already
+[11:53:53] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:mummy but it was marked as removed already
+[11:53:53] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:mummy but it was marked as removed already
+[11:53:53] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:mummy but it was marked as removed already
+[11:53:53] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:mummy but it was marked as removed already
+[11:53:53] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:clown but it was marked as removed already
+[11:53:53] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:clown but it was marked as removed already
+[11:53:53] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:clown but it was marked as removed already
+[11:53:53] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:clown but it was marked as removed already
+[11:53:53] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:mummy but it was marked as removed already
+[11:53:53] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:mummy but it was marked as removed already
+[11:53:53] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:mummy but it was marked as removed already
+[11:53:53] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:mummy but it was marked as removed already
+[11:53:53] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:mummy but it was marked as removed already
+[11:53:53] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:mummy but it was marked as removed already
+[11:53:53] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:mummy but it was marked as removed already
+[11:53:53] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:mummy but it was marked as removed already
+[11:53:53] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:mad_professor but it was marked as removed already
+[11:53:53] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:mad_professor but it was marked as removed already
+[11:53:53] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:mad_professor but it was marked as removed already
+[11:53:53] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:mummy but it was marked as removed already
+[11:53:54] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:treater but it was marked as removed already
+[11:53:54] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:headless_horseman but it was marked as removed already
+[11:53:54] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:headless_horseman but it was marked as removed already
+[11:53:54] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:headless_horseman but it was marked as removed already
+[11:53:54] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:vampire_bat but it was marked as removed already
+[11:53:54] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:vampire_bat but it was marked as removed already
+[11:53:54] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:vampire_bat but it was marked as removed already
+[11:53:54] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:vampire_bat but it was marked as removed already
+[11:53:56] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:vampire_bat but it was marked as removed already
+[11:53:56] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:vampire_bat but it was marked as removed already
+[11:53:56] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:vampire_bat but it was marked as removed already
+[11:53:56] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:vampire_bat but it was marked as removed already
+[11:54:01] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:treater but it was marked as removed already
+[11:54:01] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:treater but it was marked as removed already
+[11:54:01] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:treater but it was marked as removed already
