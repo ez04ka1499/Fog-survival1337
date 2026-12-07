@@ -1845,6 +1845,12 @@
     },
     "done": true
   },
+  "intensehorror:the_horror_has_arrived": {
+    "criteria": {
+      "the_horror_has_arrived": "2026-12-07 11:53:51 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/granite_stairs": {
     "criteria": {
       "has_granite": "2026-12-07 11:30:46 +0000"
