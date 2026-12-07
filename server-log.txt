@@ -1,4 +1,3 @@
-[09:23:05] [Server thread/WARN] [minecraft/DedicatedServer]: To change this, set "online-mode" to "true" in the server.properties file.
 [09:23:05] [Server thread/INFO] [journeymap/]: Loading JourneyMap Forge Configs
 [09:23:05] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file ./world/serverconfig/jei-server.toml is not correct. Correcting
 [09:23:05] [Server thread/INFO] [at.dy.se.mo.PlayerSelfLightSource/]: item config parser identified itemstack 1 torch
@@ -348,3 +347,4 @@
 [10:41:17] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
 [10:41:17] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [10:41:17] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
+[manager] World and settings saved to repository
