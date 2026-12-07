@@ -1,4 +1,3 @@
-	the_flesh_that_hates:purulent (from burnt-1.9.1.4-forge-1.20.1.jar),
 	the_flesh_that_hates:flesh_foliage (from burnt-1.9.1.4-forge-1.20.1.jar),
 	the_flesh_that_hates:flesh_terns (from burnt-1.9.1.4-forge-1.20.1.jar),
 	the_flesh_that_hates:flesh_spike_grass (from burnt-1.9.1.4-forge-1.20.1.jar),
@@ -348,3 +347,4 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [11:54:01] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:treater but it was marked as removed already
 [11:54:01] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:treater but it was marked as removed already
 [11:54:01] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:treater but it was marked as removed already
+[11:55:42] [Server thread/INFO] [minecraft/Villager]: Villager VillagerEntityMCA['Erna'/7504, l='ServerLevel[Fog world]', x=891.52, y=64.00, z=844.75] died, message: 'Erna was slain by Swamp Thing'
