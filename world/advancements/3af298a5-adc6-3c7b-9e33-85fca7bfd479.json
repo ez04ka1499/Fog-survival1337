@@ -1983,6 +1983,12 @@
     },
     "done": true
   },
+  "intensehorror:survived_the_nightmare": {
+    "criteria": {
+      "survived_the_nightmare": "2026-12-07 12:03:12 +0000"
+    },
+    "done": true
+  },
   "minecraft:story/upgrade_tools": {
     "criteria": {
       "stone_pickaxe": "2026-12-07 11:29:38 +0000"
