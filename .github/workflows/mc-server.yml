@@ -552,6 +552,7 @@ jobs:
               next_log = next_health = 0
               health_failed_since = None
               configs_exported = False
+              next_world_save = time.monotonic() + 15 * 60
               queue_address("")
               while process.poll() is None and not stopping.is_set():
                   now = time.monotonic()
@@ -593,6 +594,15 @@ jobs:
                           poll_command()
                       except Exception as error:
                           message("Command relay: " + str(error))
+                      if now >= next_world_save:
+                          try:
+                              send("save-all flush")
+                              time.sleep(5)
+                              save_repository(True)
+                              message("World autosaved")
+                          except Exception as error:
+                              message("World autosave failed: " + str(error))
+                          next_world_save = time.monotonic() + 15 * 60
                   if now >= next_log and not stopping.is_set():
                       try:
                           publish_logs()
@@ -640,14 +650,14 @@ jobs:
               for name in ("ops.json", "whitelist.json", "banned-players.json", "banned-ips.json"):
                   if not (ROOT / name).exists() and (SRV / name).exists():
                       shutil.copy2(SRV / name, ROOT / name)
-              if clean_shutdown and (SRV / "world/level.dat").is_file():
+              if (SRV / "world/level.dat").is_file():
                   target = ROOT / "world"
                   if target.exists():
                       shutil.rmtree(target)
                   copy_tree(SRV / "world", target)
                   (target / "session.lock").unlink(missing_ok=True)
               else:
-                  message("Not replacing repository world: shutdown unclean or level.dat missing; use recovery artifact")
+                  message("No level.dat in srv/world; keeping repository world")
               (ROOT / "tunnel.txt").write_text("")
               (ROOT / "command.txt").write_text("\n")
               with log_lock:
