@@ -1,5 +1,4 @@
 [09:23:08] [Server thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
-[09:23:08] [Server thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
 [09:23:08] [Server thread/INFO] [minecraft/LoggerChunkProgressListener]: Time elapsed: 1890 ms
 [09:23:08] [Server thread/INFO] [minecraft/DedicatedServer]: Done (3.073s)! For help, type "help"
 [09:23:08] [Server thread/INFO] [ne.mi.se.pe.PermissionAPI/]: Successfully initialized permission handler forge:default_handler
@@ -348,3 +347,4 @@
 [10:51:38] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
 [10:51:38] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [10:51:38] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
+[manager] World and settings saved to repository
