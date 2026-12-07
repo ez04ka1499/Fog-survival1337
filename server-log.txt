@@ -1,7 +1,3 @@
-[07:52:32] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:flint_knife Expected: 3678 Got: 5846
-[07:52:32] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:iron_knife Expected: 3679 Got: 5847
-[07:52:32] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:diamond_knife Expected: 3680 Got: 5848
-[07:52:32] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:netherite_knife Expected: 3681 Got: 5849
 [07:52:32] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:golden_knife Expected: 3682 Got: 5850
 [07:52:32] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:straw Expected: 3683 Got: 5851
 [07:52:32] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:canvas Expected: 3684 Got: 5852
@@ -348,3 +344,7 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [07:54:10] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
 [07:54:10] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [07:54:10] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
+[07:54:24] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: TWIX_EXTRATOP lost connection: Disconnected
+[07:54:24] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP left the game
+[manager] World and settings saved to repository
+[manager] World autosaved
