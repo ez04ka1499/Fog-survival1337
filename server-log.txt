@@ -1,7 +1,3 @@
-[11:25:54] [main/INFO] [ModernFix/]: Loaded configuration file for ModernFix 5.21.0+mc1.20.1: 88 options available, 0 override(s) found
-[11:25:54] [main/INFO] [ModernFix/]: Applying Nashorn fix
-[11:25:54] [main/INFO] [ModernFix/]: Applied Forge config corruption patch
-[11:25:54] [main/INFO] [Embeddium/]: Loaded configuration file for Embeddium: 100 options available, 0 override(s) found
 [11:25:54] [main/WARN] [mixin/]: Reference map 'coroutil.refmap.json' for coroutil.mixins.json could not be read. If this is a development environment you can ignore this message
 [11:25:54] [main/WARN] [mixin/]: Error loading class: net/mehvahdjukaar/supplementaries/common/entities/SlimeBallEntity (java.lang.ClassNotFoundException: net.mehvahdjukaar.supplementaries.common.entities.SlimeBallEntity)
 [11:25:55] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.4.1).
@@ -348,3 +344,7 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [11:38:33] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <illkob> там павук
 [11:38:34] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> шо ты маленький привет
 [11:38:38] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> шо ты плачешь или нет
+[11:38:45] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> шо ты лысый КАКИ КАКИ?
+[11:38:49] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> А НУ ПОШЁЛ ОТСЮДА
+[11:38:58] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> ИДИ ТЫ СМЕЯЛСЯ. ИДИ К ПАУКУ
+[11:39:03] [Server thread/INFO] [minecraft/MinecraftServer]: illkob was slain by TWIX_EXTRATOP
