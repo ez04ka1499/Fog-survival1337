@@ -1,0 +1,1 @@
+tcp://covzk-52-242-243-0.run.pinggy-free.link:38019
