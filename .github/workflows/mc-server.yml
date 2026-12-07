@@ -650,6 +650,7 @@ jobs:
                               stopping.wait(10)
                               if not stopping.is_set():
                                   save_repository()
+                                  message("World saved (player left)")
                                   next_health      = time.monotonic() + 5
                                   next_world_save  = time.monotonic() + AUTOSAVE_INTERVAL
                           except Exception as error:
