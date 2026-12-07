@@ -1,4 +1,3 @@
-[09:23:05] [main/INFO] [co.or.im.ImmersiveWeathering/]: Loaded 14 liquid generators configurations
 [09:23:05] [Server thread/INFO] [minecraft/DedicatedServer]: Starting minecraft server version 1.20.1
 [09:23:05] [Server thread/INFO] [minecraft/DedicatedServer]: Loading properties
 [09:23:05] [Server thread/INFO] [minecraft/DedicatedServer]: Default game type: SURVIVAL
@@ -348,3 +347,4 @@
 [10:36:05] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
 [10:36:05] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [10:36:05] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
+[manager] World and settings saved to repository
