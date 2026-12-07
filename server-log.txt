@@ -1,4 +1,3 @@
-[06:56:41] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:white_hanging_canvas_sign Expected: 3647 Got: 5815
 [06:56:41] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:light_gray_canvas_sign Expected: 3648 Got: 5816
 [06:56:41] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:light_gray_hanging_canvas_sign Expected: 3649 Got: 5817
 [06:56:41] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:gray_canvas_sign Expected: 3650 Got: 5818
@@ -348,3 +347,4 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [manager] Tunnel: tcp://kumrb-64-236-176-150.run.pinggy-free.link:42171
 [06:57:10] [Server thread/WARN] [ModernFix/]: Dedicated server took 55.692 seconds to load
 [06:57:12] [Server thread/INFO] [coroutil/]: CoroUtil detected Serene Seasons Installed for use
+[manager] Minecraft health check recovered
