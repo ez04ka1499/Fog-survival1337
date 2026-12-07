@@ -1,8 +1,3 @@
-[manager] Mod: citadel-2.6.2-1.20.1.jar
-[manager] Mod: cloth-config-11.1.136-forge.jar
-[manager] Mod: coroutil-forge-1.20.1-1.3.7.jar
-[manager] Mod: corpse-forge-1.20.1-1.0.21.jar
-[manager] Mod: dynamiclights-1.20.1.2.jar
 [manager] Mod: embeddium-0.3.31mc1.20.1.jar
 [manager] Mod: entityculling-forge-1.7.4-mc1.20.1.jar
 [manager] Mod: epicterrain-0.2.5.jar
@@ -348,3 +343,8 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [11:27:57] [Server thread/INFO] [minecraft/PlayerList]: illkob[/127.0.0.1:58500] logged in with entity id 469 at (888.3039817190653, 57.0, 875.8145926869454)
 [11:27:57] [Server thread/INFO] [minecraft/MinecraftServer]: illkob joined the game
 [11:27:57] [Server thread/INFO] [Jade/]: Syncing config to illkob (3af298a5-adc6-3c7b-9e33-85fca7bfd479)
+[11:28:11] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> КАК САЖЕНЕЦ МОЖЕТ СТОИТЬ 5 ИЗУМРУДОВ НАХУЙ
+[11:28:33] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> ну шо
+[11:28:41] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> ан моей махинке будем екздить?
+[11:28:43] [Server thread/INFO] [minecraft/MinecraftServer]: illkob has made the advancement [Stone Age]
+[11:28:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> познакомлю тебя с лесом
