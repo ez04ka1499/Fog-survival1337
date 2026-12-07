@@ -1,4 +1,3 @@
-[11:26:00] [modloading-worker-0/INFO] [ne.mi.co.MinecraftForge/FORGE]: MinecraftForge v47.4.0 Initialized
 [11:26:00] [modloading-worker-0/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file /home/runner/work/Fog-survival1337/Fog-survival1337/srv/config/moonlight-common.toml is not correct. Correcting
 [11:26:00] [modloading-worker-0/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key general.multi_threaded_generation was corrected from true to its default, null.
 [11:26:00] [modloading-worker-0/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key general.global_datapacks_folder was corrected from moonlight-global-datapacks to its default, null.
@@ -348,3 +347,4 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [11:42:45] [Server thread/INFO] [minecraft/MinecraftServer]: illkob was slain by TWIX_EXTRATOP
 [11:42:54] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> пошёл из моего дома я сказал
 [11:43:43] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP was slain by Spider Lunger
+[11:45:44] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP was slain by Spider Lunger
