@@ -1,3 +1,9 @@
+[09:05:12] [main/INFO] [ne.mi.fm.lo.mo.JarInJarDependencyLocator/]: Found 12 dependencies adding them to mods collection
+[09:05:15] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
+[09:05:15] [main/INFO] [cp.mo.mo.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserver' with arguments [nogui]
+[09:05:15] [main/INFO] [ModernFix/]: Loaded configuration file for ModernFix 5.21.0+mc1.20.1: 88 options available, 0 override(s) found
+[09:05:15] [main/INFO] [ModernFix/]: Applying Nashorn fix
+[09:05:15] [main/INFO] [ModernFix/]: Applied Forge config corruption patch
 [09:05:15] [main/INFO] [Embeddium/]: Loaded configuration file for Embeddium: 100 options available, 0 override(s) found
 [09:05:15] [main/WARN] [mixin/]: Reference map 'coroutil.refmap.json' for coroutil.mixins.json could not be read. If this is a development environment you can ignore this message
 [09:05:15] [main/WARN] [mixin/]: Error loading class: net/mehvahdjukaar/supplementaries/common/entities/SlimeBallEntity (java.lang.ClassNotFoundException: net.mehvahdjukaar.supplementaries.common.entities.SlimeBallEntity)
@@ -18,8 +24,8 @@
 [09:05:24] [modloading-worker-0/INFO] [ne.mi.co.ForgeMod/FORGEMOD]: Forge mod loading, version 47.4.0, for MC 1.20.1 with MCP 20230612.114412
 [09:05:24] [modloading-worker-0/INFO] [ne.mi.co.MinecraftForge/FORGE]: MinecraftForge v47.4.0 Initialized
 [09:05:24] [modloading-worker-0/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file /home/runner/work/Fog-survival1337/Fog-survival1337/srv/config/moonlight-common.toml is not correct. Correcting
-[09:05:24] [modloading-worker-0/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key general.multi_threaded_generation was corrected from true to its default, null.
-[09:05:24] [modloading-worker-0/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key general.global_datapacks_folder was corrected from moonlight-global-datapacks to its default, null.
+[09:05:24] [modloading-worker-0/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key general.multi_threaded_generation was corrected from true to its default, null. 
+[09:05:24] [modloading-worker-0/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key general.global_datapacks_folder was corrected from moonlight-global-datapacks to its default, null. 
 [09:05:25] [modloading-worker-0/INFO] [th.ko.te.KotlinForForge/]: Kotlin For Forge Enabled!
 [09:05:25] [modloading-worker-0/INFO] [toughasnails/]: Serene Seasons detected. Enabling season modifier.
 [09:05:25] [modloading-worker-0/INFO] [noisium/]: Loading Noisium.
@@ -133,8 +139,8 @@ Caused by: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was STRING
 [09:05:34] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/home/runner/work/Fog-survival1337/Fog-survival1337/srv/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23223!/assets/.mcassetsroot' uses unexpected schema
 [09:05:34] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/home/runner/work/Fog-survival1337/Fog-survival1337/srv/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23223!/data/.mcassetsroot' uses unexpected schema
 [09:05:34] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file /home/runner/work/Fog-survival1337/Fog-survival1337/srv/tacz/tacz-pre.toml is not correct. Correcting
-[09:05:34] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gunpack was corrected from null to its default, SimpleCommentedConfig:{}.
-[09:05:34] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gunpack.DefaultPackDebug was corrected from null to its default, false.
+[09:05:34] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gunpack was corrected from null to its default, SimpleCommentedConfig:{}. 
+[09:05:34] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gunpack.DefaultPackDebug was corrected from null to its default, false. 
 [09:05:35] [main/INFO] [tacz/GunPackFinder]: Start scanning for gun packs in /home/runner/work/Fog-survival1337/Fog-survival1337/srv/tacz
 [09:05:35] [main/INFO] [tacz/GunPackFinder]: - tacz_default_gun, Main namespace: tacz
 [09:05:35] [main/INFO] [tacz/GunPackFinder]: Found 1 possible gunpack(s) and added them to resource set.
@@ -144,26 +150,26 @@ Caused by: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was STRING
 [09:05:35] [main/INFO] [Moonlight/]: Finished runtime resources generation for 1 packs in a total of 59 ms
 [09:05:37] [main/INFO] [co.sk.wo.ex.pl.PlatformCommandManager/]: Registering commands with com.sk89q.worldedit.forge.ForgePlatform
 [09:05:37] [main/INFO] [co.gi.al.al.AlexsMobs/]: Adding datapack listener capsid_recipes
-[09:05:37] [Worker-Main-2/ERROR] [minecraft/TagLoader]: Couldn't load tag burnt:flesh as it is missing following references: the_flesh_that_hates:flesh_coublestone (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:flesh_block (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:flesh_sand (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:flesh_tree (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:flesh_bricks (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:flesh_pile (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:tumor (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:purulent_tumor (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:purulent (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:flesh_foliage (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:flesh_terns (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:flesh_spike_grass (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:flesh_grass (from burnt-1.9.1.4-forge-1.20.1.jar),
+[09:05:37] [Worker-Main-2/ERROR] [minecraft/TagLoader]: Couldn't load tag burnt:flesh as it is missing following references: the_flesh_that_hates:flesh_coublestone (from burnt-1.9.1.4-forge-1.20.1.jar), 
+	the_flesh_that_hates:flesh_block (from burnt-1.9.1.4-forge-1.20.1.jar), 
+	the_flesh_that_hates:flesh_sand (from burnt-1.9.1.4-forge-1.20.1.jar), 
+	the_flesh_that_hates:flesh_tree (from burnt-1.9.1.4-forge-1.20.1.jar), 
+	the_flesh_that_hates:flesh_bricks (from burnt-1.9.1.4-forge-1.20.1.jar), 
+	the_flesh_that_hates:flesh_pile (from burnt-1.9.1.4-forge-1.20.1.jar), 
+	the_flesh_that_hates:tumor (from burnt-1.9.1.4-forge-1.20.1.jar), 
+	the_flesh_that_hates:purulent_tumor (from burnt-1.9.1.4-forge-1.20.1.jar), 
+	the_flesh_that_hates:purulent (from burnt-1.9.1.4-forge-1.20.1.jar), 
+	the_flesh_that_hates:flesh_foliage (from burnt-1.9.1.4-forge-1.20.1.jar), 
+	the_flesh_that_hates:flesh_terns (from burnt-1.9.1.4-forge-1.20.1.jar), 
+	the_flesh_that_hates:flesh_spike_grass (from burnt-1.9.1.4-forge-1.20.1.jar), 
+	the_flesh_that_hates:flesh_grass (from burnt-1.9.1.4-forge-1.20.1.jar), 
 	the_flesh_that_hates:flesh_small_grass (from burnt-1.9.1.4-forge-1.20.1.jar)
 [09:05:37] [Worker-Main-2/ERROR] [minecraft/TagLoader]: Couldn't load tag biomeswevegone:grass_blocks as it is missing following references: biomeswevegone:lush_grass_block (from burnt-1.9.1.4-forge-1.20.1.jar)
-[09:05:37] [Worker-Main-2/ERROR] [minecraft/TagLoader]: Couldn't load tag regions_unexplored:grass_blocks as it is missing following references: regions_unexplored:alpha_grass_block (from burnt-1.9.1.4-forge-1.20.1.jar),
-	regions_unexplored:peat_grass_block (from burnt-1.9.1.4-forge-1.20.1.jar),
+[09:05:37] [Worker-Main-2/ERROR] [minecraft/TagLoader]: Couldn't load tag regions_unexplored:grass_blocks as it is missing following references: regions_unexplored:alpha_grass_block (from burnt-1.9.1.4-forge-1.20.1.jar), 
+	regions_unexplored:peat_grass_block (from burnt-1.9.1.4-forge-1.20.1.jar), 
 	regions_unexplored:silt_grass_block (from burnt-1.9.1.4-forge-1.20.1.jar)
-[09:05:37] [Worker-Main-2/ERROR] [minecraft/TagLoader]: Couldn't load tag fabric:needs_tool_level_1 as it is missing following references: burnt:burnt_log_smooth (from burnt-1.9.1.4-forge-1.20.1.jar),
-	burnt:burnt_log_broken (from burnt-1.9.1.4-forge-1.20.1.jar),
+[09:05:37] [Worker-Main-2/ERROR] [minecraft/TagLoader]: Couldn't load tag fabric:needs_tool_level_1 as it is missing following references: burnt:burnt_log_smooth (from burnt-1.9.1.4-forge-1.20.1.jar), 
+	burnt:burnt_log_broken (from burnt-1.9.1.4-forge-1.20.1.jar), 
 	burnt:burning_grass (from burnt-1.9.1.4-forge-1.20.1.jar)
 [09:05:38] [Worker-Main-3/ERROR] [ne.mi.co.ForgeHooks/]: Couldn't parse element loot_tables:burnt:sulphur_loot_ac
 com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown string 'alexscaves:sulfur_dust'
@@ -281,14 +287,9 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [09:05:44] [Server thread/INFO] [journeymap/]: arphex~the_crawling (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.arphex~the_crawling.config
 [09:05:44] [Server thread/INFO] [journeymap/]: minecraft~the_nether (Initialized) Setting config file to version "5.10.3": journeymap.server.minecraft~the_nether.config
 [09:05:44] [Server thread/INFO] [journeymap/]: minecraft~the_nether (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.minecraft~the_nether.config
-[manager] Server ready
 [09:05:49] [Netty Epoll Server IO #1/INFO] [ne.mi.se.ServerLifecycleHooks/SERVERHOOKS]: Disconnecting Player (server is still starting): literal{Server is still starting! Please wait before reconnecting.}
-[manager] Minecraft status check failed: Invalid Minecraft status JSON
-[manager] Starting Pinggy (token supplied)
-[manager] Tunnel: tcp://cmoap-52-150-28-33.run.pinggy-free.link:38583
 [09:06:05] [Server thread/WARN] [ModernFix/]: Dedicated server took 57.538 seconds to load
 [09:06:07] [Server thread/INFO] [coroutil/]: CoroUtil detected Serene Seasons Installed for use
-[manager] Minecraft health check recovered
 [09:06:34] [Server thread/INFO] [minecraft/PlayerList]: TWIX_EXTRATOP[/127.0.0.1:59712] logged in with entity id 144 at (883.3142148776592, 65.5625, 891.6999999880791)
 [09:06:34] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP joined the game
 [09:06:34] [Server thread/INFO] [Jade/]: Syncing config to TWIX_EXTRATOP (173072de-cda8-33d1-9173-1d7b95d87ae2)
@@ -347,4 +348,3 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [09:10:53] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
 [09:10:53] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [09:10:53] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
