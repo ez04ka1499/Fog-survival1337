@@ -72,6 +72,7 @@ jobs:
           import socket
           import struct
           import subprocess
+          import sys
           import tarfile
           import threading
           import time
@@ -91,11 +92,18 @@ jobs:
           FORGE = os.environ["FORGE"]
           MEMORY = os.environ["MC_MEMORY"]
           SOURCE = os.environ["WORLD_SOURCE"]
+
+          AUTOSAVE_INTERVAL      = 5 * 60    # seconds between autosaves (backup for crashes)
           HEALTH_FAILURE_SECONDS = 180
+          SESSION_LIMIT_MINUTES  = 300       # manager stops Minecraft before the GHA timeout
+          RUNTIME_MARKER         = Path("/tmp/mc-runtime-started")
+
           log_lines = deque(maxlen=350)
           log_lock = threading.Lock()
           stopping = threading.Event()
+          cancelled = threading.Event()
           ready = threading.Event()
+          world_saved = threading.Event()
           server_shutdown = threading.Event()
           player_left = threading.Event()
           reader = None
@@ -111,6 +119,8 @@ jobs:
           tunnel_address = None
           unpublished_address = None
           next_address_publish = 0
+
+          # ── helpers ─────────────────────────────────────────────────────────────
 
           def message(text):
               line = "[manager] " + str(text)
@@ -138,7 +148,7 @@ jobs:
 
           def get_file(name):
               path = urllib.parse.quote(name, safe="/")
-              ref = urllib.parse.quote(BRANCH, safe="")
+              ref  = urllib.parse.quote(BRANCH, safe="")
               try:
                   return api("GET", f"/repos/{REPO}/contents/{path}?ref={ref}")
               except urllib.error.HTTPError as error:
@@ -235,6 +245,8 @@ jobs:
                       result[key.strip()] = value.strip()
               return result
 
+          # ── prepare ─────────────────────────────────────────────────────────────
+
           def prepare():
               global world_prepared
               for name in ("config", "serverconfig", "defaultconfigs", "mods"):
@@ -259,7 +271,6 @@ jobs:
               if settings.get("server-ip", "") not in ("", "0.0.0.0", "127.0.0.1"):
                   raise RuntimeError("Keep server-ip empty for local health checks")
               shutil.copy2(properties, SRV / "server.properties")
-              # The manager needs status replies; the repository file is not rewritten.
               with (SRV / "server.properties").open("a", encoding="utf-8") as output:
                   output.write("\n# Manager local health check\nenable-status=true\n")
               (SRV / "eula.txt").write_text("eula=true\n")
@@ -294,9 +305,9 @@ jobs:
                   message("Imported world.zip")
               else:
                   raise RuntimeError("Unknown world_source")
-              copy_tree(ROOT / "config", SRV / "config")
+              copy_tree(ROOT / "config",         SRV / "config")
               copy_tree(ROOT / "defaultconfigs", SRV / "defaultconfigs")
-              copy_tree(ROOT / "serverconfig", destination / "serverconfig")
+              copy_tree(ROOT / "serverconfig",   destination / "serverconfig")
               for name in ("ops.json", "whitelist.json", "banned-players.json", "banned-ips.json"):
                   source = ROOT / name
                   if not source.exists():
@@ -326,6 +337,8 @@ jobs:
                   message("Mod: " + jar.name)
               world_prepared = True
 
+          # ── process helpers ─────────────────────────────────────────────────────
+
           def kill_group(child, grace=5):
               if child is None:
                   return
@@ -352,12 +365,13 @@ jobs:
               unpublished_address = address
               next_address_publish = 0
 
+          # ── tunnel ───────────────────────────────────────────────────────────────
+
           def begin_tunnel():
-              global tunnel, tunnel_pending, tunnel_deadline
-              global tunnel_address
+              global tunnel, tunnel_pending, tunnel_deadline, tunnel_address
               stop_tunnel()
               token = os.environ.get("PINGGY_TOKEN", "").strip()
-              host = token + "+tcp@pro.pinggy.io" if token else "tcp@free.pinggy.io"
+              host  = token + "+tcp@pro.pinggy.io" if token else "tcp@free.pinggy.io"
               message("Starting Pinggy (token supplied)" if token else "Starting Pinggy (free, no token)")
               Path("/tmp/pinggy-current.log").write_text("")
               with open("/tmp/pinggy.log", "a") as history:
@@ -369,7 +383,7 @@ jobs:
                       "-o", "ExitOnForwardFailure=yes", "-o", "ConnectTimeout=15",
                       "-p", "443", "-R", "0:127.0.0.1:25565", host,
                   ], stdin=subprocess.DEVNULL, stdout=output,
-                      stderr=subprocess.STDOUT, start_new_session=True)
+                     stderr=subprocess.STDOUT, start_new_session=True)
               tunnel_address = None
               tunnel_pending = True
               tunnel_deadline = time.monotonic() + 90
@@ -400,7 +414,7 @@ jobs:
                       match = re.search(r"tcp://[A-Za-z0-9.-]+:\d+", text)
                       if match:
                           tunnel_address = match.group(0)
-                          tunnel_pending = False
+                          tunnel_pending  = False
                           tunnel_failures = 0
                           queue_address(tunnel_address + "\n")
                           message("Tunnel: " + tunnel_address)
@@ -408,8 +422,8 @@ jobs:
                       message("Pinggy disconnected/timeout; reconnecting without stopping Minecraft")
                       stop_tunnel()
                       archive_tunnel_log()
-                      tunnel_pending = False
-                      tunnel_address = None
+                      tunnel_pending  = False
+                      tunnel_address  = None
                       queue_address("")
                       tunnel_failures += 1
                       next_tunnel_attempt = time.monotonic() + min(60, 5 * tunnel_failures)
@@ -420,6 +434,8 @@ jobs:
                   except Exception as error:
                       message("Tunnel address upload failed; retrying: " + str(error))
                       next_address_publish = time.monotonic() + 20
+
+          # ── log reader (runs in a daemon thread) ─────────────────────────────────
 
           def read_output():
               try:
@@ -432,20 +448,45 @@ jobs:
                               log_lines.append(line.rstrip())
                           if "Done (" in line:
                               ready.set()
+                          if "Saved the game" in line:
+                              world_saved.set()
                           if re.search(r"\[minecraft/MinecraftServer\]: Stopping server\b", line):
                               server_shutdown.set()
-                          if "Encountered an unexpected exception" in line or "This crash report has been saved to:" in line:
+                          if ("Encountered an unexpected exception" in line
+                                  or "This crash report has been saved to:" in line):
                               server_shutdown.set()
                           if "left the game" in line:
                               player_left.set()
               except Exception as error:
                   message("Log reader failed: " + str(error))
 
+          # ── Minecraft IPC ────────────────────────────────────────────────────────
+
           def send(command):
               if process is None or process.poll() is not None:
                   raise RuntimeError("Minecraft is not running")
               process.stdin.write(command + "\n")
               process.stdin.flush()
+
+          def notify_ops(text):
+              ops_path = SRV / "ops.json"
+              names = set()
+              if ops_path.is_file():
+                  try:
+                      for entry in json.loads(ops_path.read_text(encoding="utf-8")):
+                          if entry.get("name"):
+                              names.add(entry["name"])
+                  except Exception:
+                      pass
+              op_env = os.environ.get("OP_NAME", "").strip()
+              if op_env:
+                  names.add(op_env)
+              payload = json.dumps({"text": f"[Сервер] {text}", "color": "green"}, ensure_ascii=True)
+              for name in names:
+                  try:
+                      send(f"tellraw {name} {payload}")
+                  except Exception:
+                      pass
 
           def publish_logs():
               with log_lock:
@@ -476,6 +517,8 @@ jobs:
               message("Submitted to Minecraft: " + command)
               put_file("command.txt", "\n", expected_sha=item["sha"])
 
+          # ── Minecraft status check (real protocol, not just TCP) ──────────────────
+
           def varint(value):
               out = bytearray()
               while True:
@@ -504,18 +547,17 @@ jobs:
               raise ValueError("Invalid VarInt")
 
           def check_minecraft():
-              # Actual Minecraft status request, not only an open TCP port.
               with socket.create_connection(("127.0.0.1", 25565), timeout=5) as sock:
                   sock.settimeout(5)
-                  host = b"localhost"
-                  handshake = b"\x00" + varint(763) + varint(len(host)) + host + struct.pack(">H", 25565) + b"\x01"
+                  host      = b"localhost"
+                  handshake = (b"\x00" + varint(763) + varint(len(host)) + host
+                               + struct.pack(">H", 25565) + b"\x01")
                   sock.sendall(varint(len(handshake)) + handshake + b"\x01\x00")
                   size = recv_varint(sock)
                   if not 3 <= size <= 2 * 1024 * 1024:
                       raise ValueError("Invalid Minecraft status length")
-                  # Read the full packet with a total time budget, even if data trickles in.
                   deadline = time.monotonic() + 10
-                  data = bytearray()
+                  data     = bytearray()
                   while len(data) < size:
                       left = deadline - time.monotonic()
                       if left <= 0:
@@ -526,8 +568,7 @@ jobs:
                       raise ValueError("Unexpected status packet")
                   pos, length, shift = 1, 0, 0
                   while True:
-                      b = data[pos]
-                      pos += 1
+                      b = data[pos]; pos += 1
                       length |= (b & 127) << shift
                       if not b & 128:
                           break
@@ -538,43 +579,57 @@ jobs:
                   if not isinstance(reply, dict) or "version" not in reply:
                       raise ValueError("Invalid Minecraft status JSON")
 
+          # ── server lifecycle ─────────────────────────────────────────────────────
+
           def run_server():
               global process, runtime_started, reader
               if not re.fullmatch(r"[346]G", MEMORY):
                   raise RuntimeError("Invalid memory setting")
               args = f"libraries/net/minecraftforge/forge/{FORGE}/unix_args.txt"
-              process = subprocess.Popen([
-                  "java", "-Xms1G", "-Xmx" + MEMORY, "@" + args, "nogui"
-              ], cwd=SRV, stdin=subprocess.PIPE, stdout=subprocess.PIPE,
-                 stderr=subprocess.STDOUT, text=True, encoding="utf-8",
-                 errors="replace", bufsize=1, start_new_session=True)
+              process = subprocess.Popen(
+                  ["java", "-Xms1G", "-Xmx" + MEMORY, "@" + args, "nogui"],
+                  cwd=SRV, stdin=subprocess.PIPE, stdout=subprocess.PIPE,
+                  stderr=subprocess.STDOUT, text=True, encoding="utf-8",
+                  errors="replace", bufsize=1, start_new_session=True,
+              )
               runtime_started = True
+              RUNTIME_MARKER.write_text("1")
               reader = threading.Thread(target=read_output, daemon=True)
               reader.start()
-              started = time.monotonic()
-              next_log = next_health = 0
+
+              started          = time.monotonic()
+              next_log         = 0
+              next_health      = 0
               health_failed_since = None
               configs_exported = False
-              next_world_save = time.monotonic() + 2 * 60
+              next_world_save  = float("inf")
+
               queue_address("")
+
               while process.poll() is None and not stopping.is_set():
                   now = time.monotonic()
+
                   if server_shutdown.is_set():
                       message("Minecraft shutdown/crash detected; finishing workflow")
                       break
-                  if now - started > 300 * 60:
+
+                  if not ready.is_set() and now - started > 15 * 60:
+                      raise RuntimeError("Minecraft startup timeout")
+
+                  if now - started > SESSION_LIMIT_MINUTES * 60:
                       message("Session limit reached; stopping safely")
                       stopping.set()
                       break
-                  if not ready.is_set() and now - started > 15 * 60:
-                      raise RuntimeError("Minecraft startup timeout")
+
                   if ready.is_set():
                       if not configs_exported:
-                          export_missing(SRV / "config", ROOT / "config")
+                          export_missing(SRV / "config",        ROOT / "config")
                           export_missing(SRV / "defaultconfigs", ROOT / "defaultconfigs")
                           export_missing(SRV / "world/serverconfig", ROOT / "serverconfig")
                           message("Server ready")
                           configs_exported = True
+                          next_world_save  = time.monotonic() + AUTOSAVE_INTERVAL
+
                       if now >= next_health:
                           try:
                               check_minecraft()
@@ -588,45 +643,64 @@ jobs:
                               if time.monotonic() - health_failed_since >= HEALTH_FAILURE_SECONDS:
                                   raise RuntimeError("Minecraft unresponsive for 180 seconds")
                           next_health = time.monotonic() + 30
+
                       if server_shutdown.is_set() or process.poll() is not None:
                           break
+
                       tick_tunnel(time.monotonic())
                       if stopping.is_set() or server_shutdown.is_set():
                           break
+
                       try:
                           poll_command()
                       except Exception as error:
                           message("Command relay: " + str(error))
+
+                      if stopping.is_set() or server_shutdown.is_set():
+                          break
+
                       if player_left.is_set():
                           player_left.clear()
                           try:
+                              world_saved.clear()
                               send("save-all flush")
-                              time.sleep(3)
-                              save_repository(True)
-                              message("World saved after player left")
+                              world_saved.wait(10)
+                              if not stopping.is_set():
+                                  save_repository()
+                                  message("World saved (player left)")
+                                  next_health      = time.monotonic() + 5
+                                  next_world_save  = time.monotonic() + AUTOSAVE_INTERVAL
                           except Exception as error:
-                              message("Save after leave failed: " + str(error))
-                          next_world_save = time.monotonic() + 2 * 60
+                              message("Save after player left failed: " + str(error))
+
+                      if stopping.is_set() or server_shutdown.is_set():
+                          break
+
                       if now >= next_world_save:
                           try:
+                              world_saved.clear()
                               send("save-all flush")
-                              time.sleep(5)
-                              save_repository(True)
-                              message("World autosaved")
+                              world_saved.wait(10)
+                              if not stopping.is_set():
+                                  save_repository()
+                                  next_health = time.monotonic() + 5
                           except Exception as error:
                               message("World autosave failed: " + str(error))
-                          next_world_save = time.monotonic() + 2 * 60
+                          next_world_save = time.monotonic() + AUTOSAVE_INTERVAL
+
                   if now >= next_log and not stopping.is_set():
                       try:
                           publish_logs()
                       except Exception as error:
                           message("Log upload: " + str(error))
                       next_log = time.monotonic() + 60
+
                   stopping.wait(5)
+
               if process.poll() not in (None, 0):
                   raise RuntimeError(f"Minecraft exited with code {process.returncode}")
 
-          def stop_server():
+          def stop_server(timeout=120):
               stopping.set()
               if process is None:
                   return True
@@ -637,24 +711,27 @@ jobs:
                       except Exception as error:
                           message("Cannot send stop: " + str(error))
                   try:
-                      process.wait(timeout=20)
+                      process.wait(timeout=timeout)
                   except subprocess.TimeoutExpired:
-                      message("Java did not exit in 20 seconds; terminating process group")
-                      kill_group(process, grace=15)
+                      message(f"Java did not exit in {timeout} s; terminating process group")
+                      kill_group(process, grace=3 if cancelled.is_set() else 15)
                       if reader is not None:
-                          reader.join(timeout=5)
+                          reader.join(timeout=2)
                       return False
               if reader is not None:
                   reader.join(timeout=5)
               return process.returncode == 0
 
+          # ── git / repository ─────────────────────────────────────────────────────
+
           def git(*args):
               subprocess.run(["git", *args], check=True, timeout=180)
 
-          def save_repository(clean_shutdown):
+          def save_repository():
+              (ROOT / ".git/index.lock").unlink(missing_ok=True)
               git("fetch", "origin", BRANCH)
               git("reset", "--hard", "FETCH_HEAD")
-              export_missing(SRV / "config", ROOT / "config")
+              export_missing(SRV / "config",        ROOT / "config")
               export_missing(SRV / "defaultconfigs", ROOT / "defaultconfigs")
               export_missing(SRV / "world/serverconfig", ROOT / "serverconfig")
               properties = ROOT / "server.properties"
@@ -673,18 +750,30 @@ jobs:
                   message("No level.dat in srv/world; keeping repository world")
               (ROOT / "tunnel.txt").write_text("")
               (ROOT / "command.txt").write_text("\n")
-              with log_lock:
-                  (ROOT / "server-log.txt").write_text("\n".join(log_lines) + "\n", encoding="utf-8")
-              paths = ["server.properties", "config", "serverconfig", "defaultconfigs",
-                       "world", "ops.json", "whitelist.json", "banned-players.json",
-                       "banned-ips.json", "tunnel.txt", "command.txt", "server-log.txt"]
+              if log_lines:
+                  with log_lock:
+                      (ROOT / "server-log.txt").write_text(
+                          "\n".join(log_lines) + "\n", encoding="utf-8"
+                      )
+              elif Path("/tmp/mc.log").is_file():
+                  lines = Path("/tmp/mc.log").read_text(encoding="utf-8", errors="replace").splitlines()[-350:]
+                  (ROOT / "server-log.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
+              paths    = ["server.properties", "config", "serverconfig", "defaultconfigs",
+                          "world", "ops.json", "whitelist.json", "banned-players.json",
+                          "banned-ips.json", "tunnel.txt", "command.txt", "server-log.txt"]
               existing = [p for p in paths if (ROOT / p).exists()]
-              oversized = [str(p.relative_to(ROOT)) for folder in existing
-                           for p in ((ROOT / folder).rglob("*") if (ROOT / folder).is_dir() else [ROOT / folder])
-                           if p.is_file() and p.stat().st_size >= 100 * 1024 * 1024]
+              oversized = [
+                  str(p.relative_to(ROOT))
+                  for folder in existing
+                  for p in ((ROOT / folder).rglob("*")
+                            if (ROOT / folder).is_dir() else [ROOT / folder])
+                  if p.is_file() and p.stat().st_size >= 100 * 1024 * 1024
+              ]
               if oversized:
-                  raise RuntimeError("Files too large for Git; use recovery artifact: " + ", ".join(oversized))
-              git("config", "user.name", "MC Bot")
+                  raise RuntimeError(
+                      "Files too large for Git; use recovery artifact: " + ", ".join(oversized)
+                  )
+              git("config", "user.name",  "MC Bot")
               git("config", "user.email", "mc-bot@users.noreply.github.com")
               git("add", "-f", "--", *existing)
               result = subprocess.run(["git", "diff", "--cached", "--quiet"], timeout=30)
@@ -695,19 +784,36 @@ jobs:
                   raise RuntimeError("git diff failed")
               git("commit", "-m", "MC: save world and configs [skip ci]")
               for attempt in range(3):
-                  result = subprocess.run(["git", "push", "origin", f"HEAD:refs/heads/{BRANCH}"], timeout=180)
+                  result = subprocess.run(
+                      ["git", "push", "origin", f"HEAD:refs/heads/{BRANCH}"],
+                      timeout=180,
+                  )
                   if result.returncode == 0:
                       message("World and settings saved to repository")
                       return
                   git("pull", "--rebase", "origin", BRANCH)
                   time.sleep(2)
-              raise RuntimeError("Git push failed; download recovery artifact")
+              raise RuntimeError("Git push failed after 3 attempts; download recovery artifact")
+
+          # ── signal handling ──────────────────────────────────────────────────────
 
           def handle_signal(signum, frame):
+              cancelled.set()
               stopping.set()
 
           signal.signal(signal.SIGTERM, handle_signal)
-          signal.signal(signal.SIGINT, handle_signal)
+          signal.signal(signal.SIGINT,  handle_signal)
+
+          # ── main ─────────────────────────────────────────────────────────────────
+
+          if "--save-only" in sys.argv:
+              try:
+                  put_file("tunnel.txt", "")
+              except Exception as error:
+                  message("Could not clear tunnel status: " + str(error))
+              save_repository()
+              raise SystemExit(0)
+
           failed = False
           try:
               prepare()
@@ -718,16 +824,27 @@ jobs:
               message("ERROR: " + str(error))
           finally:
               stopping.set()
+              if cancelled.is_set() and runtime_started and ready.is_set() and process is not None and process.poll() is None:
+                  try:
+                      world_saved.clear()
+                      send("save-all flush")
+                      if world_saved.wait(timeout=4.5):
+                          notify_ops("Мир сохранён!")
+                      else:
+                          notify_ops("Мир сохраняется, остановка сервера...")
+                      time.sleep(0.3)
+                  except Exception as error:
+                      message("Instant save on cancel failed: " + str(error))
               clean = False
               try:
-                  clean = stop_server()
+                  clean = stop_server(timeout=4 if cancelled.is_set() else 120)
                   if runtime_started and not clean:
                       failed = True
               except Exception as error:
                   failed = True
                   message("SHUTDOWN ERROR: " + str(error))
                   try:
-                      kill_group(process)
+                      kill_group(process, grace=3 if cancelled.is_set() else 5)
                   except Exception as kill_error:
                       message("KILL ERROR: " + str(kill_error))
               try:
@@ -735,17 +852,12 @@ jobs:
                   archive_tunnel_log()
               except Exception as error:
                   message("Tunnel cleanup: " + str(error))
-              try:
-                  put_file("tunnel.txt", "")
-              except Exception as error:
-                  message("Could not clear tunnel status: " + str(error))
-              if runtime_started and world_prepared:
+              if not cancelled.is_set():
                   try:
-                      save_repository(clean)
+                      put_file("tunnel.txt", "")
                   except Exception as error:
-                      failed = True
-                      message("SAVE ERROR: " + str(error))
-          message("Manager finished; recovery artifact steps run next")
+                      message("Could not clear tunnel status: " + str(error))
+          message("Manager finished; repository save and recovery steps run next")
           if failed:
               raise SystemExit(1)
           PY
@@ -753,6 +865,16 @@ jobs:
       - name: Run Minecraft and save data
         timeout-minutes: 330
         run: python3 -u /tmp/mc-manager.py
+
+      - name: Save world to repository
+        if: always()
+        timeout-minutes: 10
+        run: |
+          if [ -f /tmp/mc-manager.py ] && [ -f /tmp/mc-runtime-started ]; then
+            python3 -u /tmp/mc-manager.py --save-only
+          else
+            echo "Server was not started; skipping repository save."
+          fi
 
       - name: Prepare recovery archive
         if: always()
