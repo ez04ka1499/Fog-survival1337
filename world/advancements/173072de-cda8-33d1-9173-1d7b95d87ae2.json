@@ -7491,5 +7491,11 @@
     },
     "done": true
   },
+  "farmersdelight:recipes/cooking/apple_cider": {
+    "criteria": {
+      "has_apple": "2026-12-07 11:29:22 +0000"
+    },
+    "done": true
+  },
   "DataVersion": 3465
 }
