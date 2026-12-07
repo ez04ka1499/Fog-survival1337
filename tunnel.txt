@@ -1,1 +1,0 @@
-tcp://kxidj-20-109-36-228.run.pinggy-free.link:45133
