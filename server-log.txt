@@ -1,47 +1,3 @@
-[manager] Mod: another_furniture-forge-1.20.1-3.0.2.jar
-[manager] Mod: antlers-1.0.0.jar
-[manager] Mod: architectury-9.2.14-forge.jar
-[manager] Mod: automobility-0.4.2+1.20.1-forge.jar
-[manager] Mod: booneforgeapi-1.20.1-1.2.jar
-[manager] Mod: burnt-1.9.1.4-forge-1.20.1.jar
-[manager] Mod: citadel-2.6.2-1.20.1.jar
-[manager] Mod: cloth-config-11.1.136-forge.jar
-[manager] Mod: coroutil-forge-1.20.1-1.3.7.jar
-[manager] Mod: corpse-forge-1.20.1-1.0.21.jar
-[manager] Mod: dynamiclights-1.20.1.2.jar
-[manager] Mod: embeddium-0.3.31mc1.20.1.jar
-[manager] Mod: entityculling-forge-1.7.4-mc1.20.1.jar
-[manager] Mod: epicterrain-0.2.5.jar
-[manager] Mod: ferritecore-6.0.1-forge.jar
-[manager] Mod: framework-forge-1.20.1-0.7.15.jar
-[manager] Mod: geckolib-forge-1.20.1-4.8.2.jar
-[manager] Mod: immersive_optimization-forge-1.20.1-0.0.3.jar
-[manager] Mod: immersive_weathering-1.20.1-2.0.5-forge.jar
-[manager] Mod: jei-1.20.1-forge-15.20.0.112.jar
-[manager] Mod: journeymap-1.20.1-5.10.3-forge.jar
-[manager] Mod: kotlinforforge-4.11.0-all.jar
-[manager] Mod: mcw-doors-1.1.2-mc1.20.1forge.jar
-[manager] Mod: mcw-furniture-3.3.0-mc1.20.1forge (1).jar
-[manager] Mod: mcw-furniture-3.3.0-mc1.20.1forge.jar
-[manager] Mod: mcw-mcwwindows-2.4.1-mc1.20.1forge.jar
-[manager] Mod: mcw-stairs-1.0.1-1.20.1forge.jar
-[manager] Mod: mcw-trapdoors-1.1.5-mc1.20.1forge.jar
-[manager] Mod: mcw-windows-2.4.0-1.20.1forge.jar
-[manager] Mod: minecraft-comes-alive-7.6.11+1.20.1-universal.jar
-[manager] Mod: minecraft-comes-alive-7.6.12+1.20.1-universal.jar
-[manager] Mod: modernfix-forge-5.21.0+mc1.20.1.jar
-[manager] Mod: moonlight-1.20-2.16.15-forge.jar
-[manager] Mod: moonlight-1.20-2.16.5-forge.jar
-[manager] Mod: noisium-forge-2.3.0+mc1.20-1.20.1.jar
-[manager] Mod: refurbished_furniture-forge-1.20.1-1.0.20.jar
-[manager] Mod: skinlayers3d-forge-1.9.0-mc1.20.1.jar
-[manager] Mod: tacz-1.20.1-1.1.6-hotfix.jar
-[manager] Mod: tacz-1.20.1-1.1.7-release.jar
-[manager] Mod: the-man-that-can-mimic.jar
-[manager] Mod: the_boiled_one-2.1.0-forge-1.20.1.jar
-[manager] Mod: the_knocker-1.5.0-forge-1.20.1.jar
-[manager] Mod: weather2-1.20.1-2.8.3.jar
-[manager] Mod: worldedit-mod-7.2.15.jar
 2026-12-07 09:02:19,033 main WARN Advanced terminal features are not available in this environment
 [09:02:19] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 47.4.0, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, nogui]
 [09:02:19] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.21.1 by Eclipse Adoptium; OS Linux arch amd64 version 7.0.0-1018-aws
@@ -79,8 +35,8 @@
 [09:02:28] [modloading-worker-0/INFO] [ne.mi.co.ForgeMod/FORGEMOD]: Forge mod loading, version 47.4.0, for MC 1.20.1 with MCP 20230612.114412
 [09:02:28] [modloading-worker-0/INFO] [ne.mi.co.MinecraftForge/FORGE]: MinecraftForge v47.4.0 Initialized
 [09:02:29] [modloading-worker-0/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file /home/runner/work/Fog-survival1337/Fog-survival1337/srv/config/moonlight-common.toml is not correct. Correcting
-[09:02:29] [modloading-worker-0/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key general.multi_threaded_generation was corrected from true to its default, null.
-[09:02:29] [modloading-worker-0/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key general.global_datapacks_folder was corrected from moonlight-global-datapacks to its default, null.
+[09:02:29] [modloading-worker-0/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key general.multi_threaded_generation was corrected from true to its default, null. 
+[09:02:29] [modloading-worker-0/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key general.global_datapacks_folder was corrected from moonlight-global-datapacks to its default, null. 
 [09:02:29] [modloading-worker-0/INFO] [th.ko.te.KotlinForForge/]: Kotlin For Forge Enabled!
 [09:02:29] [modloading-worker-0/INFO] [noisium/]: Loading Noisium.
 [09:02:29] [modloading-worker-0/INFO] [toughasnails/]: Serene Seasons detected. Enabling season modifier.
@@ -194,8 +150,8 @@ Caused by: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was STRING
 [09:02:36] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/home/runner/work/Fog-survival1337/Fog-survival1337/srv/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23223!/assets/.mcassetsroot' uses unexpected schema
 [09:02:36] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/home/runner/work/Fog-survival1337/Fog-survival1337/srv/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23223!/data/.mcassetsroot' uses unexpected schema
 [09:02:36] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file /home/runner/work/Fog-survival1337/Fog-survival1337/srv/tacz/tacz-pre.toml is not correct. Correcting
-[09:02:36] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gunpack was corrected from null to its default, SimpleCommentedConfig:{}.
-[09:02:36] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gunpack.DefaultPackDebug was corrected from null to its default, false.
+[09:02:36] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gunpack was corrected from null to its default, SimpleCommentedConfig:{}. 
+[09:02:36] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gunpack.DefaultPackDebug was corrected from null to its default, false. 
 [09:02:36] [main/INFO] [tacz/GunPackFinder]: Start scanning for gun packs in /home/runner/work/Fog-survival1337/Fog-survival1337/srv/tacz
 [09:02:36] [main/INFO] [tacz/GunPackFinder]: - tacz_default_gun, Main namespace: tacz
 [09:02:36] [main/INFO] [tacz/GunPackFinder]: Found 1 possible gunpack(s) and added them to resource set.
@@ -205,26 +161,26 @@ Caused by: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was STRING
 [09:02:36] [main/INFO] [Moonlight/]: Finished runtime resources generation for 1 packs in a total of 39 ms
 [09:02:38] [main/INFO] [co.sk.wo.ex.pl.PlatformCommandManager/]: Registering commands with com.sk89q.worldedit.forge.ForgePlatform
 [09:02:38] [main/INFO] [co.gi.al.al.AlexsMobs/]: Adding datapack listener capsid_recipes
-[09:02:38] [Worker-Main-1/ERROR] [minecraft/TagLoader]: Couldn't load tag burnt:flesh as it is missing following references: the_flesh_that_hates:flesh_coublestone (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:flesh_block (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:flesh_sand (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:flesh_tree (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:flesh_bricks (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:flesh_pile (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:tumor (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:purulent_tumor (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:purulent (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:flesh_foliage (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:flesh_terns (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:flesh_spike_grass (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:flesh_grass (from burnt-1.9.1.4-forge-1.20.1.jar),
+[09:02:38] [Worker-Main-1/ERROR] [minecraft/TagLoader]: Couldn't load tag burnt:flesh as it is missing following references: the_flesh_that_hates:flesh_coublestone (from burnt-1.9.1.4-forge-1.20.1.jar), 
+	the_flesh_that_hates:flesh_block (from burnt-1.9.1.4-forge-1.20.1.jar), 
+	the_flesh_that_hates:flesh_sand (from burnt-1.9.1.4-forge-1.20.1.jar), 
+	the_flesh_that_hates:flesh_tree (from burnt-1.9.1.4-forge-1.20.1.jar), 
+	the_flesh_that_hates:flesh_bricks (from burnt-1.9.1.4-forge-1.20.1.jar), 
+	the_flesh_that_hates:flesh_pile (from burnt-1.9.1.4-forge-1.20.1.jar), 
+	the_flesh_that_hates:tumor (from burnt-1.9.1.4-forge-1.20.1.jar), 
+	the_flesh_that_hates:purulent_tumor (from burnt-1.9.1.4-forge-1.20.1.jar), 
+	the_flesh_that_hates:purulent (from burnt-1.9.1.4-forge-1.20.1.jar), 
+	the_flesh_that_hates:flesh_foliage (from burnt-1.9.1.4-forge-1.20.1.jar), 
+	the_flesh_that_hates:flesh_terns (from burnt-1.9.1.4-forge-1.20.1.jar), 
+	the_flesh_that_hates:flesh_spike_grass (from burnt-1.9.1.4-forge-1.20.1.jar), 
+	the_flesh_that_hates:flesh_grass (from burnt-1.9.1.4-forge-1.20.1.jar), 
 	the_flesh_that_hates:flesh_small_grass (from burnt-1.9.1.4-forge-1.20.1.jar)
 [09:02:38] [Worker-Main-1/ERROR] [minecraft/TagLoader]: Couldn't load tag biomeswevegone:grass_blocks as it is missing following references: biomeswevegone:lush_grass_block (from burnt-1.9.1.4-forge-1.20.1.jar)
-[09:02:38] [Worker-Main-1/ERROR] [minecraft/TagLoader]: Couldn't load tag regions_unexplored:grass_blocks as it is missing following references: regions_unexplored:alpha_grass_block (from burnt-1.9.1.4-forge-1.20.1.jar),
-	regions_unexplored:peat_grass_block (from burnt-1.9.1.4-forge-1.20.1.jar),
+[09:02:38] [Worker-Main-1/ERROR] [minecraft/TagLoader]: Couldn't load tag regions_unexplored:grass_blocks as it is missing following references: regions_unexplored:alpha_grass_block (from burnt-1.9.1.4-forge-1.20.1.jar), 
+	regions_unexplored:peat_grass_block (from burnt-1.9.1.4-forge-1.20.1.jar), 
 	regions_unexplored:silt_grass_block (from burnt-1.9.1.4-forge-1.20.1.jar)
-[09:02:38] [Worker-Main-1/ERROR] [minecraft/TagLoader]: Couldn't load tag fabric:needs_tool_level_1 as it is missing following references: burnt:burnt_log_smooth (from burnt-1.9.1.4-forge-1.20.1.jar),
-	burnt:burnt_log_broken (from burnt-1.9.1.4-forge-1.20.1.jar),
+[09:02:38] [Worker-Main-1/ERROR] [minecraft/TagLoader]: Couldn't load tag fabric:needs_tool_level_1 as it is missing following references: burnt:burnt_log_smooth (from burnt-1.9.1.4-forge-1.20.1.jar), 
+	burnt:burnt_log_broken (from burnt-1.9.1.4-forge-1.20.1.jar), 
 	burnt:burning_grass (from burnt-1.9.1.4-forge-1.20.1.jar)
 [09:02:38] [Worker-Main-2/ERROR] [ne.mi.co.ForgeHooks/]: Couldn't parse element loot_tables:burnt:sulphur_loot_ac
 com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown string 'alexscaves:sulfur_dust'
@@ -340,11 +296,46 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [09:02:42] [Server thread/INFO] [journeymap/]: minecraft~the_end (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.minecraft~the_end.config
 [09:02:42] [Server thread/INFO] [journeymap/]: arphex~the_webrooms (Initialized) Setting config file to version "5.10.3": journeymap.server.arphex~the_webrooms.config
 [09:02:42] [Server thread/INFO] [journeymap/]: arphex~the_webrooms (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.arphex~the_webrooms.config
-[manager] Server ready
 [09:02:44] [Netty Epoll Server IO #1/INFO] [ne.mi.se.ServerLifecycleHooks/SERVERHOOKS]: Disconnecting Player (server is still starting): literal{Server is still starting! Please wait before reconnecting.}
-[manager] Minecraft status check failed: Invalid Minecraft status JSON
-[manager] Starting Pinggy (token supplied)
-[manager] Tunnel: tcp://waseu-18-233-87-154.run.pinggy-free.link:34931
 [09:02:56] [Server thread/WARN] [ModernFix/]: Dedicated server took 38.934 seconds to load
 [09:02:59] [Server thread/INFO] [coroutil/]: CoroUtil detected Serene Seasons Installed for use
-[manager] Minecraft health check recovered
+[09:03:37] [Server thread/INFO] [minecraft/PlayerList]: TWIX_EXTRATOP[/127.0.0.1:37292] logged in with entity id 144 at (883.3142148776592, 65.5625, 891.6999999880791)
+[09:03:37] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP joined the game
+[09:03:37] [Server thread/INFO] [Jade/]: Syncing config to TWIX_EXTRATOP (173072de-cda8-33d1-9173-1d7b95d87ae2)
+[09:03:39] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[09:03:39] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[09:03:39] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[09:03:39] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[09:03:39] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[09:03:39] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[09:03:39] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[09:03:39] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CEnumParameter
+[09:03:39] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[09:03:39] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[09:03:39] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[09:03:39] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[09:03:39] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[09:03:39] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[09:03:39] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[09:03:39] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[09:03:39] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[09:03:39] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[09:03:39] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[09:03:39] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CEnumParameter
+[09:03:39] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[09:03:39] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[09:03:39] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CEnumParameter
+[09:03:39] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[09:03:39] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CEnumParameter
+[09:03:39] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CEnumParameter
+[09:03:39] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[09:03:39] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[09:03:39] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[09:03:39] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[09:03:39] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[09:03:39] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[09:03:39] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[09:03:39] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[09:03:39] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[09:03:39] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
+[09:03:39] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
