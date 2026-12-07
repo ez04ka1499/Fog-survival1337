@@ -1,350 +1,63 @@
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:crimson_cabinet Expected: 3632 Got: 5800
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:warped_cabinet Expected: 3633 Got: 5801
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:tatami Expected: 3634 Got: 5802
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:full_tatami_mat Expected: 3635 Got: 5803
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:half_tatami_mat Expected: 3636 Got: 5804
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:canvas_rug Expected: 3637 Got: 5805
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:rope_fence Expected: 3638 Got: 5806
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:rope_fence_gate Expected: 3639 Got: 5807
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:organic_compost Expected: 3640 Got: 5808
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:rich_soil Expected: 3641 Got: 5809
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:rich_soil_farmland Expected: 3642 Got: 5810
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:rope Expected: 3643 Got: 5811
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:canvas_sign Expected: 3644 Got: 5812
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:hanging_canvas_sign Expected: 3645 Got: 5813
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:white_canvas_sign Expected: 3646 Got: 5814
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:white_hanging_canvas_sign Expected: 3647 Got: 5815
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:light_gray_canvas_sign Expected: 3648 Got: 5816
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:light_gray_hanging_canvas_sign Expected: 3649 Got: 5817
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:gray_canvas_sign Expected: 3650 Got: 5818
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:gray_hanging_canvas_sign Expected: 3651 Got: 5819
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:black_canvas_sign Expected: 3652 Got: 5820
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:black_hanging_canvas_sign Expected: 3653 Got: 5821
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:brown_canvas_sign Expected: 3654 Got: 5822
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:brown_hanging_canvas_sign Expected: 3655 Got: 5823
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:red_canvas_sign Expected: 3656 Got: 5824
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:red_hanging_canvas_sign Expected: 3657 Got: 5825
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:orange_canvas_sign Expected: 3658 Got: 5826
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:orange_hanging_canvas_sign Expected: 3659 Got: 5827
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:yellow_canvas_sign Expected: 3660 Got: 5828
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:yellow_hanging_canvas_sign Expected: 3661 Got: 5829
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:lime_canvas_sign Expected: 3662 Got: 5830
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:lime_hanging_canvas_sign Expected: 3663 Got: 5831
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:green_canvas_sign Expected: 3664 Got: 5832
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:green_hanging_canvas_sign Expected: 3665 Got: 5833
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:cyan_canvas_sign Expected: 3666 Got: 5834
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:cyan_hanging_canvas_sign Expected: 3667 Got: 5835
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:light_blue_canvas_sign Expected: 3668 Got: 5836
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:light_blue_hanging_canvas_sign Expected: 3669 Got: 5837
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:blue_canvas_sign Expected: 3670 Got: 5838
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:blue_hanging_canvas_sign Expected: 3671 Got: 5839
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:purple_canvas_sign Expected: 3672 Got: 5840
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:purple_hanging_canvas_sign Expected: 3673 Got: 5841
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:magenta_canvas_sign Expected: 3674 Got: 5842
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:magenta_hanging_canvas_sign Expected: 3675 Got: 5843
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:pink_canvas_sign Expected: 3676 Got: 5844
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:pink_hanging_canvas_sign Expected: 3677 Got: 5845
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:flint_knife Expected: 3678 Got: 5846
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:iron_knife Expected: 3679 Got: 5847
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:diamond_knife Expected: 3680 Got: 5848
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:netherite_knife Expected: 3681 Got: 5849
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:golden_knife Expected: 3682 Got: 5850
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:straw Expected: 3683 Got: 5851
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:canvas Expected: 3684 Got: 5852
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:tree_bark Expected: 3685 Got: 5853
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:sandy_shrub Expected: 3686 Got: 5854
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:wild_cabbages Expected: 3687 Got: 5855
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:wild_onions Expected: 3688 Got: 5856
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:wild_tomatoes Expected: 3689 Got: 5857
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:wild_carrots Expected: 3690 Got: 5858
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:wild_potatoes Expected: 3691 Got: 5859
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:wild_beetroots Expected: 3692 Got: 5860
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:wild_rice Expected: 3693 Got: 5861
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:brown_mushroom_colony Expected: 3694 Got: 5862
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:red_mushroom_colony Expected: 3695 Got: 5863
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:cabbage Expected: 3696 Got: 5864
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:tomato Expected: 3697 Got: 5865
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:onion Expected: 3698 Got: 5866
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:rice_panicle Expected: 3699 Got: 5867
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:rice Expected: 3700 Got: 5868
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:cabbage_seeds Expected: 3701 Got: 5869
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:tomato_seeds Expected: 3702 Got: 5870
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:rotten_tomato Expected: 3703 Got: 5871
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:fried_egg Expected: 3704 Got: 5872
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:milk_bottle Expected: 3705 Got: 5873
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:hot_cocoa Expected: 3706 Got: 5874
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:apple_cider Expected: 3707 Got: 5875
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:melon_juice Expected: 3708 Got: 5876
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:tomato_sauce Expected: 3709 Got: 5877
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:wheat_dough Expected: 3710 Got: 5878
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:raw_pasta Expected: 3711 Got: 5879
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:pumpkin_slice Expected: 3712 Got: 5880
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:cabbage_leaf Expected: 3713 Got: 5881
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:minced_beef Expected: 3714 Got: 5882
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:beef_patty Expected: 3715 Got: 5883
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:chicken_cuts Expected: 3716 Got: 5884
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:cooked_chicken_cuts Expected: 3717 Got: 5885
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:bacon Expected: 3718 Got: 5886
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:cooked_bacon Expected: 3719 Got: 5887
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:cod_slice Expected: 3720 Got: 5888
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:cooked_cod_slice Expected: 3721 Got: 5889
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:salmon_slice Expected: 3722 Got: 5890
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:cooked_salmon_slice Expected: 3723 Got: 5891
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:mutton_chops Expected: 3724 Got: 5892
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:cooked_mutton_chops Expected: 3725 Got: 5893
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:ham Expected: 3726 Got: 5894
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:smoked_ham Expected: 3727 Got: 5895
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:pie_crust Expected: 3728 Got: 5896
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:apple_pie Expected: 3729 Got: 5897
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:sweet_berry_cheesecake Expected: 3730 Got: 5898
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:chocolate_pie Expected: 3731 Got: 5899
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:cake_slice Expected: 3732 Got: 5900
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:apple_pie_slice Expected: 3733 Got: 5901
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:sweet_berry_cheesecake_slice Expected: 3734 Got: 5902
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:chocolate_pie_slice Expected: 3735 Got: 5903
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:pumpkin_pie_slice Expected: 3736 Got: 5904
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:sweet_berry_cookie Expected: 3737 Got: 5905
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:honey_cookie Expected: 3738 Got: 5906
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:melon_popsicle Expected: 3739 Got: 5907
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:glow_berry_custard Expected: 3740 Got: 5908
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:fruit_salad Expected: 3741 Got: 5909
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:mixed_salad Expected: 3742 Got: 5910
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:nether_salad Expected: 3743 Got: 5911
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:barbecue_stick Expected: 3744 Got: 5912
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:egg_sandwich Expected: 3745 Got: 5913
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:chicken_sandwich Expected: 3746 Got: 5914
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:hamburger Expected: 3747 Got: 5915
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:bacon_sandwich Expected: 3748 Got: 5916
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:mutton_wrap Expected: 3749 Got: 5917
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:dumplings Expected: 3750 Got: 5918
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:stuffed_potato Expected: 3751 Got: 5919
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:cabbage_rolls Expected: 3752 Got: 5920
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:salmon_roll Expected: 3753 Got: 5921
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:cod_roll Expected: 3754 Got: 5922
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:kelp_roll Expected: 3755 Got: 5923
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:kelp_roll_slice Expected: 3756 Got: 5924
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:cooked_rice Expected: 3757 Got: 5925
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:bone_broth Expected: 3758 Got: 5926
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:beef_stew Expected: 3759 Got: 5927
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:chicken_soup Expected: 3760 Got: 5928
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:vegetable_soup Expected: 3761 Got: 5929
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:fish_stew Expected: 3762 Got: 5930
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:fried_rice Expected: 3763 Got: 5931
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:pumpkin_soup Expected: 3764 Got: 5932
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:baked_cod_stew Expected: 3765 Got: 5933
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:noodle_soup Expected: 3766 Got: 5934
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:onion_soup Expected: 3767 Got: 5935
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:bacon_and_eggs Expected: 3768 Got: 5936
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:pasta_with_meatballs Expected: 3769 Got: 5937
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:pasta_with_mutton_chop Expected: 3770 Got: 5938
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:mushroom_rice Expected: 3771 Got: 5939
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:roasted_mutton_chops Expected: 3772 Got: 5940
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:vegetable_noodles Expected: 3773 Got: 5941
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:steak_and_potatoes Expected: 3774 Got: 5942
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:ratatouille Expected: 3775 Got: 5943
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:squid_ink_pasta Expected: 3776 Got: 5944
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:grilled_salmon Expected: 3777 Got: 5945
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:roast_chicken_block Expected: 3778 Got: 5946
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:roast_chicken Expected: 3779 Got: 5947
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:stuffed_pumpkin_block Expected: 3780 Got: 5948
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:stuffed_pumpkin Expected: 3781 Got: 5949
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:honey_glazed_ham_block Expected: 3782 Got: 5950
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:honey_glazed_ham Expected: 3783 Got: 5951
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:shepherds_pie_block Expected: 3784 Got: 5952
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:shepherds_pie Expected: 3785 Got: 5953
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:gleaming_salad_block Expected: 3786 Got: 5954
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:gleaming_salad Expected: 3787 Got: 5955
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:rice_roll_medley_block Expected: 3788 Got: 5956
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:dog_food Expected: 3789 Got: 5957
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:horse_feed Expected: 3790 Got: 5958
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:debug_pumpkin_pie Expected: 3791 Got: 5959
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:mob_effect: Object did not get ID it asked for. Name: farmersdelight:nourishment Expected: 108 Got: 150
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:mob_effect: Object did not get ID it asked for. Name: farmersdelight:comfort Expected: 109 Got: 151
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:sound_event: Object did not get ID it asked for. Name: immersive_weathering:icicle_crack Expected: 1609 Got: 2023
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:sound_event: Object did not get ID it asked for. Name: farmersdelight:block.stove.crackle Expected: 1847 Got: 2024
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:sound_event: Object did not get ID it asked for. Name: farmersdelight:block.cooking_pot.boil Expected: 1848 Got: 2025
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:sound_event: Object did not get ID it asked for. Name: farmersdelight:block.cooking_pot.boil_soup Expected: 1849 Got: 2026
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:sound_event: Object did not get ID it asked for. Name: farmersdelight:block.cutting_board.place_item Expected: 1850 Got: 2027
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:sound_event: Object did not get ID it asked for. Name: farmersdelight:block.cutting_board.remove_item Expected: 1851 Got: 2028
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:sound_event: Object did not get ID it asked for. Name: farmersdelight:block.cutting_board.carve_tool Expected: 1852 Got: 2029
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:sound_event: Object did not get ID it asked for. Name: farmersdelight:block.cutting_board.knife_cut Expected: 1853 Got: 2030
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:sound_event: Object did not get ID it asked for. Name: farmersdelight:block.rope_fence_gate.open Expected: 1854 Got: 2031
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:sound_event: Object did not get ID it asked for. Name: farmersdelight:block.rope_fence_gate.close Expected: 1855 Got: 2032
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:sound_event: Object did not get ID it asked for. Name: farmersdelight:block.cabinet.open Expected: 1856 Got: 2033
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:sound_event: Object did not get ID it asked for. Name: farmersdelight:block.cabinet.close Expected: 1857 Got: 2034
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:sound_event: Object did not get ID it asked for. Name: farmersdelight:block.skillet.sizzle Expected: 1858 Got: 2035
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:sound_event: Object did not get ID it asked for. Name: farmersdelight:block.skillet.add_food Expected: 1859 Got: 2036
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:sound_event: Object did not get ID it asked for. Name: farmersdelight:item.skillet.attack.strong Expected: 1860 Got: 2037
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:sound_event: Object did not get ID it asked for. Name: farmersdelight:item.skillet.attack.weak Expected: 1861 Got: 2038
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:sound_event: Object did not get ID it asked for. Name: farmersdelight:block.tomatoes.pick_tomatoes Expected: 1862 Got: 2039
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:sound_event: Object did not get ID it asked for. Name: farmersdelight:block.food.take_portion Expected: 1863 Got: 2040
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:sound_event: Object did not get ID it asked for. Name: farmersdelight:block.food.slice Expected: 1864 Got: 2041
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:sound_event: Object did not get ID it asked for. Name: farmersdelight:entity.rotten_tomato.throw Expected: 1865 Got: 2042
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:sound_event: Object did not get ID it asked for. Name: farmersdelight:entity.rotten_tomato.hit Expected: 1866 Got: 2043
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:enchantment: Object did not get ID it asked for. Name: farmersdelight:backstabbing Expected: 47 Got: 50
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:entity_type: Object did not get ID it asked for. Name: immersive_weathering:falling_icicle Expected: 189 Got: 519
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:entity_type: Object did not get ID it asked for. Name: immersive_weathering:falling_layer Expected: 190 Got: 520
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:entity_type: Object did not get ID it asked for. Name: immersive_weathering:falling_propagule Expected: 191 Got: 521
-[07:49:50] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:entity_type: Object did not get ID it asked for. Name: farmersdelight:rotten_tomato Expected: 334 Got: 522
-[07:49:50] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/home/runner/work/Fog-survival1337/Fog-survival1337/srv/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23223!/assets/.mcassetsroot' uses unexpected schema
-[07:49:50] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/home/runner/work/Fog-survival1337/Fog-survival1337/srv/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23223!/data/.mcassetsroot' uses unexpected schema
-[07:49:50] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file /home/runner/work/Fog-survival1337/Fog-survival1337/srv/tacz/tacz-pre.toml is not correct. Correcting
-[07:49:50] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gunpack was corrected from null to its default, SimpleCommentedConfig:{}.
-[07:49:50] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gunpack.DefaultPackDebug was corrected from null to its default, false.
-[07:49:51] [main/INFO] [tacz/GunPackFinder]: Start scanning for gun packs in /home/runner/work/Fog-survival1337/Fog-survival1337/srv/tacz
-[07:49:51] [main/INFO] [tacz/GunPackFinder]: - tacz_default_gun, Main namespace: tacz
-[07:49:51] [main/INFO] [tacz/GunPackFinder]: Found 1 possible gunpack(s) and added them to resource set.
-[07:49:51] [main/INFO] [minecraft/MinecraftServer]: Found new data pack Immersive Weathering Generated Pack, loading it automatically
-[07:49:51] [main/INFO] [Moonlight/]: Starting runtime resource generation for pack type SERVER_DATA with generators from mods [immersive_weathering]: [com.ordana.immersive_weathering.dynamicpack.ServerDynamicResourcesHandler@3aba74c7]
-[07:49:51] [main/INFO] [Moonlight/]: Generating runtime assets for pack Immersive Weathering Generated Pack (immersive_weathering)
-[07:49:51] [main/INFO] [co.or.im.ImmersiveWeathering/]: Generated runtime SERVER_DATA for pack Immersive Weathering Generated Pack (immersive_weathering) in: 66 ms (multithreaded)
-[07:49:51] [main/INFO] [Moonlight/]: Finished runtime resources generation for 1 packs in a total of 67 ms
-[07:49:54] [main/INFO] [co.sk.wo.ex.pl.PlatformCommandManager/]: Registering commands with com.sk89q.worldedit.forge.ForgePlatform
-[07:49:54] [main/INFO] [co.gi.al.al.AlexsMobs/]: Adding datapack listener capsid_recipes
-[07:49:54] [Worker-Main-2/ERROR] [minecraft/TagLoader]: Couldn't load tag burnt:flesh as it is missing following references: the_flesh_that_hates:flesh_coublestone (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:flesh_block (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:flesh_sand (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:flesh_tree (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:flesh_bricks (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:flesh_pile (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:tumor (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:purulent_tumor (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:purulent (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:flesh_foliage (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:flesh_terns (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:flesh_spike_grass (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:flesh_grass (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:flesh_small_grass (from burnt-1.9.1.4-forge-1.20.1.jar)
-[07:49:54] [Worker-Main-2/ERROR] [minecraft/TagLoader]: Couldn't load tag biomeswevegone:grass_blocks as it is missing following references: biomeswevegone:lush_grass_block (from burnt-1.9.1.4-forge-1.20.1.jar)
-[07:49:54] [Worker-Main-2/ERROR] [minecraft/TagLoader]: Couldn't load tag regions_unexplored:grass_blocks as it is missing following references: regions_unexplored:alpha_grass_block (from burnt-1.9.1.4-forge-1.20.1.jar),
-	regions_unexplored:peat_grass_block (from burnt-1.9.1.4-forge-1.20.1.jar),
-	regions_unexplored:silt_grass_block (from burnt-1.9.1.4-forge-1.20.1.jar)
-[07:49:54] [Worker-Main-2/ERROR] [minecraft/TagLoader]: Couldn't load tag fabric:needs_tool_level_1 as it is missing following references: burnt:burnt_log_smooth (from burnt-1.9.1.4-forge-1.20.1.jar),
-	burnt:burnt_log_broken (from burnt-1.9.1.4-forge-1.20.1.jar),
-	burnt:burning_grass (from burnt-1.9.1.4-forge-1.20.1.jar)
-[07:49:55] [Worker-Main-3/ERROR] [ne.mi.co.ForgeHooks/]: Couldn't parse element loot_tables:burnt:sulphur_loot_ac
-com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown string 'alexscaves:sulfur_dust'
-	at net.minecraft.util.GsonHelper.m_13866_(GsonHelper.java:145) ~[server-1.20.1-20230612.114412-srg.jar%23223!/:?] {re:classloading}
-	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?] {re:mixin}
-	at net.minecraft.util.GsonHelper.m_13874_(GsonHelper.java:145) ~[server-1.20.1-20230612.114412-srg.jar%23223!/:?] {re:classloading}
-	at net.minecraft.util.GsonHelper.m_13909_(GsonHelper.java:153) ~[server-1.20.1-20230612.114412-srg.jar%23223!/:?] {re:classloading}
-	at net.minecraft.world.level.storage.loot.entries.LootItem$Serializer.m_7267_(LootItem.java:55) ~[server-1.20.1-20230612.114412-srg.jar%23223!/:?] {re:classloading}
-	at net.minecraft.world.level.storage.loot.entries.LootItem$Serializer.m_7267_(LootItem.java:40) ~[server-1.20.1-20230612.114412-srg.jar%23223!/:?] {re:classloading}
-	at net.minecraft.world.level.storage.loot.entries.LootPoolSingletonContainer$Serializer.m_5921_(LootPoolSingletonContainer.java:151) ~[server-1.20.1-20230612.114412-srg.jar%23223!/:?] {re:classloading}
-	at net.minecraft.world.level.storage.loot.entries.LootPoolSingletonContainer$Serializer.m_5921_(LootPoolSingletonContainer.java:129) ~[server-1.20.1-20230612.114412-srg.jar%23223!/:?] {re:classloading}
-	at net.minecraft.world.level.storage.loot.entries.LootPoolEntryContainer$Serializer.m_7561_(LootPoolEntryContainer.java:86) ~[server-1.20.1-20230612.114412-srg.jar%23223!/:?] {re:classloading}
-	at net.minecraft.world.level.storage.loot.entries.LootPoolEntryContainer$Serializer.m_7561_(LootPoolEntryContainer.java:74) ~[server-1.20.1-20230612.114412-srg.jar%23223!/:?] {re:classloading}
-	at net.minecraft.world.level.storage.loot.GsonAdapterFactory$JsonAdapter.deserialize(GsonAdapterFactory.java:102) ~[server-1.20.1-20230612.114412-srg.jar%23223!/:?] {re:classloading}
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?] {}
-	at com.google.gson.internal.bind.TypeAdapterRuntimeTypeWrapper.read(TypeAdapterRuntimeTypeWrapper.java:40) ~[gson-2.10.jar%2372!/:?] {}
-	at com.google.gson.internal.bind.ArrayTypeAdapter.read(ArrayTypeAdapter.java:72) ~[gson-2.10.jar%2372!/:?] {}
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?] {}
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?] {}
-	at com.google.gson.Gson.fromJson(Gson.java:1290) ~[gson-2.10.jar%2372!/:?] {}
-	at com.google.gson.internal.bind.TreeTypeAdapter$GsonContextImpl.deserialize(TreeTypeAdapter.java:179) ~[gson-2.10.jar%2372!/:?] {}
-	at net.minecraft.util.GsonHelper.m_13808_(GsonHelper.java:463) ~[server-1.20.1-20230612.114412-srg.jar%23223!/:?] {re:classloading}
-	at net.minecraft.util.GsonHelper.m_13836_(GsonHelper.java:471) ~[server-1.20.1-20230612.114412-srg.jar%23223!/:?] {re:classloading}
-	at net.minecraft.world.level.storage.loot.LootPool$Serializer.deserialize(LootPool.java:192) ~[server-1.20.1-20230612.114412-srg.jar%23223!/:?] {re:classloading}
-	at net.minecraft.world.level.storage.loot.LootPool$Serializer.deserialize(LootPool.java:189) ~[server-1.20.1-20230612.114412-srg.jar%23223!/:?] {re:classloading}
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?] {}
-	at com.google.gson.internal.bind.TypeAdapterRuntimeTypeWrapper.read(TypeAdapterRuntimeTypeWrapper.java:40) ~[gson-2.10.jar%2372!/:?] {}
-	at com.google.gson.internal.bind.ArrayTypeAdapter.read(ArrayTypeAdapter.java:72) ~[gson-2.10.jar%2372!/:?] {}
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?] {}
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?] {}
-	at com.google.gson.Gson.fromJson(Gson.java:1290) ~[gson-2.10.jar%2372!/:?] {}
-	at com.google.gson.internal.bind.TreeTypeAdapter$GsonContextImpl.deserialize(TreeTypeAdapter.java:179) ~[gson-2.10.jar%2372!/:?] {}
-	at net.minecraft.util.GsonHelper.m_13808_(GsonHelper.java:463) ~[server-1.20.1-20230612.114412-srg.jar%23223!/:?] {re:classloading}
-	at net.minecraft.util.GsonHelper.m_13845_(GsonHelper.java:481) ~[server-1.20.1-20230612.114412-srg.jar%23223!/:?] {re:classloading}
-	at net.minecraft.world.level.storage.loot.LootTable$Serializer.deserialize(LootTable.java:294) ~[server-1.20.1-20230612.114412-srg.jar%23223!/:?] {re:classloading}
-	at net.minecraft.world.level.storage.loot.LootTable$Serializer.deserialize(LootTable.java:291) ~[server-1.20.1-20230612.114412-srg.jar%23223!/:?] {re:classloading}
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?] {}
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?] {}
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?] {}
-	at com.google.gson.Gson.fromJson(Gson.java:1261) ~[gson-2.10.jar%2372!/:?] {}
-	at net.minecraftforge.common.ForgeHooks.loadLootTable(ForgeHooks.java:871) ~[forge-1.20.1-47.4.0-universal.jar%23228!/:?] {re:classloading}
-	at net.minecraftforge.common.ForgeHooks.lambda$getLootTableDeserializer$3(ForgeHooks.java:848) ~[forge-1.20.1-47.4.0-universal.jar%23228!/:?] {re:classloading}
-	at net.minecraft.world.level.storage.loot.LootDataType.deserialize(LootDataType.java:45) ~[server-1.20.1-20230612.114412-srg.jar%23223!/:?] {re:classloading}
-	at net.minecraft.world.level.storage.loot.LootDataManager.lambda$scheduleElementParse$4(LootDataManager.java:56) ~[server-1.20.1-20230612.114412-srg.jar%23223!/:?] {re:mixin,re:classloading,pl:mixin:APP:architectury.mixins.json:MixinLootDataManager,pl:mixin:A}
-	at java.util.HashMap.forEach(HashMap.java:1421) ~[?:?] {re:mixin}
-	at net.minecraft.world.level.storage.loot.LootDataManager.m_278660_(LootDataManager.java:55) ~[server-1.20.1-20230612.114412-srg.jar%23223!/:?] {re:mixin,re:classloading,pl:mixin:APP:architectury.mixins.json:MixinLootDataManager,pl:mixin:A}
-	at java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1804) ~[?:?] {}
-	at java.util.concurrent.CompletableFuture$AsyncRun.exec(CompletableFuture.java:1796) ~[?:?] {}
-	at java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:373) ~[?:?] {}
-	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1182) ~[?:?] {}
-	at java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1655) ~[?:?] {re:mixin,re:computing_frames}
-	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1622) ~[?:?] {re:mixin,re:computing_frames}
-	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:165) ~[?:?] {re:mixin}
-[07:49:55] [main/WARN] [minecraft/LootDataManager]: Found loot table element validation problem in {loot_tables:arphex:entities/long_legs}.pools[0].entries[0].functions[1]: Parameters [<parameter minecraft:tool>] are not provided in this context
-[07:49:55] [main/WARN] [minecraft/LootDataManager]: Found loot table element validation problem in {loot_tables:arphex:entities/silverfish_spectre}.pools[0].entries[0].functions[1]: Parameters [<parameter minecraft:tool>] are not provided in this context
-[07:49:55] [main/WARN] [minecraft/LootDataManager]: Found loot table element validation problem in {loot_tables:arphex:entities/ant_arsonist}.pools[0].entries[0].functions[1]: Parameters [<parameter minecraft:tool>] are not provided in this context
-[07:49:55] [main/WARN] [minecraft/LootDataManager]: Found loot table element validation problem in {loot_tables:arphex:entities/millipede_marauder}.pools[0].entries[0].functions[1]: Parameters [<parameter minecraft:tool>] are not provided in this context
-[07:49:55] [main/ERROR] [minecraft/RecipeManager]: Parsing error loading recipe burnt:fire_barrel_recipe_ac: com.google.gson.JsonSyntaxException: Unknown item 'alexscaves:sulfur_dust'
-[07:49:55] [main/ERROR] [minecraft/RecipeManager]: Parsing error loading recipe burnt:blaze_barrel_recipe_ac: com.google.gson.JsonSyntaxException: Unknown item 'alexscaves:sulfur'
-[07:49:55] [main/INFO] [minecraft/RecipeManager]: Loaded 21 recipes
-[07:49:56] [main/INFO] [minecraft/AdvancementList]: Loaded 3770 advancements
-[07:49:56] [main/INFO] [at.dy.se.ItemLightLevels/]: Clearing item tag to light level mapping cache
-[07:49:56] [main/WARN] [minecraft/MappedRegistry]: Not all defined tags for registry ResourceKey[minecraft:root / minecraft:worldgen/biome] are present in data pack: mod:crawling_biomes
-[07:49:56] [main/INFO] [co.or.im.ImmersiveWeathering/]: Loaded 78 block growths configurations
-[07:49:56] [main/INFO] [co.or.im.ImmersiveWeathering/]: Loaded 14 liquid generators configurations
-[07:49:56] [Server thread/INFO] [minecraft/DedicatedServer]: Starting minecraft server version 1.20.1
-[07:49:56] [Server thread/INFO] [minecraft/DedicatedServer]: Loading properties
-[07:49:56] [Server thread/INFO] [minecraft/DedicatedServer]: Default game type: SURVIVAL
-[07:49:56] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
-[07:49:56] [Server thread/INFO] [minecraft/DedicatedServer]: Starting Minecraft server on *:25565
-[07:49:56] [Server thread/INFO] [minecraft/ServerConnectionListener]: Using epoll channel type
-[07:49:57] [Server thread/WARN] [minecraft/DedicatedServer]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
-[07:49:57] [Server thread/WARN] [minecraft/DedicatedServer]: The server will make no attempt to authenticate usernames. Beware.
-[07:49:57] [Server thread/WARN] [minecraft/DedicatedServer]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
-[07:49:57] [Server thread/WARN] [minecraft/DedicatedServer]: To change this, set "online-mode" to "true" in the server.properties file.
-[07:49:57] [Server thread/INFO] [journeymap/]: Loading JourneyMap Forge Configs
-[07:49:57] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file ./world/serverconfig/jei-server.toml is not correct. Correcting
-[07:49:57] [Server thread/INFO] [at.dy.se.mo.PlayerSelfLightSource/]: item config parser identified itemstack 1 torch
-[07:49:57] [Server thread/INFO] [at.dy.se.mo.PlayerSelfLightSource/]: item config parser identified itemstack 1 glowstone
-[07:49:57] [Server thread/INFO] [at.dy.se.mo.PlayerSelfLightSource/]: item config parser finished, item count: 2
-[07:49:57] [Server thread/INFO] [at.dy.se.mo.PlayerSelfLightSource/]: item config parser identified itemstack 1 torch
-[07:49:57] [Server thread/INFO] [at.dy.se.mo.PlayerSelfLightSource/]: item config parser finished, item count: 1
-[07:49:57] [Server thread/INFO] [at.dy.se.mo.DroppedItemsLightSource/]: item config parser identified itemstack 1 torch
-[07:49:57] [Server thread/INFO] [at.dy.se.mo.DroppedItemsLightSource/]: item config parser identified itemstack 1 glowstone
-[07:49:57] [Server thread/INFO] [at.dy.se.mo.DroppedItemsLightSource/]: item config parser finished, item count: 2
-[07:49:57] [Server thread/INFO] [at.dy.se.mo.DroppedItemsLightSource/]: item config parser identified itemstack 1 torch
-[07:49:57] [Server thread/INFO] [at.dy.se.mo.DroppedItemsLightSource/]: item config parser finished, item count: 1
-[07:49:57] [Server thread/INFO] [Framework/]: Loading server configs...
-[07:49:58] [Server thread/INFO] [terrablender/]: Initialized TerraBlender biomes for level stem minecraft:overworld11
-[07:49:58] [Server thread/INFO] [terrablender/]: Initialized TerraBlender biomes for level stem minecraft:the_nether
-[07:49:58] [Server thread/INFO] [terrablender/]: Initialized TerraBlender biomes for level stem minecraft:overworld
-[07:49:58] [Server thread/INFO] [minecraft/DedicatedServer]: Preparing level "world"
-[07:49:58] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
-[07:50:00] [Server thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
-[07:50:00] [Server thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
-[07:50:00] [Server thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
-[07:50:00] [Server thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
-[07:50:00] [Server thread/INFO] [minecraft/LoggerChunkProgressListener]: Time elapsed: 2302 ms
-[07:50:00] [Server thread/INFO] [minecraft/DedicatedServer]: Done (3.906s)! For help, type "help"
-[07:50:00] [Server thread/INFO] [ne.mi.se.pe.PermissionAPI/]: Successfully initialized permission handler forge:default_handler
-[07:50:01] [Server thread/INFO] [journeymap/]: global (FirstLoaded) Setting config file to version "5.10.3": journeymap.server.global.config
-[07:50:01] [Server thread/INFO] [journeymap/]: global (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.global.config
-[07:50:01] [Server thread/INFO] [journeymap/]: default (FirstLoaded) Setting config file to version "5.10.3": journeymap.server.default.config
-[07:50:01] [Server thread/INFO] [journeymap/]: default (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.default.config
-[07:50:01] [Server thread/INFO] [journeymap/]: minecraft~overworld (Initialized) Setting config file to version "5.10.3": journeymap.server.minecraft~overworld.config
-[07:50:01] [Server thread/INFO] [journeymap/]: minecraft~overworld (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.minecraft~overworld.config
-[07:50:01] [Server thread/INFO] [journeymap/]: minecraft~the_end (Initialized) Setting config file to version "5.10.3": journeymap.server.minecraft~the_end.config
-[07:50:01] [Server thread/INFO] [journeymap/]: minecraft~the_end (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.minecraft~the_end.config
-[07:50:01] [Server thread/INFO] [journeymap/]: arphex~the_webrooms (Initialized) Setting config file to version "5.10.3": journeymap.server.arphex~the_webrooms.config
-[07:50:01] [Server thread/INFO] [journeymap/]: arphex~the_webrooms (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.arphex~the_webrooms.config
-[07:50:01] [Server thread/INFO] [journeymap/]: minecraft~overworld11 (Initialized) Setting config file to version "5.10.3": journeymap.server.minecraft~overworld11.config
-[07:50:01] [Server thread/INFO] [journeymap/]: minecraft~overworld11 (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.minecraft~overworld11.config
-[07:50:01] [Server thread/INFO] [journeymap/]: arphex~the_crawling (Initialized) Setting config file to version "5.10.3": journeymap.server.arphex~the_crawling.config
-[07:50:01] [Server thread/INFO] [journeymap/]: arphex~the_crawling (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.arphex~the_crawling.config
-[07:50:01] [Server thread/INFO] [journeymap/]: minecraft~the_nether (Initialized) Setting config file to version "5.10.3": journeymap.server.minecraft~the_nether.config
-[07:50:01] [Server thread/INFO] [journeymap/]: minecraft~the_nether (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.minecraft~the_nether.config
-[manager] Server ready
-[07:50:04] [Netty Epoll Server IO #1/INFO] [ne.mi.se.ServerLifecycleHooks/SERVERHOOKS]: Disconnecting Player (server is still starting): literal{Server is still starting! Please wait before reconnecting.}
-[manager] Minecraft status check failed: Invalid Minecraft status JSON
-[manager] Starting Pinggy (token supplied)
-[manager] Tunnel: tcp://kxidj-20-109-36-228.run.pinggy-free.link:45133
-[07:50:18] [Netty Epoll Server IO #2/INFO] [ne.mi.se.ServerLifecycleHooks/SERVERHOOKS]: Disconnecting Player (server is still starting): literal{Server is still starting! Please wait before reconnecting.}
-[07:50:18] [Server thread/WARN] [ModernFix/]: Dedicated server took 55.779 seconds to load
-[07:50:20] [Server thread/INFO] [coroutil/]: CoroUtil detected Serene Seasons Installed for use
-[07:50:21] [Server thread/INFO] [minecraft/PlayerList]: TWIX_EXTRATOP[/127.0.0.1:58686] logged in with entity id 144 at (888.3075815257664, 65.0, 890.6611314034022)
-[07:50:22] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP joined the game
-[07:50:22] [Server thread/INFO] [Jade/]: Syncing config to TWIX_EXTRATOP (173072de-cda8-33d1-9173-1d7b95d87ae2)
+[manager] Loaded world/ from repository
+[manager] No mods.tar.gz in release mods-pack
+[manager] Mod: ArPhEx-4-pre2-5.0-forge-1.20.1.jar
+[manager] Mod: BiomesOPlenty-forge-1.20.1-19.0.0.96.jar
+[manager] Mod: FarmersDelight-1.20.1-1.3.4.jar
+[manager] Mod: FramedBlocks-9.4.2.jar
+[manager] Mod: GlitchCore-forge-1.20.1-0.0.1.1.jar
+[manager] Mod: ImmediatelyFast-Forge-1.5.0+1.20.4.jar
+[manager] Mod: IntenseHorror-forge-1.20.1-2.0.jar
+[manager] Mod: Jade-1.20.1-Forge-11.13.2.jar
+[manager] Mod: SereneSeasons-forge-1.20.1-9.1.0.2.jar
+[manager] Mod: TerraBlender-forge-1.20.1-3.0.1.10.jar
+[manager] Mod: The Man From The Shadow 2.3 NP 1.20.1.jar
+[manager] Mod: The-Man-From-The-Fog-1.4-1.20.1.jar
+[manager] Mod: ToughAsNails-forge-1.20.1-9.2.0.171.jar
+[manager] Mod: V0ID-1.20.1.jar
+[manager] Mod: aaa_particles-1.20.1-1.4.11-forge.jar
+[manager] Mod: alexsmobs-1.22.9.jar
+[manager] Mod: amendments-1.20-2.2.3.jar
+[manager] Mod: another_furniture-forge-1.20.1-3.0.2.jar
+[manager] Mod: antlers-1.0.0.jar
+[manager] Mod: architectury-9.2.14-forge.jar
+[manager] Mod: automobility-0.4.2+1.20.1-forge.jar
+[manager] Mod: booneforgeapi-1.20.1-1.2.jar
+[manager] Mod: burnt-1.9.1.4-forge-1.20.1.jar
+[manager] Mod: citadel-2.6.2-1.20.1.jar
+[manager] Mod: cloth-config-11.1.136-forge.jar
+[manager] Mod: coroutil-forge-1.20.1-1.3.7.jar
+[manager] Mod: corpse-forge-1.20.1-1.0.21.jar
+[manager] Mod: dynamiclights-1.20.1.2.jar
+[manager] Mod: embeddium-0.3.31mc1.20.1.jar
+[manager] Mod: entityculling-forge-1.7.4-mc1.20.1.jar
+[manager] Mod: epicterrain-0.2.5.jar
+[manager] Mod: ferritecore-6.0.1-forge.jar
+[manager] Mod: framework-forge-1.20.1-0.7.15.jar
+[manager] Mod: geckolib-forge-1.20.1-4.8.2.jar
+[manager] Mod: immersive_optimization-forge-1.20.1-0.0.3.jar
+[manager] Mod: immersive_weathering-1.20.1-2.0.5-forge.jar
+[manager] Mod: jei-1.20.1-forge-15.20.0.112.jar
+[manager] Mod: journeymap-1.20.1-5.10.3-forge.jar
+[manager] Mod: kotlinforforge-4.11.0-all.jar
+[manager] Mod: mcw-doors-1.1.2-mc1.20.1forge.jar
+[manager] Mod: mcw-furniture-3.3.0-mc1.20.1forge (1).jar
+[manager] Mod: mcw-furniture-3.3.0-mc1.20.1forge.jar
+[manager] Mod: mcw-mcwwindows-2.4.1-mc1.20.1forge.jar
+[manager] Mod: mcw-stairs-1.0.1-1.20.1forge.jar
+[manager] Mod: mcw-trapdoors-1.1.5-mc1.20.1forge.jar
+[manager] Mod: mcw-windows-2.4.0-1.20.1forge.jar
+[manager] Mod: minecraft-comes-alive-7.6.11+1.20.1-universal.jar
+[manager] Mod: minecraft-comes-alive-7.6.12+1.20.1-universal.jar
+[manager] Mod: modernfix-forge-5.21.0+mc1.20.1.jar
+[manager] Mod: moonlight-1.20-2.16.15-forge.jar
+[manager] Mod: moonlight-1.20-2.16.5-forge.jar
+[manager] Mod: noisium-forge-2.3.0+mc1.20-1.20.1.jar
+[manager] Mod: refurbished_furniture-forge-1.20.1-1.0.20.jar
+[manager] Mod: skinlayers3d-forge-1.9.0-mc1.20.1.jar
+[manager] Mod: tacz-1.20.1-1.1.6-hotfix.jar
+[manager] Mod: tacz-1.20.1-1.1.7-release.jar
+[manager] Mod: the-man-that-can-mimic.jar
+[manager] Mod: the_boiled_one-2.1.0-forge-1.20.1.jar
+[manager] Mod: the_knocker-1.5.0-forge-1.20.1.jar
+[manager] Mod: weather2-1.20.1-2.8.3.jar
+[manager] Mod: worldedit-mod-7.2.15.jar
