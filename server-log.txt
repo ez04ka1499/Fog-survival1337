@@ -1,9 +1,3 @@
-[07:19:27] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:bamboo_cabinet Expected: 3631 Got: 5799
-[07:19:27] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:crimson_cabinet Expected: 3632 Got: 5800
-[07:19:27] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:warped_cabinet Expected: 3633 Got: 5801
-[07:19:27] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:tatami Expected: 3634 Got: 5802
-[07:19:27] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:full_tatami_mat Expected: 3635 Got: 5803
-[07:19:27] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:half_tatami_mat Expected: 3636 Got: 5804
 [07:19:27] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:canvas_rug Expected: 3637 Got: 5805
 [07:19:27] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:rope_fence Expected: 3638 Got: 5806
 [07:19:27] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: farmersdelight:rope_fence_gate Expected: 3639 Got: 5807
@@ -348,3 +342,9 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [manager] Tunnel: tcp://isogu-20-171-6-161.run.pinggy-free.link:40103
 [07:19:54] [Server thread/WARN] [ModernFix/]: Dedicated server took 50.251 seconds to load
 [07:19:57] [Server thread/INFO] [coroutil/]: CoroUtil detected Serene Seasons Installed for use
+[manager] Minecraft health check recovered
+[07:20:16] [Server thread/INFO] [minecraft/PlayerList]: TWIX_EXTRATOP[/127.0.0.1:48298] logged in with entity id 144 at (888.3075815257664, 65.0, 890.6611314034022)
+[07:20:17] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP joined the game
+[07:20:17] [Server thread/INFO] [Jade/]: Syncing config to TWIX_EXTRATOP (173072de-cda8-33d1-9173-1d7b95d87ae2)
+[07:20:22] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: TWIX_EXTRATOP lost connection: Disconnected
+[07:20:22] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP left the game
