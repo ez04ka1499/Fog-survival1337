@@ -7497,5 +7497,17 @@
     },
     "done": true
   },
+  "immersive_weathering:recipes/soot": {
+    "criteria": {
+      "has_copper_block": "2026-12-07 11:35:13 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/building_blocks/organic_compost_from_rotten_flesh": {
+    "criteria": {
+      "has_rotten_flesh": "2026-12-07 11:35:57 +0000"
+    },
+    "done": true
+  },
   "DataVersion": 3465
 }
