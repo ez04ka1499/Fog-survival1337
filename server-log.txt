@@ -1,16 +1,3 @@
-[09:22:59] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mr_epicterrain] Starting version check at https://api.modrinth.com/updates/7qSJGSHp/forge_updates.json
-[09:22:59] [main/INFO] [journeymap/]: Initializing Packet Registries
-[09:22:59] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:shoot_cool_down for minecraft:living_entity
-[09:22:59] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:melee_cool_down for minecraft:living_entity
-[09:22:59] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:reload_state for minecraft:living_entity
-[09:22:59] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:aiming_progress for minecraft:living_entity
-[09:22:59] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:draw_cool_down for minecraft:living_entity
-[09:22:59] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:is_aiming for minecraft:living_entity
-[09:22:59] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:sprint_time for minecraft:living_entity
-[09:22:59] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:is_bolting for minecraft:living_entity
-[09:22:59] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:throwable_using for minecraft:living_entity
-[09:22:59] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mr_epicterrain] Found status: BETA_OUTDATED Current: 0.2.5 Target: 0.3.0+mod
-[09:22:59] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mcwdoors] Starting version check at https://raw.githubusercontent.com/sketchmacaw/macawsmods/master/doors.json
 [09:22:59] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mcwdoors] Found status: UP_TO_DATE Current: 1.1.2 Target: null
 [09:22:59] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
 [09:22:59] [main/INFO] [Moonlight/]: Initialized color sets in 33ms
@@ -348,3 +335,16 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [09:54:06] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [09:54:06] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
 [manager] World and settings saved to repository
+[09:56:02] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <illkob> ебаааа
+[09:56:05] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> бляяяяяяяя
+[09:56:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> МИР
+[09:56:10] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> СОХРАНИТЬ
+[09:56:19] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[09:56:19] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[09:56:19] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
+[09:56:19] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[09:56:19] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (overworld11): All chunks are saved
+[09:56:19] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
+[09:56:19] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[09:56:19] [Server thread/INFO] [minecraft/MinecraftServer]: [TWIX_EXTRATOP: Saved the game]
+[09:56:24] [Server thread/INFO] [minecraft/MinecraftServer]: [TWIX_EXTRATOP: Killed all storms]
