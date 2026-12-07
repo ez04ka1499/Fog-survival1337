@@ -552,7 +552,7 @@ jobs:
               next_log = next_health = 0
               health_failed_since = None
               configs_exported = False
-              next_world_save = time.monotonic() + 15 * 60
+              next_world_save = time.monotonic() + 2 * 60
               queue_address("")
               while process.poll() is None and not stopping.is_set():
                   now = time.monotonic()
@@ -602,7 +602,7 @@ jobs:
                               message("World autosaved")
                           except Exception as error:
                               message("World autosave failed: " + str(error))
-                          next_world_save = time.monotonic() + 15 * 60
+                          next_world_save = time.monotonic() + 2 * 60
                   if now >= next_log and not stopping.is_set():
                       try:
                           publish_logs()
