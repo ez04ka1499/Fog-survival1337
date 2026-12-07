@@ -1,350 +1,63 @@
-	at java.base@17.0.21.1/java.io.FileInputStream.readBytes(Native Method)
-	at java.base@17.0.21.1/java.io.FileInputStream.read(FileInputStream.java:276)
-	at java.base@17.0.21.1/java.io.BufferedInputStream.read1(BufferedInputStream.java:282)
-	at java.base@17.0.21.1/java.io.BufferedInputStream.read(BufferedInputStream.java:343)
-	-  locked java.io.BufferedInputStream@1b10076a
-	at java.base@17.0.21.1/sun.nio.cs.StreamDecoder.readBytes(StreamDecoder.java:287)
-	at java.base@17.0.21.1/sun.nio.cs.StreamDecoder.implRead(StreamDecoder.java:330)
-	at java.base@17.0.21.1/sun.nio.cs.StreamDecoder.read(StreamDecoder.java:190)
-	-  locked java.io.InputStreamReader@580080c8
-	at java.base@17.0.21.1/java.io.InputStreamReader.read(InputStreamReader.java:177)
-	...
-
-
-"DestroyJavaVM" prio=5 Id=45 RUNNABLE
-
-
-"Netty Epoll Server IO #0" daemon prio=5 Id=46 RUNNABLE (in native)
-	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native Method)
-	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native.java:209)
-	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native.java:202)
-	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.EpollEventLoop.epollWaitNoTimerChange(EpollEventLoop.java:306)
-	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:363)
-	at MC-BOOTSTRAP/io.netty.common@4.1.82.Final/io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
-	at MC-BOOTSTRAP/io.netty.common@4.1.82.Final/io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
-	at java.base@17.0.21.1/java.lang.Thread.run(Thread.java:840)
-
-
-"FileSystemWatchService" daemon prio=5 Id=47 RUNNABLE (in native)
-	at java.base@17.0.21.1/sun.nio.fs.LinuxWatchService.poll(Native Method)
-	at java.base@17.0.21.1/sun.nio.fs.LinuxWatchService$Poller.run(LinuxWatchService.java:314)
-	at java.base@17.0.21.1/java.lang.Thread.run(Thread.java:840)
-
-
-"Thread-6" daemon prio=5 Id=48 TIMED_WAITING
-	at java.base@17.0.21.1/jdk.internal.misc.Unsafe.park(Native Method)
-	at java.base@17.0.21.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:376)
-	at MC-BOOTSTRAP/com.electronwill.nightconfig.core@3.6.4/com.electronwill.nightconfig.core.file.FileWatcher$WatcherThread.run(FileWatcher.java:190)
-
-
-"FileSystemWatchService" daemon prio=5 Id=49 RUNNABLE (in native)
-	at java.base@17.0.21.1/sun.nio.fs.LinuxWatchService.poll(Native Method)
-	at java.base@17.0.21.1/sun.nio.fs.LinuxWatchService$Poller.run(LinuxWatchService.java:314)
-	at java.base@17.0.21.1/java.lang.Thread.run(Thread.java:840)
-
-
-"Immersive Optimization Worker" daemon prio=1 Id=50 TIMED_WAITING
-	at java.base@17.0.21.1/java.lang.Thread.sleep(Native Method)
-	at TRANSFORMER/immersive_optimization@0.0.3/net.conczin.immersive_optimization.TickScheduler$Worker.run(TickScheduler.java:72)
-	at java.base@17.0.21.1/java.lang.Thread.run(Thread.java:840)
-
-
-"Server Watchdog" daemon prio=5 Id=57 RUNNABLE
-	at java.management@17.0.21.1/sun.management.ThreadImpl.dumpThreads0(Native Method)
-	at java.management@17.0.21.1/sun.management.ThreadImpl.dumpAllThreads(ThreadImpl.java:528)
-	at java.management@17.0.21.1/sun.management.ThreadImpl.dumpAllThreads(ThreadImpl.java:516)
-	at TRANSFORMER/minecraft@1.20.1/net.minecraft.server.dedicated.ServerWatchdog.run(ServerWatchdog.java:41)
-	at java.base@17.0.21.1/java.lang.Thread.run(Thread.java:840)
-
-
-"LanServerPinger #1" daemon prio=5 Id=58 TIMED_WAITING
-	at java.base@17.0.21.1/java.lang.Thread.sleep(Native Method)
-	at TRANSFORMER/minecraft@1.20.1/net.minecraft.client.server.LanServerPinger.run(LanServerPinger.java:48)
-
-
-"Netty Epoll Server IO #1" daemon prio=5 Id=59 RUNNABLE (in native)
-	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native Method)
-	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native.java:209)
-	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native.java:202)
-	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.EpollEventLoop.epollWaitNoTimerChange(EpollEventLoop.java:306)
-	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:363)
-	at MC-BOOTSTRAP/io.netty.common@4.1.82.Final/io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
-	at MC-BOOTSTRAP/io.netty.common@4.1.82.Final/io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
-	at java.base@17.0.21.1/java.lang.Thread.run(Thread.java:840)
-
-
-"Netty Epoll Server IO #2" daemon prio=5 Id=60 RUNNABLE
-	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait0(Native Method)
-	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native.java:182)
-	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.EpollEventLoop.epollWait(EpollEventLoop.java:302)
-	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:366)
-	at MC-BOOTSTRAP/io.netty.common@4.1.82.Final/io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
-	at MC-BOOTSTRAP/io.netty.common@4.1.82.Final/io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
-	at java.base@17.0.21.1/java.lang.Thread.run(Thread.java:840)
-
-
-"Netty Epoll Server IO #3" daemon prio=5 Id=62 RUNNABLE (in native)
-	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native Method)
-	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native.java:209)
-	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native.java:202)
-	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.EpollEventLoop.epollWaitNoTimerChange(EpollEventLoop.java:306)
-	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:363)
-	at MC-BOOTSTRAP/io.netty.common@4.1.82.Final/io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
-	at MC-BOOTSTRAP/io.netty.common@4.1.82.Final/io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
-	at java.base@17.0.21.1/java.lang.Thread.run(Thread.java:840)
-
-
-"Netty Epoll Server IO #4" daemon prio=5 Id=63 RUNNABLE (in native)
-	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native Method)
-	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native.java:209)
-	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native.java:202)
-	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.EpollEventLoop.epollWaitNoTimerChange(EpollEventLoop.java:306)
-	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:363)
-	at MC-BOOTSTRAP/io.netty.common@4.1.82.Final/io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
-	at MC-BOOTSTRAP/io.netty.common@4.1.82.Final/io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
-	at java.base@17.0.21.1/java.lang.Thread.run(Thread.java:840)
-
-
-"Netty Epoll Server IO #5" daemon prio=5 Id=64 RUNNABLE (in native)
-	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native Method)
-	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native.java:209)
-	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native.java:202)
-	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.EpollEventLoop.epollWaitNoTimerChange(EpollEventLoop.java:306)
-	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:363)
-	at MC-BOOTSTRAP/io.netty.common@4.1.82.Final/io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
-	at MC-BOOTSTRAP/io.netty.common@4.1.82.Final/io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
-	at java.base@17.0.21.1/java.lang.Thread.run(Thread.java:840)
-
-
-"Netty Epoll Server IO #6" daemon prio=5 Id=65 RUNNABLE
-	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait0(Native Method)
-	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native.java:182)
-	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.EpollEventLoop.epollWait(EpollEventLoop.java:302)
-	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:366)
-	at MC-BOOTSTRAP/io.netty.common@4.1.82.Final/io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
-	at MC-BOOTSTRAP/io.netty.common@4.1.82.Final/io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
-	at java.base@17.0.21.1/java.lang.Thread.run(Thread.java:840)
-
-
-"Netty Epoll Server IO #7" daemon prio=5 Id=68 RUNNABLE (in native)
-	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native Method)
-	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native.java:209)
-	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native.java:202)
-	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.EpollEventLoop.epollWaitNoTimerChange(EpollEventLoop.java:306)
-	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:363)
-	at MC-BOOTSTRAP/io.netty.common@4.1.82.Final/io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
-	at MC-BOOTSTRAP/io.netty.common@4.1.82.Final/io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
-	at java.base@17.0.21.1/java.lang.Thread.run(Thread.java:840)
-
-
-"Citadel Pathfinding Worker #0" daemon prio=10 Id=92 WAITING on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@7e2226e0
-	at java.base@17.0.21.1/jdk.internal.misc.Unsafe.park(Native Method)
-	-  waiting on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@7e2226e0
-	at java.base@17.0.21.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:341)
-	at java.base@17.0.21.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:506)
-	at java.base@17.0.21.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:3465)
-	at java.base@17.0.21.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:3436)
-	at java.base@17.0.21.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1630)
-	at java.base@17.0.21.1/java.util.concurrent.LinkedBlockingDeque.takeFirst(LinkedBlockingDeque.java:485)
-	at java.base@17.0.21.1/java.util.concurrent.LinkedBlockingDeque.take(LinkedBlockingDeque.java:673)
-	...
-
-
-"Worker-Main-26" daemon prio=4 Id=102 WAITING on java.util.concurrent.ForkJoinPool@9dd87c9
-	at java.base@17.0.21.1/jdk.internal.misc.Unsafe.park(Native Method)
-	-  waiting on java.util.concurrent.ForkJoinPool@9dd87c9
-	at java.base@17.0.21.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:341)
-	at java.base@17.0.21.1/java.util.concurrent.ForkJoinPool.awaitWork(ForkJoinPool.java:1724)
-	at java.base@17.0.21.1/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1623)
-	at java.base@17.0.21.1/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:165)
-
-
-"Worker-Main-30" daemon prio=4 Id=106 TIMED_WAITING on java.util.concurrent.ForkJoinPool@9dd87c9
-	at java.base@17.0.21.1/jdk.internal.misc.Unsafe.park(Native Method)
-	-  waiting on java.util.concurrent.ForkJoinPool@9dd87c9
-	at java.base@17.0.21.1/java.util.concurrent.locks.LockSupport.parkUntil(LockSupport.java:410)
-	at java.base@17.0.21.1/java.util.concurrent.ForkJoinPool.awaitWork(ForkJoinPool.java:1726)
-	at java.base@17.0.21.1/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1623)
-	at java.base@17.0.21.1/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:165)
-
-
-"IO-Worker-35" prio=5 Id=114 TIMED_WAITING on java.util.concurrent.SynchronousQueue$TransferStack@1b240522
-	at java.base@17.0.21.1/jdk.internal.misc.Unsafe.park(Native Method)
-	-  waiting on java.util.concurrent.SynchronousQueue$TransferStack@1b240522
-	at java.base@17.0.21.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:252)
-	at java.base@17.0.21.1/java.util.concurrent.SynchronousQueue$TransferStack.transfer(SynchronousQueue.java:401)
-	at java.base@17.0.21.1/java.util.concurrent.SynchronousQueue.poll(SynchronousQueue.java:903)
-	at java.base@17.0.21.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1061)
-	at java.base@17.0.21.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1122)
-	at java.base@17.0.21.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
-	at java.base@17.0.21.1/java.lang.Thread.run(Thread.java:840)
-
-
-"IO-Worker-36" prio=5 Id=115 TIMED_WAITING on java.util.concurrent.SynchronousQueue$TransferStack@1b240522
-	at java.base@17.0.21.1/jdk.internal.misc.Unsafe.park(Native Method)
-	-  waiting on java.util.concurrent.SynchronousQueue$TransferStack@1b240522
-	at java.base@17.0.21.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:252)
-	at java.base@17.0.21.1/java.util.concurrent.SynchronousQueue$TransferStack.transfer(SynchronousQueue.java:401)
-	at java.base@17.0.21.1/java.util.concurrent.SynchronousQueue.poll(SynchronousQueue.java:903)
-	at java.base@17.0.21.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1061)
-	at java.base@17.0.21.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1122)
-	at java.base@17.0.21.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
-	at java.base@17.0.21.1/java.lang.Thread.run(Thread.java:840)
-
-
-
-Stacktrace:
-	at net.minecraft.server.dedicated.ServerWatchdog.run(ServerWatchdog.java:56) ~[server-1.20.1-20230612.114412-srg.jar%23223!/:?] {re:classloading}
-	at java.lang.Thread.run(Thread.java:840) ~[?:?] {re:mixin}
-
-
--- Performance stats --
-Details:
-	Random tick rate: 10000
-	Level stats: ResourceKey[minecraft:dimension / minecraft:overworld]: players: 2, entities: 327,327,196,909,909,0,0 [minecraft:item:78,alexsmobs:seagull:26,minecraft:chest_minecart:22,arphex:moth_moontracker:20,minecraft:salmon:15], block_entities: 70 [minecraft:mob_spawner:43,minecraft:sign:15,minecraft:furnace:5,minecraft:smoker:2,minecraft:beehive:1], block_ticks: 2335, fluid_ticks: 719, chunk_source: Chunks[S] W: 4101 E: 327,327,196,909,909,0,0,
-ResourceKey[minecraft:dimension / minecraft:overworld11]: players: 0, entities: 0,0,0,0,0,0,0 [], block_entities: 0 [], block_ticks: 0, fluid_ticks: 0, chunk_source: Chunks[S] W: 0 E: 0,0,0,0,0,0,0,
-ResourceKey[minecraft:dimension / minecraft:the_end]: players: 0, entities: 0,0,0,0,0,0,0 [], block_entities: 0 [], block_ticks: 0, fluid_ticks: 0, chunk_source: Chunks[S] W: 0 E: 0,0,0,0,0,0,0,
-ResourceKey[minecraft:dimension / arphex:the_webrooms]: players: 0, entities: 0,0,0,0,0,0,0 [], block_entities: 0 [], block_ticks: 0, fluid_ticks: 0, chunk_source: Chunks[S] W: 0 E: 0,0,0,0,0,0,0,
-ResourceKey[minecraft:dimension / arphex:the_crawling]: players: 0, entities: 0,0,0,0,0,0,0 [], block_entities: 0 [], block_ticks: 0, fluid_ticks: 0, chunk_source: Chunks[S] W: 0 E: 0,0,0,0,0,0,0,
-ResourceKey[minecraft:dimension / minecraft:the_nether]: players: 0, entities: 0,0,0,0,0,0,0 [], block_entities: 0 [], block_ticks: 0, fluid_ticks: 0, chunk_source: Chunks[S] W: 0 E: 0,0,0,0,0,0,0
-
--- System Details --
-Details:
-	Minecraft Version: 1.20.1
-	Minecraft Version ID: 1.20.1
-	Operating System: Linux (amd64) version 7.0.0-1018-aws
-	Java Version: 17.0.21.1, Eclipse Adoptium
-	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode, sharing), Eclipse Adoptium
-	Memory: 955506080 bytes (911 MiB) / 3967811584 bytes (3784 MiB) up to 6442450944 bytes (6144 MiB)
-	CPUs: 4
-	Processor Vendor: GenuineIntel
-	Processor Name: Intel(R) Xeon(R) 6975P-C
-	Identifier: Intel64 Family 6 Model 173 Stepping 1
-	Microarchitecture: unknown
-	Frequency (GHz): -0.00
-	Number of physical packages: 1
-	Number of physical CPUs: 2
-	Number of logical CPUs: 4
-	Graphics card #0 name: 82371AB/EB/MB PIIX4 ACPI
-	Graphics card #0 vendor: Intel Corporation (0x8086)
-	Graphics card #0 VRAM (MB): 0.00
-	Graphics card #0 deviceId: 0x7113
-	Graphics card #0 versionInfo: unknown
-	Graphics card #1 name: Device
-	Graphics card #1 vendor: Amazon.com, Inc. (0x1d0f)
-	Graphics card #1 VRAM (MB): 4.00
-	Graphics card #1 deviceId: 0x1111
-	Graphics card #1 versionInfo: unknown
-	Virtual memory max (MB): 7850.78
-	Virtual memory used (MB): 5606.91
-	Swap memory total (MB): 0.00
-	Swap memory used (MB): 0.00
-	JVM Flags: 2 total; -Xms1G -Xmx6G
-	Server Running: true
-	Player Count: 2 / 20; [ServerPlayer['illkob'/469, l='ServerLevel[Fog world]', x=896.50, y=78.00, z=880.50], ServerPlayer['TWIX_EXTRATOP'/141, l='ServerLevel[Fog world]', x=884.86, y=65.00, z=890.30]]
-	Data Packs: vanilla, mod:amendments (incompatible), mod:geckolib, mod:intensehorror, mod:tacz, mod:mcwwindows, mod:dynamiclights (incompatible), mod:booneforgeapi (incompatible), mod:modernfix (incompatible), mod:immersive_optimization (incompatible), mod:citadel (incompatible), mod:alexsmobs (incompatible), mod:aaa_particles (incompatible), mod:mcwstairs, mod:mixinextras (incompatible), mod:weather2 (incompatible), mod:glitchcore (incompatible), mod:sereneseasons, mod:mr_epicterrain, mod:mcwdoors, mod:cloth_config (incompatible), mod:forge, mod:corpse, mod:terrablender, mod:moonlight (incompatible), mod:biomesoplenty, mod:another_furniture (incompatible), mod:mcwtrpdoors, mod:man, mod:arphex, mod:framedblocks, mod:toughasnails (incompatible), mod:antlers, mod:worldedit (incompatible), mod:coroutil (incompatible), mod:automobility (incompatible), mod:architectury (incompatible), mod:mca (incompatible), mod:ferritecore (incompatible), mod:mcwfurnitures, mod:refurbished_furniture, mod:the_knocker, mod:framework, mod:the_boiled_one, tacz_resources, mod:man_from_the_shadow, mod:burnt, mod:immersive_weathering (incompatible), mod:journeymap (incompatible), mod:jei, mod:embeddium, mod:farmersdelight, mod:jade (incompatible), mod:kotlinforforge (incompatible), mod:noisium, mod:immediatelyfast (incompatible), Immersive Weathering Generated Pack
-	Enabled Feature Flags: minecraft:vanilla
-	World Generation: Stable
-	Is Modded: Definitely; Server brand changed to 'forge'
-	Type: Dedicated Server (map_server.txt)
-	ModLauncher: 10.0.9+10.0.9+main.dcd20f30
-	ModLauncher launch target: forgeserver
-	ModLauncher naming: srg
-	ModLauncher services: 
-		mixin-0.8.5.jar mixin PLUGINSERVICE 
-		eventbus-6.0.5.jar eventbus PLUGINSERVICE 
-		fmlloader-1.20.1-47.4.0.jar slf4jfixer PLUGINSERVICE 
-		fmlloader-1.20.1-47.4.0.jar object_holder_definalize PLUGINSERVICE 
-		fmlloader-1.20.1-47.4.0.jar runtime_enum_extender PLUGINSERVICE 
-		fmlloader-1.20.1-47.4.0.jar capability_token_subclass PLUGINSERVICE 
-		accesstransformers-8.0.4.jar accesstransformer PLUGINSERVICE 
-		fmlloader-1.20.1-47.4.0.jar runtimedistcleaner PLUGINSERVICE 
-		modlauncher-10.0.9.jar mixin TRANSFORMATIONSERVICE 
-		modlauncher-10.0.9.jar fml TRANSFORMATIONSERVICE 
-	FML Language Providers: 
-		minecraft@1.0
-		kotlinforforge@4.11.0
-		javafml@null
-		lowcodefml@null
-	Mod List: 
-		amendments-1.20-2.2.3.jar                         |Amendments                    |amendments                    |1.20-2.2.3          |DONE      |Manifest: NOSIGNATURE
-		geckolib-forge-1.20.1-4.8.2.jar                   |GeckoLib 4                    |geckolib                      |4.8.2               |DONE      |Manifest: NOSIGNATURE
-		The Man From The Shadow 2.3 NP 1.20.1.jar         |Man From The Shadow           |man_from_the_shadow           |2.3                 |DONE      |Manifest: NOSIGNATURE
-		IntenseHorror-forge-1.20.1-2.0.jar                |Intense Horror                |intensehorror                 |1.0                 |DONE      |Manifest: NOSIGNATURE
-		tacz-1.20.1-1.1.7-release.jar                     |Timeless & Classics Guns: Zero|tacz                          |1.1.7               |DONE      |Manifest: NOSIGNATURE
-		mcw-mcwwindows-2.4.1-mc1.20.1forge.jar            |Macaw's Windows               |mcwwindows                    |2.4.1               |DONE      |Manifest: NOSIGNATURE
-		dynamiclights-1.20.1.2.jar                        |Dynamic Lights                |dynamiclights                 |1.20.1.2            |DONE      |Manifest: NOSIGNATURE
-		immersive_weathering-1.20.1-2.0.5-forge.jar       |Immersive Weathering          |immersive_weathering          |1.20.1-2.0.5        |DONE      |Manifest: NOSIGNATURE
-		booneforgeapi-1.20.1-1.2.jar                      |BooneForgeAPI                 |booneforgeapi                 |1.2                 |DONE      |Manifest: NOSIGNATURE
-		journeymap-1.20.1-5.10.3-forge.jar                |Journeymap                    |journeymap                    |5.10.3              |DONE      |Manifest: NOSIGNATURE
-		modernfix-forge-5.21.0+mc1.20.1.jar               |ModernFix                     |modernfix                     |5.21.0+mc1.20.1     |DONE      |Manifest: NOSIGNATURE
-		jei-1.20.1-forge-15.20.0.112.jar                  |Just Enough Items             |jei                           |15.20.0.112         |DONE      |Manifest: NOSIGNATURE
-		immersive_optimization-forge-1.20.1-0.0.3.jar     |Immersive Optimization        |immersive_optimization        |0.0.3               |DONE      |Manifest: NOSIGNATURE
-		citadel-2.6.2-1.20.1.jar                          |Citadel                       |citadel                       |2.6.2               |DONE      |Manifest: NOSIGNATURE
-		alexsmobs-1.22.9.jar                              |Alex's Mobs                   |alexsmobs                     |1.22.9              |DONE      |Manifest: NOSIGNATURE
-		aaa_particles-1.20.1-1.4.11-forge.jar             |AAAParticles                  |aaa_particles                 |1.20.1-1.4.11       |DONE      |Manifest: NOSIGNATURE
-		mcw-stairs-1.0.1-1.20.1forge.jar                  |Macaw's Stairs and Balconies  |mcwstairs                     |1.0.1               |DONE      |Manifest: NOSIGNATURE
-		mixinextras-forge-0.4.1.jar                       |MixinExtras                   |mixinextras                   |0.4.1               |DONE      |Manifest: NOSIGNATURE
-		weather2-1.20.1-2.8.3.jar                         |Weather2                      |weather2                      |1.20.1-2.8.3        |DONE      |Manifest: NOSIGNATURE
-		GlitchCore-forge-1.20.1-0.0.1.1.jar               |GlitchCore                    |glitchcore                    |0.0.1.1             |DONE      |Manifest: NOSIGNATURE
-		SereneSeasons-forge-1.20.1-9.1.0.2.jar            |Serene Seasons                |sereneseasons                 |9.1.0.2             |DONE      |Manifest: NOSIGNATURE
-		epicterrain-0.2.5.jar                             |Epic Terrain                  |mr_epicterrain                |0.2.5               |DONE      |Manifest: NOSIGNATURE
-		mcw-doors-1.1.2-mc1.20.1forge.jar                 |Macaw's Doors                 |mcwdoors                      |1.1.2               |DONE      |Manifest: NOSIGNATURE
-		cloth-config-11.1.136-forge.jar                   |Cloth Config v10 API          |cloth_config                  |11.1.136            |DONE      |Manifest: NOSIGNATURE
-		forge-1.20.1-47.4.0-universal.jar                 |Forge                         |forge                         |47.4.0              |DONE      |Manifest: 84:ce:76:e8:45:35:e4:0e:63:86:df:47:59:80:0f:67:6c:c1:5f:6e:5f:4d:b3:54:47:1a:9f:7f:ed:5e:f2:90
-		embeddium-0.3.31mc1.20.1.jar                      |Embeddium                     |embeddium                     |0.3.31+mc1.20.1     |DONE      |Manifest: NOSIGNATURE
-		corpse-forge-1.20.1-1.0.21.jar                    |Corpse                        |corpse                        |1.20.1-1.0.21       |DONE      |Manifest: NOSIGNATURE
-		server-1.20.1-20230612.114412-srg.jar             |Minecraft                     |minecraft                     |1.20.1              |DONE      |Manifest: NOSIGNATURE
-		burnt-1.9.1.4-forge-1.20.1.jar                    |Burnt 1.9.1.4 Forge 1.20.1    |burnt                         |1.9.1.4             |DONE      |Manifest: NOSIGNATURE
-		FarmersDelight-1.20.1-1.3.4.jar                   |Farmer's Delight              |farmersdelight                |1.20.1-1.3.4        |DONE      |Manifest: NOSIGNATURE
-		TerraBlender-forge-1.20.1-3.0.1.10.jar            |TerraBlender                  |terrablender                  |3.0.1.10            |DONE      |Manifest: NOSIGNATURE
-		moonlight-1.20-2.16.15-forge.jar                  |Moonlight Library             |moonlight                     |1.20-2.16.15        |DONE      |Manifest: NOSIGNATURE
-		BiomesOPlenty-forge-1.20.1-19.0.0.96.jar          |Biomes O' Plenty              |biomesoplenty                 |19.0.0.96           |DONE      |Manifest: NOSIGNATURE
-		Jade-1.20.1-Forge-11.13.2.jar                     |Jade                          |jade                          |11.13.2+forge       |DONE      |Manifest: NOSIGNATURE
-		another_furniture-forge-1.20.1-3.0.2.jar          |Another Furniture             |another_furniture             |1.20.1-3.0.2        |DONE      |Manifest: NOSIGNATURE
-		mcw-trapdoors-1.1.5-mc1.20.1forge.jar             |Macaw's Trapdoors             |mcwtrpdoors                   |1.1.5               |DONE      |Manifest: NOSIGNATURE
-		kffmod-4.11.0.jar                                 |Kotlin For Forge              |kotlinforforge                |4.11.0              |DONE      |Manifest: NOSIGNATURE
-		The-Man-From-The-Fog-1.4-1.20.1.jar               |The Man From The Fog          |man                           |1.4                 |DONE      |Manifest: NOSIGNATURE
-		ArPhEx-4-pre2-5.0-forge-1.20.1.jar                |Arthropod Phobia Expansions   |arphex                        |425.0               |DONE      |Manifest: NOSIGNATURE
-		FramedBlocks-9.4.2.jar                            |FramedBlocks                  |framedblocks                  |9.4.2               |DONE      |Manifest: NOSIGNATURE
-		ToughAsNails-forge-1.20.1-9.2.0.171.jar           |Tough As Nails                |toughasnails                  |9.2.0.171           |DONE      |Manifest: NOSIGNATURE
-		noisium-forge-2.3.0+mc1.20-1.20.1.jar             |Noisium                       |noisium                       |2.3.0+mc1.20-1.20.1 |DONE      |Manifest: NOSIGNATURE
-		antlers-1.0.0.jar                                 |Antlers                       |antlers                       |1.0.0               |DONE      |Manifest: NOSIGNATURE
-		worldedit-mod-7.2.15.jar                          |WorldEdit                     |worldedit                     |7.2.15+6463-5ca4dff |DONE      |Manifest: NOSIGNATURE
-		ImmediatelyFast-Forge-1.5.0+1.20.4.jar            |ImmediatelyFast               |immediatelyfast               |1.5.0+1.20.4        |DONE      |Manifest: NOSIGNATURE
-		coroutil-forge-1.20.1-1.3.7.jar                   |CoroUtil                      |coroutil                      |1.20.1-1.3.7        |DONE      |Manifest: NOSIGNATURE
-		automobility-0.4.2+1.20.1-forge.jar               |Automobility                  |automobility                  |0.4.2+1.20.1-forge  |DONE      |Manifest: NOSIGNATURE
-		architectury-9.2.14-forge.jar                     |Architectury                  |architectury                  |9.2.14              |DONE      |Manifest: NOSIGNATURE
-		minecraft-comes-alive-7.6.12+1.20.1-universal.jar |Minecraft Comes Alive         |mca                           |7.6.12+1.20.1       |DONE      |Manifest: NOSIGNATURE
-		ferritecore-6.0.1-forge.jar                       |Ferrite Core                  |ferritecore                   |6.0.1               |DONE      |Manifest: 41:ce:50:66:d1:a0:05:ce:a1:0e:02:85:9b:46:64:e0:bf:2e:cf:60:30:9a:fe:0c:27:e0:63:66:9a:84:ce:8a
-		mcw-furniture-3.3.0-mc1.20.1forge (1).jar         |Macaw's Furniture             |mcwfurnitures                 |3.3.0               |DONE      |Manifest: NOSIGNATURE
-		refurbished_furniture-forge-1.20.1-1.0.20.jar     |MrCrayfish's Furniture Mod: Re|refurbished_furniture         |1.0.20              |DONE      |Manifest: 0d:78:5f:44:c0:47:0c:8c:e2:63:a3:04:43:d4:12:7d:b0:7c:35:37:dc:40:b1:c1:98:ec:51:eb:3b:3c:45:99
-		the_knocker-1.5.0-forge-1.20.1.jar                |The Knocker                   |the_knocker                   |1.5.0               |DONE      |Manifest: NOSIGNATURE
-		framework-forge-1.20.1-0.7.15.jar                 |Framework                     |framework                     |0.7.15              |DONE      |Manifest: 0d:78:5f:44:c0:47:0c:8c:e2:63:a3:04:43:d4:12:7d:b0:7c:35:37:dc:40:b1:c1:98:ec:51:eb:3b:3c:45:99
-		the_boiled_one-2.1.0-forge-1.20.1.jar             |The Boiled One                |the_boiled_one                |1.0.0               |DONE      |Manifest: NOSIGNATURE
-	Crash Report UUID: 8bbc393a-0930-466d-9786-69ebc2a64c31
-	FML: 47.4
-	Forge: net.minecraftforge:47.4.0
-[12:09:03] [Server Watchdog/FATAL] [ne.mi.co.ForgeMod/]: Preparing crash report with UUID 8d3eb15f-e8d5-44c9-bf60-f9473af813a8
-[12:09:03] [Server Watchdog/ERROR] [minecraft/ServerWatchdog]: This crash report has been saved to: /home/runner/work/Fog-survival1337/Fog-survival1337/srv/./crash-reports/crash-2026-12-07_12.09.03-server.txt
-[12:09:03] [Immersive Optimization Worker/INFO] [Immersive Optimization/]: Shutting down Immersive Optimization worker
-[12:09:03] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
-[12:09:03] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
-[12:09:03] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
-[12:09:03] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Fog world]'/minecraft:overworld
-[12:09:03] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Fog world]'/minecraft:overworld11
-[12:09:03] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Fog world]'/minecraft:the_end
-[12:09:03] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Fog world]'/arphex:the_webrooms
-[12:09:03] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Fog world]'/arphex:the_crawling
-[12:09:03] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Fog world]'/minecraft:the_nether
-[12:09:03] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
-[12:09:03] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (overworld11): All chunks are saved
-[12:09:03] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[12:09:03] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
-[12:09:03] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
-[12:09:03] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[12:09:03] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
-[12:09:03] [Server thread/INFO] [Framework/]: Unloading server configs...
-[12:09:03] [Server thread/INFO] [Framework/]: Sending config unload event for refurbished_furniture.server.toml
-[12:09:03] [Server thread/INFO] [Framework/]: Finished unloading server configs
-[12:09:03] [Server thread/INFO] [journeymap/]: Loading JourneyMap Forge Configs
+[manager] Loaded world/ from repository
+[manager] No mods.tar.gz in release mods-pack
+[manager] Mod: ArPhEx-4-pre2-5.0-forge-1.20.1.jar
+[manager] Mod: BiomesOPlenty-forge-1.20.1-19.0.0.96.jar
+[manager] Mod: FarmersDelight-1.20.1-1.3.4.jar
+[manager] Mod: FramedBlocks-9.4.2.jar
+[manager] Mod: GlitchCore-forge-1.20.1-0.0.1.1.jar
+[manager] Mod: ImmediatelyFast-Forge-1.5.0+1.20.4.jar
+[manager] Mod: IntenseHorror-forge-1.20.1-2.0.jar
+[manager] Mod: Jade-1.20.1-Forge-11.13.2.jar
+[manager] Mod: SereneSeasons-forge-1.20.1-9.1.0.2.jar
+[manager] Mod: TerraBlender-forge-1.20.1-3.0.1.10.jar
+[manager] Mod: The Man From The Shadow 2.3 NP 1.20.1.jar
+[manager] Mod: The-Man-From-The-Fog-1.4-1.20.1.jar
+[manager] Mod: ToughAsNails-forge-1.20.1-9.2.0.171.jar
+[manager] Mod: V0ID-1.20.1.jar
+[manager] Mod: aaa_particles-1.20.1-1.4.11-forge.jar
+[manager] Mod: alexsmobs-1.22.9.jar
+[manager] Mod: amendments-1.20-2.2.3.jar
+[manager] Mod: another_furniture-forge-1.20.1-3.0.2.jar
+[manager] Mod: antlers-1.0.0.jar
+[manager] Mod: architectury-9.2.14-forge.jar
+[manager] Mod: automobility-0.4.2+1.20.1-forge.jar
+[manager] Mod: booneforgeapi-1.20.1-1.2.jar
+[manager] Mod: burnt-1.9.1.4-forge-1.20.1.jar
+[manager] Mod: citadel-2.6.2-1.20.1.jar
+[manager] Mod: cloth-config-11.1.136-forge.jar
+[manager] Mod: coroutil-forge-1.20.1-1.3.7.jar
+[manager] Mod: corpse-forge-1.20.1-1.0.21.jar
+[manager] Mod: dynamiclights-1.20.1.2.jar
+[manager] Mod: embeddium-0.3.31mc1.20.1.jar
+[manager] Mod: entityculling-forge-1.7.4-mc1.20.1.jar
+[manager] Mod: epicterrain-0.2.5.jar
+[manager] Mod: ferritecore-6.0.1-forge.jar
+[manager] Mod: framework-forge-1.20.1-0.7.15.jar
+[manager] Mod: geckolib-forge-1.20.1-4.8.2.jar
+[manager] Mod: immersive_optimization-forge-1.20.1-0.0.3.jar
+[manager] Mod: immersive_weathering-1.20.1-2.0.5-forge.jar
+[manager] Mod: jei-1.20.1-forge-15.20.0.112.jar
+[manager] Mod: journeymap-1.20.1-5.10.3-forge.jar
+[manager] Mod: kotlinforforge-4.11.0-all.jar
+[manager] Mod: mcw-doors-1.1.2-mc1.20.1forge.jar
+[manager] Mod: mcw-furniture-3.3.0-mc1.20.1forge (1).jar
+[manager] Mod: mcw-furniture-3.3.0-mc1.20.1forge.jar
+[manager] Mod: mcw-mcwwindows-2.4.1-mc1.20.1forge.jar
+[manager] Mod: mcw-stairs-1.0.1-1.20.1forge.jar
+[manager] Mod: mcw-trapdoors-1.1.5-mc1.20.1forge.jar
+[manager] Mod: mcw-windows-2.4.0-1.20.1forge.jar
+[manager] Mod: minecraft-comes-alive-7.6.11+1.20.1-universal.jar
+[manager] Mod: minecraft-comes-alive-7.6.12+1.20.1-universal.jar
+[manager] Mod: modernfix-forge-5.21.0+mc1.20.1.jar
+[manager] Mod: moonlight-1.20-2.16.15-forge.jar
+[manager] Mod: moonlight-1.20-2.16.5-forge.jar
+[manager] Mod: noisium-forge-2.3.0+mc1.20-1.20.1.jar
+[manager] Mod: refurbished_furniture-forge-1.20.1-1.0.20.jar
+[manager] Mod: skinlayers3d-forge-1.9.0-mc1.20.1.jar
+[manager] Mod: tacz-1.20.1-1.1.6-hotfix.jar
+[manager] Mod: tacz-1.20.1-1.1.7-release.jar
+[manager] Mod: the-man-that-can-mimic.jar
+[manager] Mod: the_boiled_one-2.1.0-forge-1.20.1.jar
+[manager] Mod: the_knocker-1.5.0-forge-1.20.1.jar
+[manager] Mod: weather2-1.20.1-2.8.3.jar
+[manager] Mod: worldedit-mod-7.2.15.jar
