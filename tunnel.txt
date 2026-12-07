@@ -1,1 +1,0 @@
-tcp://ptrbh-98-89-53-239.run.pinggy-free.link:33653
