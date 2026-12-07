@@ -7335,9 +7335,9 @@
     },
     "done": true
   },
-  "farmersdelight:recipes/cooking/rabbit_stew": {
+  "farmersdelight:main/root": {
     "criteria": {
-      "has_any_ingredient": "2026-12-07 09:27:10 +0000"
+      "seeds": "2026-12-07 09:24:16 +0000"
     },
     "done": true
   },
@@ -7350,12 +7350,6 @@
   "farmersdelight:recipes/cooking/onion_soup": {
     "criteria": {
       "has_any_ingredient": "2026-12-07 09:24:17 +0000"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/cooking/chicken_soup": {
-    "criteria": {
-      "has_any_ingredient": "2026-12-07 09:27:10 +0000"
     },
     "done": true
   },
@@ -7377,12 +7371,6 @@
     },
     "done": true
   },
-  "farmersdelight:recipes/carrot_crate": {
-    "criteria": {
-      "has_carrot": "2026-12-07 09:27:10 +0000"
-    },
-    "done": true
-  },
   "farmersdelight:recipes/cooking/pasta_with_meatballs": {
     "criteria": {
       "has_any_ingredient": "2026-12-07 09:24:17 +0000"
@@ -7392,12 +7380,6 @@
   "farmersdelight:recipes/combat/iron_knife": {
     "criteria": {
       "has_iron_ingot": "2026-12-07 09:24:17 +0000"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/cooking/dog_food": {
-    "criteria": {
-      "has_any_ingredient": "2026-12-07 09:39:19 +0000"
     },
     "done": true
   },
@@ -7413,21 +7395,9 @@
     },
     "done": true
   },
-  "immersive_weathering:recipes/stone_bricks": {
-    "criteria": {
-      "has_copper_block": "2026-12-07 09:27:08 +0000"
-    },
-    "done": true
-  },
   "immersive_weathering:recipes/brick": {
     "criteria": {
       "has_copper_block": "2026-12-07 09:24:17 +0000"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/cooking/vegetable_noodles": {
-    "criteria": {
-      "has_any_ingredient": "2026-12-07 09:27:10 +0000"
     },
     "done": true
   },
@@ -7437,27 +7407,9 @@
     },
     "done": true
   },
-  "farmersdelight:recipes/cooking/fried_rice": {
-    "criteria": {
-      "has_any_ingredient": "2026-12-07 09:27:10 +0000"
-    },
-    "done": true
-  },
   "farmersdelight:recipes/cooking/beef_stew": {
     "criteria": {
       "has_any_ingredient": "2026-12-07 09:24:17 +0000"
-    },
-    "done": true
-  },
-  "farmersdelight:main/root": {
-    "criteria": {
-      "seeds": "2026-12-07 09:24:16 +0000"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/cooking/bone_broth": {
-    "criteria": {
-      "has_bone": "2026-12-07 09:39:17 +0000"
     },
     "done": true
   },
@@ -7467,15 +7419,45 @@
     },
     "done": true
   },
-  "immersive_weathering:immersive_weathering/dirts": {
-    "criteria": {
-      "dirt": "2026-12-07 09:48:17 +0000"
-    },
-    "done": false
-  },
   "farmersdelight:recipes/decorations/cutting_board": {
     "criteria": {
       "has_stick": "2026-12-07 09:24:17 +0000"
+    },
+    "done": true
+  },
+  "immersive_weathering:recipes/stone_bricks": {
+    "criteria": {
+      "has_copper_block": "2026-12-07 09:27:08 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/rabbit_stew": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-07 09:27:10 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/chicken_soup": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-07 09:27:10 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/carrot_crate": {
+    "criteria": {
+      "has_carrot": "2026-12-07 09:27:10 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/vegetable_noodles": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-07 09:27:10 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/fried_rice": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-07 09:27:10 +0000"
     },
     "done": true
   },
@@ -7484,6 +7466,24 @@
       "has_any_ingredient": "2026-12-07 09:27:10 +0000"
     },
     "done": true
+  },
+  "farmersdelight:recipes/cooking/bone_broth": {
+    "criteria": {
+      "has_bone": "2026-12-07 09:39:17 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/dog_food": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-07 09:39:19 +0000"
+    },
+    "done": true
+  },
+  "immersive_weathering:immersive_weathering/dirts": {
+    "criteria": {
+      "dirt": "2026-12-07 09:48:17 +0000"
+    },
+    "done": false
   },
   "DataVersion": 3465
 }
