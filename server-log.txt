@@ -1,7 +1,3 @@
-[10:07:19] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gunpack.DefaultPackDebug was corrected from null to its default, false.
-[10:07:19] [main/INFO] [tacz/GunPackFinder]: Start scanning for gun packs in /home/runner/work/Fog-survival1337/Fog-survival1337/srv/tacz
-[10:07:19] [main/INFO] [tacz/GunPackFinder]: - tacz_default_gun, Main namespace: tacz
-[10:07:19] [main/INFO] [tacz/GunPackFinder]: Found 1 possible gunpack(s) and added them to resource set.
 [10:07:20] [main/INFO] [Moonlight/]: Starting runtime resource generation for pack type SERVER_DATA with generators from mods [immersive_weathering]: [com.ordana.immersive_weathering.dynamicpack.ServerDynamicResourcesHandler@750e561e]
 [10:07:20] [main/INFO] [Moonlight/]: Generating runtime assets for pack Immersive Weathering Generated Pack (immersive_weathering)
 [10:07:20] [main/INFO] [co.or.im.ImmersiveWeathering/]: Generated runtime SERVER_DATA for pack Immersive Weathering Generated Pack (immersive_weathering) in: 27 ms (multithreaded)
@@ -348,3 +344,7 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [11:08:43] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
 [11:08:43] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [11:08:43] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
+[manager] World and settings saved to repository
+[manager] World saved (player left)
+[manager] Starting Pinggy (token supplied)
+[manager] Tunnel: tcp://vemnv-128-203-199-213.run.pinggy-free.link:38887
