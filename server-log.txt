@@ -1,4 +1,3 @@
-	the_flesh_that_hates:flesh_tree (from burnt-1.9.1.4-forge-1.20.1.jar),
 	the_flesh_that_hates:flesh_bricks (from burnt-1.9.1.4-forge-1.20.1.jar),
 	the_flesh_that_hates:flesh_pile (from burnt-1.9.1.4-forge-1.20.1.jar),
 	the_flesh_that_hates:tumor (from burnt-1.9.1.4-forge-1.20.1.jar),
@@ -348,3 +347,4 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [11:13:54] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
 [11:13:54] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [11:13:54] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
+[manager] World and settings saved to repository
