@@ -1,7 +1,26 @@
+[19:44:12] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[19:44:12] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[19:44:12] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
+[19:44:12] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[19:44:12] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
+[19:49:20] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
+[19:49:20] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[19:49:20] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
+[19:49:20] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (overworld11): All chunks are saved
+[19:49:20] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[19:49:20] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[19:49:20] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
+[19:49:20] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[19:49:20] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
+[19:54:27] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
+[19:54:27] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[19:54:27] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
+[19:54:27] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (overworld11): All chunks are saved
+[19:54:27] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[19:54:27] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
 [19:54:27] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [19:54:27] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [19:54:27] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [19:59:33] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [19:59:33] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [19:59:33] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
@@ -11,7 +30,6 @@
 [19:59:33] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [19:59:33] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [19:59:33] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [20:04:40] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [20:04:40] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [20:04:40] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
@@ -21,7 +39,6 @@
 [20:04:40] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [20:04:40] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [20:04:40] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [20:09:46] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [20:09:47] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [20:09:47] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
@@ -31,7 +48,6 @@
 [20:09:47] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [20:09:47] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [20:09:47] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [20:14:54] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [20:14:54] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [20:14:54] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
@@ -41,7 +57,6 @@
 [20:14:54] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [20:14:54] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [20:14:54] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [20:20:05] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [20:20:05] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [20:20:05] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
@@ -51,7 +66,6 @@
 [20:20:05] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [20:20:05] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [20:20:05] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [20:25:11] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [20:25:11] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [20:25:11] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
@@ -61,7 +75,6 @@
 [20:25:11] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [20:25:11] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [20:25:11] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [20:30:18] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [20:30:18] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [20:30:18] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
@@ -71,7 +84,6 @@
 [20:30:18] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [20:30:18] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [20:30:18] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [20:35:24] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [20:35:24] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [20:35:24] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
@@ -81,7 +93,6 @@
 [20:35:24] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [20:35:24] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [20:35:24] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [20:40:30] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [20:40:30] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [20:40:30] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
@@ -91,7 +102,6 @@
 [20:40:30] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [20:40:30] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [20:40:30] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [20:45:39] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [20:45:39] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [20:45:39] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
@@ -101,7 +111,6 @@
 [20:45:39] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [20:45:39] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [20:45:39] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [20:50:46] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [20:50:46] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [20:50:46] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
@@ -111,10 +120,6 @@
 [20:50:46] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [20:50:46] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [20:50:46] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
-[manager] Pinggy disconnected/timeout; reconnecting without stopping Minecraft
-[manager] Starting Pinggy (token supplied)
-[manager] Tunnel: tcp://yumat-3-42-157-31.run.pinggy-free.link:43649
 [20:55:52] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [20:55:53] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [20:55:53] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
@@ -124,7 +129,6 @@
 [20:55:53] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [20:55:53] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [20:55:53] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [21:00:59] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [21:00:59] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [21:00:59] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
@@ -134,7 +138,6 @@
 [21:00:59] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [21:00:59] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [21:00:59] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [21:06:09] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [21:06:09] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [21:06:09] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
@@ -144,7 +147,6 @@
 [21:06:09] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [21:06:09] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [21:06:09] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [21:11:14] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [21:11:14] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [21:11:14] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
@@ -154,7 +156,6 @@
 [21:11:14] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [21:11:14] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [21:11:14] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [21:16:20] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [21:16:20] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [21:16:20] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
@@ -164,7 +165,6 @@
 [21:16:20] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [21:16:20] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [21:16:20] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [21:21:26] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [21:21:26] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [21:21:26] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
@@ -174,7 +174,6 @@
 [21:21:26] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [21:21:26] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [21:21:26] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [21:26:32] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [21:26:32] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [21:26:32] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
@@ -184,7 +183,6 @@
 [21:26:32] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [21:26:32] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [21:26:32] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [21:31:38] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [21:31:38] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [21:31:38] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
@@ -194,7 +192,6 @@
 [21:31:38] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [21:31:38] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [21:31:38] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [21:36:44] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [21:36:44] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [21:36:44] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
@@ -204,7 +201,6 @@
 [21:36:44] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [21:36:44] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [21:36:44] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [21:41:50] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [21:41:50] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [21:41:50] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
@@ -214,7 +210,6 @@
 [21:41:50] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [21:41:50] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [21:41:50] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [21:46:56] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [21:46:56] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [21:46:56] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
@@ -224,7 +219,6 @@
 [21:46:56] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [21:46:56] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [21:46:56] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [21:52:02] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [21:52:02] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [21:52:02] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
@@ -234,10 +228,6 @@
 [21:52:02] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [21:52:02] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [21:52:02] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
-[manager] Pinggy disconnected/timeout; reconnecting without stopping Minecraft
-[manager] Starting Pinggy (token supplied)
-[manager] Tunnel: tcp://lhltx-3-42-157-31.run.pinggy-free.link:44399
 [21:57:08] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [21:57:08] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [21:57:08] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
@@ -247,7 +237,6 @@
 [21:57:08] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [21:57:08] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [21:57:08] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [22:02:13] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [22:02:13] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [22:02:13] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
@@ -257,7 +246,6 @@
 [22:02:13] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [22:02:13] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [22:02:13] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [22:07:19] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [22:07:19] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [22:07:19] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
@@ -267,7 +255,6 @@
 [22:07:19] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [22:07:19] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [22:07:19] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [22:12:24] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [22:12:24] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [22:12:24] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
@@ -277,7 +264,6 @@
 [22:12:24] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [22:12:24] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [22:12:24] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [22:17:30] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [22:17:30] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [22:17:30] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
@@ -287,7 +273,6 @@
 [22:17:30] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [22:17:30] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [22:17:30] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [22:22:36] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [22:22:36] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [22:22:36] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
@@ -297,7 +282,6 @@
 [22:22:36] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [22:22:36] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [22:22:36] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [22:27:42] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [22:27:42] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [22:27:42] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
@@ -307,7 +291,6 @@
 [22:27:42] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [22:27:42] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [22:27:42] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [22:32:48] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [22:32:48] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [22:32:48] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
@@ -317,7 +300,6 @@
 [22:32:48] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [22:32:48] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [22:32:48] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [22:37:53] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [22:37:54] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [22:37:54] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
@@ -327,7 +309,6 @@
 [22:37:54] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [22:37:54] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [22:37:54] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [22:42:59] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [22:43:00] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [22:43:00] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
@@ -337,7 +318,6 @@
 [22:43:00] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [22:43:00] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [22:43:00] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [22:48:06] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [22:48:06] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [22:48:06] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
@@ -347,4 +327,24 @@
 [22:48:06] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [22:48:06] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [22:48:06] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
+[22:51:13] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping the server
+[22:51:13] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
+[22:51:13] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
+[22:51:13] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
+[22:51:13] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Fog world]'/minecraft:overworld
+[22:51:13] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Fog world]'/arphex:the_crawling
+[22:51:13] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Fog world]'/minecraft:overworld11
+[22:51:13] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Fog world]'/minecraft:the_nether
+[22:51:13] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Fog world]'/minecraft:the_end
+[22:51:13] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Fog world]'/arphex:the_webrooms
+[22:51:13] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[22:51:13] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
+[22:51:13] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (overworld11): All chunks are saved
+[22:51:13] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[22:51:13] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[22:51:13] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
+[22:51:13] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[22:51:13] [Server thread/INFO] [Framework/]: Unloading server configs...
+[22:51:13] [Server thread/INFO] [Framework/]: Sending config unload event for refurbished_furniture.server.toml
+[22:51:13] [Server thread/INFO] [Framework/]: Finished unloading server configs
+[22:51:13] [Server thread/INFO] [journeymap/]: Loading JourneyMap Forge Configs
