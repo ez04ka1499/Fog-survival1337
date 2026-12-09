@@ -1,4 +1,3 @@
-[17:51:30] [main/INFO] [Moonlight/]: Starting runtime resource generation for pack type SERVER_DATA with generators from mods [immersive_weathering]: [com.ordana.immersive_weathering.dynamicpack.ServerDynamicResourcesHandler@7a6367d2]
 [17:51:30] [main/INFO] [Moonlight/]: Generating runtime assets for pack Immersive Weathering Generated Pack (immersive_weathering)
 [17:51:30] [main/INFO] [co.or.im.ImmersiveWeathering/]: Generated runtime SERVER_DATA for pack Immersive Weathering Generated Pack (immersive_weathering) in: 53 ms (multithreaded)
 [17:51:30] [main/INFO] [Moonlight/]: Finished runtime resources generation for 1 packs in a total of 54 ms
@@ -348,3 +347,4 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [19:33:57] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [19:33:57] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [19:33:57] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
+[manager] World and settings saved to repository
