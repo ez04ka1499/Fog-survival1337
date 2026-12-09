@@ -1,5 +1,3 @@
-[10:07:18] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
-[10:07:18] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [forge] Found status: OUTDATED Current: 47.4.0 Target: 47.4.28
 [10:07:18] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [corpse] Starting version check at https://update.maxhenkel.de/forge/corpse
 [10:07:18] [modloading-worker-0/INFO] [we.Weather/]: Got IMC []
 [10:07:18] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at de.maxhenkel.corpse.integration.waila.PluginCorpse
@@ -348,3 +346,5 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [10:57:47] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [10:57:47] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
 [manager] World and settings saved to repository
+[11:00:18] [Server thread/INFO] [minecraft/MinecraftServer]: illkob was slain by Wendigo
+[11:00:29] [Server thread/INFO] [minecraft/MinecraftServer]: illkob was slain by Wendigo
