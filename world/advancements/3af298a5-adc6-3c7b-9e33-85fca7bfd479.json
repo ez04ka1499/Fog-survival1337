@@ -5267,5 +5267,11 @@
     },
     "done": true
   },
+  "toughasnails:recipes/food/charc_os": {
+    "criteria": {
+      "has_charcoal": "2026-12-10 14:16:54 +0000"
+    },
+    "done": true
+  },
   "DataVersion": 3465
 }
