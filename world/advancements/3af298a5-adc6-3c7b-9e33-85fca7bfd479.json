@@ -4380,6 +4380,12 @@
     },
     "done": true
   },
+  "immersive_weathering:immersive_weathering/snow_on": {
+    "criteria": {
+      "wax_on": "2026-12-10 08:14:53 +0000"
+    },
+    "done": true
+  },
   "farmersdelight:recipes/misc/pumpkin_seeds_from_slice": {
     "criteria": {
       "has_pumpkin_slice": "2026-12-10 08:12:29 +0000"
