@@ -1,5 +1,3 @@
-[12:13:12] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mcwdoors] Found status: UP_TO_DATE Current: 1.1.2 Target: null
-[12:13:12] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
 [12:13:13] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [forge] Found status: OUTDATED Current: 47.4.0 Target: 47.4.28
 [12:13:13] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [corpse] Starting version check at https://update.maxhenkel.de/forge/corpse
 [12:13:13] [modloading-worker-0/INFO] [we.Weather/]: Got IMC []
@@ -348,3 +346,5 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [12:34:09] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [12:34:09] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [12:34:09] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
+[12:34:15] [Server thread/INFO] [minecraft/MinecraftServer]: illkob has made the advancement [Diamonds!]
+[manager] World and settings saved to repository
