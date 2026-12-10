@@ -213,6 +213,7 @@
     "criteria": {
       "aspen_glade": "2026-12-07 09:52:31 +0000",
       "seasonal_forest": "2026-12-10 18:38:30 +0000",
+      "pumpkin_patch": "2026-12-10 19:22:38 +0000",
       "crag": "2026-12-10 18:38:34 +0000"
     },
     "done": false
@@ -5355,6 +5356,24 @@
   "the_knocker:cant_sleep": {
     "criteria": {
       "cant_sleep_0": "2026-12-10 18:58:34 +0000"
+    },
+    "done": true
+  },
+  "immersive_weathering:recipes/snow_block": {
+    "criteria": {
+      "has_copper_block": "2026-12-10 19:20:41 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/jack_o_lantern": {
+    "criteria": {
+      "has_carved_pumpkin": "2026-12-10 19:21:30 +0000"
+    },
+    "done": true
+  },
+  "alexsmobs:alexsmobs/grizzly_bear": {
+    "criteria": {
+      "killed_by": "2026-12-10 19:24:25 +0000"
     },
     "done": true
   },
