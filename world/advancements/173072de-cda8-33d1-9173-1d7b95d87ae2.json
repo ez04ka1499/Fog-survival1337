@@ -7589,5 +7589,17 @@
     },
     "done": true
   },
+  "immersive_weathering:immersive_weathering/bark_off": {
+    "criteria": {
+      "wax_off": "2026-12-10 13:23:31 +0000"
+    },
+    "done": true
+  },
+  "immersive_weathering:recipes/oak_bark": {
+    "criteria": {
+      "has_copper_block": "2026-12-10 13:23:31 +0000"
+    },
+    "done": true
+  },
   "DataVersion": 3465
 }
