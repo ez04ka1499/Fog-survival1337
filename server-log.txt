@@ -1,5 +1,3 @@
-[12:13:19] [Server thread/INFO] [at.dy.se.mo.DroppedItemsLightSource/]: item config parser identified itemstack 1 torch
-[12:13:19] [Server thread/INFO] [at.dy.se.mo.DroppedItemsLightSource/]: item config parser finished, item count: 1
 [12:13:19] [Server thread/INFO] [Framework/]: Loading server configs...
 [12:13:20] [Server thread/INFO] [terrablender/]: Initialized TerraBlender biomes for level stem minecraft:overworld11
 [12:13:20] [Server thread/INFO] [terrablender/]: Initialized TerraBlender biomes for level stem minecraft:the_nether
@@ -348,3 +346,5 @@
 [13:06:06] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> хоть бы я тут не умер
 [13:06:33] [Server thread/INFO] [minecraft/MinecraftServer]: illkob died
 [13:07:25] [Server thread/INFO] [minecraft/MinecraftServer]: illkob died
+[13:08:21] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP was fireballed by Blaze
+[13:08:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> ЁБАНЫЙ СПОЛОХ
