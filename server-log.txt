@@ -1,8 +1,3 @@
-[12:13:15] [main/INFO] [Moonlight/]: Generating runtime assets for pack Immersive Weathering Generated Pack (immersive_weathering)
-[12:13:15] [main/INFO] [co.or.im.ImmersiveWeathering/]: Generated runtime SERVER_DATA for pack Immersive Weathering Generated Pack (immersive_weathering) in: 47 ms (multithreaded)
-[12:13:15] [main/INFO] [Moonlight/]: Finished runtime resources generation for 1 packs in a total of 48 ms
-[12:13:16] [main/INFO] [co.sk.wo.ex.pl.PlatformCommandManager/]: Registering commands with com.sk89q.worldedit.forge.ForgePlatform
-[12:13:16] [main/INFO] [co.gi.al.al.AlexsMobs/]: Adding datapack listener capsid_recipes
 [12:13:16] [Worker-Main-3/ERROR] [minecraft/TagLoader]: Couldn't load tag burnt:flesh as it is missing following references: the_flesh_that_hates:flesh_coublestone (from burnt-1.9.1.4-forge-1.20.1.jar),
 	the_flesh_that_hates:flesh_block (from burnt-1.9.1.4-forge-1.20.1.jar),
 	the_flesh_that_hates:flesh_sand (from burnt-1.9.1.4-forge-1.20.1.jar),
@@ -348,3 +343,8 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [12:49:43] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [12:49:43] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [12:49:43] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
+[manager] World and settings saved to repository
+[12:49:55] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> 😂😁
+[12:50:01] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <illkob> только посмей сука
+[12:50:09] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> я уже еду
+[12:50:18] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> ой
