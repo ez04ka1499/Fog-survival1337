@@ -1,4 +1,3 @@
-[12:13:17] [main/WARN] [minecraft/LootDataManager]: Found loot table element validation problem in {loot_tables:arphex:entities/millipede_marauder}.pools[0].entries[0].functions[1]: Parameters [<parameter minecraft:tool>] are not provided in this context
 [12:13:17] [main/ERROR] [minecraft/RecipeManager]: Parsing error loading recipe burnt:fire_barrel_recipe_ac: com.google.gson.JsonSyntaxException: Unknown item 'alexscaves:sulfur_dust'
 [12:13:17] [main/ERROR] [minecraft/RecipeManager]: Parsing error loading recipe burnt:blaze_barrel_recipe_ac: com.google.gson.JsonSyntaxException: Unknown item 'alexscaves:sulfur'
 [12:13:17] [main/INFO] [minecraft/RecipeManager]: Loaded 21 recipes
@@ -348,3 +347,4 @@
 [13:00:03] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [13:00:03] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [13:00:03] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
+[manager] World and settings saved to repository
