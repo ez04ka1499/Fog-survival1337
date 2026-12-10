@@ -1,4 +1,3 @@
-[12:58:31] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <illkob> мой не находится на територии деревни
 [12:58:39] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <illkob> *дом*
 [12:58:47] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> находтич
 [12:58:53] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> а не
@@ -348,3 +347,4 @@
 [14:41:42] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [14:41:42] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [14:41:42] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
+[manager] World and settings saved to repository
