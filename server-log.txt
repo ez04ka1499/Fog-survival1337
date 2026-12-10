@@ -1,8 +1,3 @@
-[manager] Mod: refurbished_furniture-forge-1.20.1-1.0.20.jar
-[manager] Mod: skinlayers3d-forge-1.9.0-mc1.20.1.jar
-[manager] Mod: tacz-1.20.1-1.1.6-hotfix.jar
-[manager] Mod: tacz-1.20.1-1.1.7-release.jar
-[manager] Mod: the-man-that-can-mimic.jar
 [manager] Mod: the_boiled_one-2.1.0-forge-1.20.1.jar
 [manager] Mod: the_knocker-1.5.0-forge-1.20.1.jar
 [manager] Mod: weather2-1.20.1-2.8.3.jar
@@ -348,3 +343,8 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [12:18:28] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [12:18:28] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
 [12:18:30] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> нихуя себе
+[12:18:36] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> вендиго тут
+[manager] World and settings saved to repository
+[12:19:06] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <illkob> сам делал
+[12:19:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> зырть
+[12:19:13] [Server thread/INFO] [minecraft/MinecraftServer]: illkob was slain by Spider Goliath
