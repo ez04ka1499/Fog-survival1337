@@ -1,10 +1,3 @@
-[12:13:18] [main/INFO] [minecraft/AdvancementList]: Loaded 3770 advancements
-[12:13:18] [main/INFO] [at.dy.se.ItemLightLevels/]: Clearing item tag to light level mapping cache
-[12:13:18] [main/WARN] [minecraft/MappedRegistry]: Not all defined tags for registry ResourceKey[minecraft:root / minecraft:worldgen/biome] are present in data pack: mod:crawling_biomes
-[12:13:18] [main/INFO] [co.or.im.ImmersiveWeathering/]: Loaded 78 block growths configurations
-[12:13:18] [main/INFO] [co.or.im.ImmersiveWeathering/]: Loaded 14 liquid generators configurations
-[12:13:18] [Server thread/INFO] [minecraft/DedicatedServer]: Starting minecraft server version 1.20.1
-[12:13:18] [Server thread/INFO] [minecraft/DedicatedServer]: Loading properties
 [12:13:18] [Server thread/INFO] [minecraft/DedicatedServer]: Default game type: SURVIVAL
 [12:13:18] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
 [12:13:18] [Server thread/INFO] [minecraft/DedicatedServer]: Starting Minecraft server on *:25565
@@ -348,3 +341,10 @@
 [13:00:48] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <illkob> ваня долбоеб
 [13:00:57] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> владислав вляд
 [13:01:18] [Server thread/INFO] [minecraft/MinecraftServer]: illkob tried to swim in lava
+[13:01:23] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> ахахахахха лох
+[13:01:36] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <illkob> иди нахуй
+[13:01:41] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> завали ебало
+[13:01:55] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <illkob> сам завали
+[13:02:02] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> тебя?
+[13:02:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> ок
+[13:02:18] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> спкаси
