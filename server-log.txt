@@ -1,12 +1,3 @@
-	at com.google.gson.Gson.fromJson(Gson.java:1290) ~[gson-2.10.jar%2372!/:?] {}
-	at com.google.gson.internal.bind.TreeTypeAdapter$GsonContextImpl.deserialize(TreeTypeAdapter.java:179) ~[gson-2.10.jar%2372!/:?] {}
-	at net.minecraft.util.GsonHelper.m_13808_(GsonHelper.java:463) ~[server-1.20.1-20230612.114412-srg.jar%23223!/:?] {re:classloading}
-	at net.minecraft.util.GsonHelper.m_13845_(GsonHelper.java:481) ~[server-1.20.1-20230612.114412-srg.jar%23223!/:?] {re:classloading}
-	at net.minecraft.world.level.storage.loot.LootTable$Serializer.deserialize(LootTable.java:294) ~[server-1.20.1-20230612.114412-srg.jar%23223!/:?] {re:classloading}
-	at net.minecraft.world.level.storage.loot.LootTable$Serializer.deserialize(LootTable.java:291) ~[server-1.20.1-20230612.114412-srg.jar%23223!/:?] {re:classloading}
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?] {}
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?] {}
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?] {}
 	at com.google.gson.Gson.fromJson(Gson.java:1261) ~[gson-2.10.jar%2372!/:?] {}
 	at net.minecraftforge.common.ForgeHooks.loadLootTable(ForgeHooks.java:871) ~[forge-1.20.1-47.4.0-universal.jar%23228!/:?] {re:classloading}
 	at net.minecraftforge.common.ForgeHooks.lambda$getLootTableDeserializer$3(ForgeHooks.java:848) ~[forge-1.20.1-47.4.0-universal.jar%23228!/:?] {re:classloading}
@@ -348,3 +339,12 @@
 [manager] World and settings saved to repository
 [manager] World saved (player left)
 [manager] Starting Pinggy (token supplied)
+[manager] Pinggy disconnected/timeout; reconnecting without stopping Minecraft
+[manager] Starting Pinggy (token supplied)
+[manager] Tunnel: tcp://ezelw-64-236-146-115.run.pinggy-free.link:37283
+[18:54:01] [Server thread/INFO] [minecraft/PlayerList]: TWIX_EXTRATOP[/127.0.0.1:50538] logged in with entity id 12641 at (859.9381438683286, 64.0, 909.842964521129)
+[18:54:01] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP joined the game
+[18:54:01] [Server thread/INFO] [Jade/]: Syncing config to TWIX_EXTRATOP (173072de-cda8-33d1-9173-1d7b95d87ae2)
+[18:54:08] [Server thread/INFO] [minecraft/PlayerList]: illkob[/127.0.0.1:50542] logged in with entity id 12885 at (923.0233480974838, 65.79673560066871, 907.6016933437377)
+[18:54:08] [Server thread/INFO] [minecraft/MinecraftServer]: illkob joined the game
+[18:54:08] [Server thread/INFO] [Jade/]: Syncing config to illkob (3af298a5-adc6-3c7b-9e33-85fca7bfd479)
