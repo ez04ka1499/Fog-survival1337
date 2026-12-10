@@ -1,4 +1,3 @@
-[12:13:12] [main/INFO] [Moonlight/]: Initialized color sets in 31ms
 [12:13:12] [main/INFO] [terrablender/]: Registered region minecraft:overworld to index 0 for type OVERWORLD
 [12:13:12] [main/INFO] [terrablender/]: Registered region minecraft:nether to index 0 for type NETHER
 [12:13:12] [main/INFO] [terrablender/]: Registered region biomesoplenty:overworld_primary to index 1 for type OVERWORLD
@@ -348,3 +347,4 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [12:29:20] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> как думаешь
 [12:29:42] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> будем делать может быть дом совместный я хз чисто там кухня будет, холодильник, туалет ванная и тд?
 [12:29:59] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <illkob> ну я уже построил себе дом ну думаю можно
+[12:30:36] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> ну хз
