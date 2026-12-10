@@ -1,4 +1,3 @@
-[12:13:19] [Server thread/INFO] [at.dy.se.mo.PlayerSelfLightSource/]: item config parser finished, item count: 2
 [12:13:19] [Server thread/INFO] [at.dy.se.mo.PlayerSelfLightSource/]: item config parser identified itemstack 1 torch
 [12:13:19] [Server thread/INFO] [at.dy.se.mo.PlayerSelfLightSource/]: item config parser finished, item count: 1
 [12:13:19] [Server thread/INFO] [at.dy.se.mo.DroppedItemsLightSource/]: item config parser identified itemstack 1 torch
@@ -348,3 +347,4 @@
 [13:05:19] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [13:05:19] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [13:05:19] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
+[manager] World and settings saved to repository
