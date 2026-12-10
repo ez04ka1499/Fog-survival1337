@@ -1,20 +1,3 @@
-[17:52:07] [Server thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
-[17:52:07] [Server thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
-[17:52:08] [Server thread/INFO] [minecraft/LoggerChunkProgressListener]: Time elapsed: 1583 ms
-[17:52:08] [Server thread/INFO] [minecraft/DedicatedServer]: Done (2.655s)! For help, type "help"
-[17:52:08] [Server thread/INFO] [ne.mi.se.pe.PermissionAPI/]: Successfully initialized permission handler forge:default_handler
-[17:52:08] [Server thread/INFO] [journeymap/]: global (FirstLoaded) Setting config file to version "5.10.3": journeymap.server.global.config
-[17:52:08] [Server thread/INFO] [journeymap/]: global (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.global.config
-[17:52:08] [Server thread/INFO] [journeymap/]: default (FirstLoaded) Setting config file to version "5.10.3": journeymap.server.default.config
-[17:52:08] [Server thread/INFO] [journeymap/]: default (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.default.config
-[17:52:08] [Server thread/INFO] [journeymap/]: minecraft~overworld (Initialized) Setting config file to version "5.10.3": journeymap.server.minecraft~overworld.config
-[17:52:08] [Server thread/INFO] [journeymap/]: minecraft~overworld (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.minecraft~overworld.config
-[17:52:08] [Server thread/INFO] [journeymap/]: minecraft~the_end (Initialized) Setting config file to version "5.10.3": journeymap.server.minecraft~the_end.config
-[17:52:08] [Server thread/INFO] [journeymap/]: minecraft~the_end (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.minecraft~the_end.config
-[17:52:08] [Server thread/INFO] [journeymap/]: arphex~the_webrooms (Initialized) Setting config file to version "5.10.3": journeymap.server.arphex~the_webrooms.config
-[17:52:08] [Server thread/INFO] [journeymap/]: arphex~the_webrooms (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.arphex~the_webrooms.config
-[17:52:08] [Server thread/INFO] [journeymap/]: minecraft~the_nether (Initialized) Setting config file to version "5.10.3": journeymap.server.minecraft~the_nether.config
-[17:52:08] [Server thread/INFO] [journeymap/]: minecraft~the_nether (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.minecraft~the_nether.config
 [17:52:08] [Server thread/INFO] [journeymap/]: minecraft~overworld11 (Initialized) Setting config file to version "5.10.3": journeymap.server.minecraft~overworld11.config
 [17:52:08] [Server thread/INFO] [journeymap/]: minecraft~overworld11 (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.minecraft~overworld11.config
 [17:52:08] [Server thread/INFO] [journeymap/]: arphex~the_crawling (Initialized) Setting config file to version "5.10.3": journeymap.server.arphex~the_crawling.config
@@ -348,3 +331,20 @@
 [19:05:10] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
 [19:05:10] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [19:05:10] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
+[manager] World and settings saved to repository
+[manager] World saved (player left)
+[19:05:20] [Server thread/INFO] [minecraft/ServerLoginPacketListenerImpl]: Disconnecting com.mojang.authlib.GameProfile@75b55064[id=3af298a5-adc6-3c7b-9e33-85fca7bfd479,name=illkob,properties={},legacy=false] (/127.0.0.1:44798): Your IP address is banned from this server.
+Reason: оск админа + читы
+[19:05:20] [Server thread/INFO] [minecraft/ServerLoginPacketListenerImpl]: com.mojang.authlib.GameProfile@75b55064[id=3af298a5-adc6-3c7b-9e33-85fca7bfd479,name=illkob,properties={},legacy=false] (/127.0.0.1:44798) lost connection: Your IP address is banned from this server.
+Reason: оск админа + читы
+[19:05:20] [Server thread/WARN] [minecraft/Connection]: handleDisconnection() called twice
+[19:05:26] [Server thread/INFO] [minecraft/ServerLoginPacketListenerImpl]: Disconnecting com.mojang.authlib.GameProfile@336a828c[id=173072de-cda8-33d1-9173-1d7b95d87ae2,name=TWIX_EXTRATOP,properties={},legacy=false] (/127.0.0.1:59760): Your IP address is banned from this server.
+Reason: оск админа + читы
+[19:05:26] [Server thread/INFO] [minecraft/ServerLoginPacketListenerImpl]: com.mojang.authlib.GameProfile@336a828c[id=173072de-cda8-33d1-9173-1d7b95d87ae2,name=TWIX_EXTRATOP,properties={},legacy=false] (/127.0.0.1:59760) lost connection: Your IP address is banned from this server.
+Reason: оск админа + читы
+[19:05:27] [Server thread/WARN] [minecraft/Connection]: handleDisconnection() called twice
+[19:05:38] [Server thread/INFO] [minecraft/ServerLoginPacketListenerImpl]: Disconnecting com.mojang.authlib.GameProfile@6758cac6[id=3af298a5-adc6-3c7b-9e33-85fca7bfd479,name=illkob,properties={},legacy=false] (/127.0.0.1:59236): Your IP address is banned from this server.
+Reason: оск админа + читы
+[19:05:38] [Server thread/INFO] [minecraft/ServerLoginPacketListenerImpl]: com.mojang.authlib.GameProfile@6758cac6[id=3af298a5-adc6-3c7b-9e33-85fca7bfd479,name=illkob,properties={},legacy=false] (/127.0.0.1:59236) lost connection: Your IP address is banned from this server.
+Reason: оск админа + читы
+[19:05:38] [Server thread/WARN] [minecraft/Connection]: handleDisconnection() called twice
