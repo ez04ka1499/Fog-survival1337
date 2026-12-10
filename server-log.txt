@@ -1,14 +1,3 @@
-[12:12:56] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file /home/runner/work/Fog-survival1337/Fog-survival1337/srv/libraries/net/minecraftforge/mclanguage/1.20.1-47.4.0/mclanguage-1.20.1-47.4.0.jar is missing mods.toml file
-[12:12:57] [main/WARN] [ne.mi.ja.se.JarSelector/]: Attempted to select a dependency jar for JarJar which was passed in as source: architectury. Using Mod File: /home/runner/work/Fog-survival1337/Fog-survival1337/srv/mods/architectury-9.2.14-forge.jar
-[12:12:57] [main/INFO] [ne.mi.fm.lo.mo.JarInJarDependencyLocator/]: Found 12 dependencies adding them to mods collection
-[12:12:59] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
-[12:12:59] [main/INFO] [cp.mo.mo.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserver' with arguments [nogui]
-[12:12:59] [main/INFO] [ModernFix/]: Loaded configuration file for ModernFix 5.21.0+mc1.20.1: 88 options available, 0 override(s) found
-[12:12:59] [main/INFO] [ModernFix/]: Applying Nashorn fix
-[12:12:59] [main/INFO] [ModernFix/]: Applied Forge config corruption patch
-[12:12:59] [main/INFO] [Embeddium/]: Loaded configuration file for Embeddium: 100 options available, 0 override(s) found
-[12:12:59] [main/WARN] [mixin/]: Reference map 'coroutil.refmap.json' for coroutil.mixins.json could not be read. If this is a development environment you can ignore this message
-[12:12:59] [main/WARN] [mixin/]: Error loading class: net/mehvahdjukaar/supplementaries/common/entities/SlimeBallEntity (java.lang.ClassNotFoundException: net.mehvahdjukaar.supplementaries.common.entities.SlimeBallEntity)
 [12:13:00] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.4.1).
 [12:13:01] [main/INFO] [minecraft/Bootstrap]: ModernFix reached bootstrap stage (8.490 s after launch)
 [12:13:01] [main/WARN] [mixin/]: @Final field delegatesByName:Ljava/util/Map; in modernfix-forge.mixins.json:perf.forge_registry_alloc.ForgeRegistryMixin should be final
@@ -348,3 +337,14 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [12:21:39] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Automobile (vehicle of TWIX_EXTRATOP) moved wrongly! 0.35574867496109164
 [12:21:39] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Automobile (vehicle of TWIX_EXTRATOP) moved wrongly! 0.33601442455073993
 [12:21:39] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Automobile (vehicle of TWIX_EXTRATOP) moved wrongly! 0.33601442455073993
+[12:22:54] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> ВАУ
+[12:23:02] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> Почему я не видел что возле меня дом зарос
+[12:23:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <illkob> сто
+[12:23:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> тупо весь зарос
+[12:23:15] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <illkob> вак
+[12:23:17] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> я же всего 2 дня на серв не заходил
+[12:23:19] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <illkob> вау
+[12:23:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> ээ
+[12:23:29] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> у меня тут плесень
+[12:23:31] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> НУ НЕЧЁ
+[12:23:38] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> ЩА БУДЕТ ЖАРКО
