@@ -1,10 +1,3 @@
-[17:52:08] [Server thread/INFO] [journeymap/]: minecraft~overworld11 (Initialized) Setting config file to version "5.10.3": journeymap.server.minecraft~overworld11.config
-[17:52:08] [Server thread/INFO] [journeymap/]: minecraft~overworld11 (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.minecraft~overworld11.config
-[17:52:08] [Server thread/INFO] [journeymap/]: arphex~the_crawling (Initialized) Setting config file to version "5.10.3": journeymap.server.arphex~the_crawling.config
-[17:52:08] [Server thread/INFO] [journeymap/]: arphex~the_crawling (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.arphex~the_crawling.config
-[manager] Server ready
-[17:52:11] [Netty Epoll Server IO #1/INFO] [ne.mi.se.ServerLifecycleHooks/SERVERHOOKS]: Disconnecting Player (server is still starting): literal{Server is still starting! Please wait before reconnecting.}
-[manager] Minecraft status check failed: Invalid Minecraft status JSON
 [manager] Starting Pinggy (token supplied)
 [manager] Tunnel: tcp://kbjsw-64-236-146-115.run.pinggy-free.link:45969
 [17:52:22] [Server thread/WARN] [ModernFix/]: Dedicated server took 43.389 seconds to load
@@ -348,3 +341,10 @@ Reason: оск админа + читы
 [19:05:38] [Server thread/INFO] [minecraft/ServerLoginPacketListenerImpl]: com.mojang.authlib.GameProfile@6758cac6[id=3af298a5-adc6-3c7b-9e33-85fca7bfd479,name=illkob,properties={},legacy=false] (/127.0.0.1:59236) lost connection: Your IP address is banned from this server.
 Reason: оск админа + читы
 [19:05:38] [Server thread/WARN] [minecraft/Connection]: handleDisconnection() called twice
+[manager] Submitted to Minecraft: pardon-ip TWIX_EXTRATOP
+[19:06:32] [Server thread/INFO] [minecraft/MinecraftServer]: Invalid IP address
+[19:06:42] [Server thread/INFO] [minecraft/ServerLoginPacketListenerImpl]: Disconnecting com.mojang.authlib.GameProfile@7d5ee5a8[id=173072de-cda8-33d1-9173-1d7b95d87ae2,name=TWIX_EXTRATOP,properties={},legacy=false] (/127.0.0.1:45792): Your IP address is banned from this server.
+Reason: оск админа + читы
+[19:06:42] [Server thread/INFO] [minecraft/ServerLoginPacketListenerImpl]: com.mojang.authlib.GameProfile@7d5ee5a8[id=173072de-cda8-33d1-9173-1d7b95d87ae2,name=TWIX_EXTRATOP,properties={},legacy=false] (/127.0.0.1:45792) lost connection: Your IP address is banned from this server.
+Reason: оск админа + читы
+[19:06:42] [Server thread/WARN] [minecraft/Connection]: handleDisconnection() called twice
