@@ -1,4 +1,3 @@
-[12:34:15] [Server thread/INFO] [minecraft/MinecraftServer]: illkob has made the advancement [Diamonds!]
 [manager] World and settings saved to repository
 [12:34:24] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> проверка на читы
 [12:34:29] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> включай демонстрацию экрана
@@ -348,3 +347,4 @@
 [13:59:04] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [13:59:04] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [13:59:04] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
+[manager] World and settings saved to repository
