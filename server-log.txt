@@ -1,5 +1,3 @@
-[manager] Mod: moonlight-1.20-2.16.15-forge.jar
-[manager] Mod: moonlight-1.20-2.16.5-forge.jar
 [manager] Mod: noisium-forge-2.3.0+mc1.20-1.20.1.jar
 [manager] Mod: refurbished_furniture-forge-1.20.1-1.0.20.jar
 [manager] Mod: skinlayers3d-forge-1.9.0-mc1.20.1.jar
@@ -348,3 +346,5 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [18:02:28] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [18:02:28] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
 [manager] World and settings saved to repository
+[18:04:46] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> торнадо походу
+[18:04:48] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> бляяяяяяяяя
