@@ -2437,6 +2437,7 @@
   },
   "minecraft:adventure/kill_all_mobs": {
     "criteria": {
+      "minecraft:skeleton": "2026-12-10 19:20:06 +0000",
       "minecraft:spider": "2026-12-09 10:41:57 +0000",
       "minecraft:zombie": "2026-12-09 11:01:49 +0000"
     },
