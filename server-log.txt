@@ -1,5 +1,3 @@
-[17:52:05] [Server thread/INFO] [minecraft/DedicatedServer]: Loading properties
-[17:52:05] [Server thread/INFO] [minecraft/DedicatedServer]: Default game type: SURVIVAL
 [17:52:05] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
 [17:52:05] [Server thread/INFO] [minecraft/DedicatedServer]: Starting Minecraft server on *:25565
 [17:52:05] [Server thread/INFO] [minecraft/ServerConnectionListener]: Using epoll channel type
@@ -348,3 +346,5 @@
 [18:58:07] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
 [18:58:07] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [18:58:07] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
+[manager] World and settings saved to repository
+[manager] World saved (player left)
