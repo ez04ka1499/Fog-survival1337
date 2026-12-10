@@ -1,4 +1,3 @@
-[12:55:35] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Automobile (vehicle of illkob) moved wrongly! 0.5925735377575165
 [12:55:35] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Automobile (vehicle of illkob) moved wrongly! 0.7925799045839312
 [12:55:35] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Automobile (vehicle of illkob) moved wrongly! 1.0360409653303577
 [12:55:35] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Automobile (vehicle of illkob) moved wrongly! 1.2788974382195875
@@ -348,3 +347,4 @@
 [14:34:39] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [14:34:39] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [14:34:39] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
+[manager] World and settings saved to repository
