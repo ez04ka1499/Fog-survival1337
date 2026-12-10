@@ -5413,6 +5413,12 @@
     },
     "done": true
   },
+  "immersive_weathering:immersive_weathering/weeds": {
+    "criteria": {
+      "wheat": "2026-12-10 19:43:09 +0000"
+    },
+    "done": true
+  },
   "biomesoplenty:recipes/decorations/maple_hanging_sign": {
     "criteria": {
       "has_stripped_logs": "2026-12-10 19:35:01 +0000"
