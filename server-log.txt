@@ -1,5 +1,4 @@
 [18:24:47] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CEnumParameter
-[18:24:47] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CEnumParameter
 [18:24:47] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
 [18:24:47] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
 [18:24:47] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
@@ -348,3 +347,4 @@ Reason: оск админа + читы
 [19:41:26] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:night_of_fright_trigger but it was marked as removed already
 [manager] World and settings saved to repository
 [19:43:09] [Server thread/INFO] [minecraft/MinecraftServer]: illkob has made the advancement [Weed Wacker]
+[19:44:10] [Server thread/INFO] [minecraft/MinecraftServer]: illkob was shot by TWIX_EXTRATOP
