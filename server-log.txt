@@ -1,3 +1,8 @@
+[13:01:18] [Server thread/INFO] [minecraft/MinecraftServer]: illkob tried to swim in lava
+[13:01:23] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> ахахахахха лох
+[13:01:36] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <illkob> иди нахуй
+[13:01:41] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> завали ебало
+[13:01:55] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <illkob> сам завали
 [13:02:02] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> тебя?
 [13:02:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> ок
 [13:02:18] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> спкаси
@@ -13,7 +18,6 @@
 [13:05:19] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [13:05:19] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [13:05:19] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [13:05:59] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> господи боже помоги
 [13:06:02] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> господи боже спаси
 [13:06:06] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> хоть бы я тут не умер
@@ -30,14 +34,12 @@
 [13:10:30] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [13:10:30] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [13:10:30] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [13:11:26] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP was slain by Blaze
 [13:11:30] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> СУКА
 [13:13:26] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: illkob lost connection: Disconnected
 [13:13:26] [Server thread/INFO] [minecraft/MinecraftServer]: illkob left the game
 [13:13:26] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: TWIX_EXTRATOP lost connection: Disconnected
 [13:13:26] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP left the game
-[manager] Pinggy disconnected/timeout; reconnecting without stopping Minecraft
 [13:13:31] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [13:13:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [13:13:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
@@ -47,10 +49,6 @@
 [13:13:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [13:13:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [13:13:31] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
-[manager] World saved (player left)
-[manager] Starting Pinggy (token supplied)
-[manager] Tunnel: tcp://qijcj-20-80-94-246.run.pinggy-free.link:35667
 [13:14:06] [Server thread/INFO] [minecraft/PlayerList]: TWIX_EXTRATOP[/127.0.0.1:43036] logged in with entity id 13985 at (-96.99080841515946, 67.0, 203.3009042328023)
 [13:14:06] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP joined the game
 [13:14:06] [Server thread/INFO] [Jade/]: Syncing config to TWIX_EXTRATOP (173072de-cda8-33d1-9173-1d7b95d87ae2)
@@ -74,7 +72,6 @@
 [13:18:42] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [13:18:42] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
 [13:18:43] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> #mine iron_ore
-[manager] World and settings saved to repository
 [13:18:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> oi
 [13:18:55] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: illkob lost connection: Disconnected
 [13:18:55] [Server thread/INFO] [minecraft/MinecraftServer]: illkob left the game
@@ -92,8 +89,6 @@
 [13:19:03] [Server thread/INFO] [minecraft/PlayerList]: illkob[/127.0.0.1:55522] logged in with entity id 15303 at (972.5, 64.0, 898.5)
 [13:19:03] [Server thread/INFO] [minecraft/MinecraftServer]: illkob joined the game
 [13:19:03] [Server thread/INFO] [Jade/]: Syncing config to illkob (3af298a5-adc6-3c7b-9e33-85fca7bfd479)
-[manager] World and settings saved to repository
-[manager] World saved (player left)
 [13:19:31] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP died
 [13:19:48] [Server thread/INFO] [minecraft/MinecraftServer]: [TWIX_EXTRATOP: Set own game mode to Spectator Mode]
 [13:19:55] [Server thread/INFO] [minecraft/MinecraftServer]: [TWIX_EXTRATOP: Set own game mode to Survival Mode]
@@ -109,8 +104,6 @@
 [13:20:47] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [13:20:47] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [13:20:47] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
-[manager] World saved (player left)
 [13:22:39] [Server thread/INFO] [minecraft/PlayerList]: TWIX_EXTRATOP[/127.0.0.1:45054] logged in with entity id 15833 at (885.8316102574203, 65.0, 890.3688003364339)
 [13:22:39] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP joined the game
 [13:22:39] [Server thread/INFO] [Jade/]: Syncing config to TWIX_EXTRATOP (173072de-cda8-33d1-9173-1d7b95d87ae2)
@@ -126,7 +119,6 @@
 [13:25:57] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [13:25:57] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [13:25:57] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [13:30:05] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP was slain by Zombie
 [13:30:38] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: TWIX_EXTRATOP lost connection: Disconnected
 [13:30:38] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP left the game
@@ -142,8 +134,6 @@
 [13:30:41] [Server thread/INFO] [minecraft/PlayerList]: TWIX_EXTRATOP[/127.0.0.1:50588] logged in with entity id 17005 at (883.4250000119209, 65.0, 890.4987713107272)
 [13:30:41] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP joined the game
 [13:30:41] [Server thread/INFO] [Jade/]: Syncing config to TWIX_EXTRATOP (173072de-cda8-33d1-9173-1d7b95d87ae2)
-[manager] World and settings saved to repository
-[manager] World saved (player left)
 [13:33:15] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: TWIX_EXTRATOP lost connection: Disconnected
 [13:33:15] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP left the game
 [13:33:15] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
@@ -155,8 +145,6 @@
 [13:33:16] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [13:33:16] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [13:33:16] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
-[manager] World saved (player left)
 [13:38:23] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [13:38:23] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [13:38:23] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
@@ -166,7 +154,6 @@
 [13:38:23] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [13:38:23] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [13:38:23] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [13:43:32] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [13:43:32] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [13:43:32] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
@@ -176,7 +163,6 @@
 [13:43:32] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [13:43:32] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [13:43:32] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [13:45:51] [Server thread/INFO] [minecraft/MinecraftServer]: illkob was slain by Wendigo
 [13:46:19] [Server thread/INFO] [minecraft/MinecraftServer]: illkob was slain by Wendigo
 [13:48:43] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
@@ -188,7 +174,6 @@
 [13:48:44] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [13:48:44] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [13:48:44] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [13:53:52] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [13:53:53] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [13:53:53] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
@@ -198,7 +183,6 @@
 [13:53:53] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [13:53:53] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [13:53:53] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [13:54:24] [Server thread/INFO] [minecraft/ServerLoginPacketListenerImpl]: com.mojang.authlib.GameProfile@3cc9a44c[id=<null>,name=TWIX_EXTRATOP,properties={},legacy=false] (/127.0.0.1:39922) lost connection: Disconnected
 [13:56:32] [Server thread/INFO] [minecraft/MinecraftServer]: illkob was slain by Wendigo
 [13:57:39] [Server thread/INFO] [minecraft/MinecraftServer]: illkob was slain by Wendigo
@@ -215,7 +199,6 @@
 [13:59:04] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [13:59:04] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [13:59:04] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [14:04:13] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [14:04:13] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [14:04:13] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
@@ -225,7 +208,6 @@
 [14:04:13] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [14:04:13] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [14:04:13] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [14:05:33] [Server thread/INFO] [minecraft/MinecraftServer]: illkob was slain by Enderman
 [14:09:24] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [14:09:24] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
@@ -236,10 +218,8 @@
 [14:09:24] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [14:09:24] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [14:09:24] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [14:13:45] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: illkob lost connection: Disconnected
 [14:13:45] [Server thread/INFO] [minecraft/MinecraftServer]: illkob left the game
-[manager] Pinggy disconnected/timeout; reconnecting without stopping Minecraft
 [14:13:53] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [14:13:53] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [14:13:53] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
@@ -249,10 +229,6 @@
 [14:13:53] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [14:13:53] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [14:13:53] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
-[manager] World saved (player left)
-[manager] Starting Pinggy (token supplied)
-[manager] Tunnel: tcp://bsuyp-20-80-94-246.run.pinggy-free.link:44291
 [14:14:32] [Server thread/INFO] [minecraft/PlayerList]: illkob[/127.0.0.1:52570] logged in with entity id 26298 at (962.6066506944256, 75.0, 506.4786214141822)
 [14:14:32] [Server thread/INFO] [minecraft/MinecraftServer]: illkob joined the game
 [14:14:32] [Server thread/INFO] [Jade/]: Syncing config to illkob (3af298a5-adc6-3c7b-9e33-85fca7bfd479)
@@ -267,7 +243,6 @@
 [14:19:06] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [14:19:06] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [14:19:06] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [14:19:20] [Server thread/INFO] [minecraft/MinecraftServer]: %1$s was slain by %2$s
 [14:19:32] [Server thread/INFO] [minecraft/MinecraftServer]: illkob died
 [14:24:18] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
@@ -279,7 +254,6 @@
 [14:24:19] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [14:24:19] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [14:24:19] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [14:29:28] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [14:29:28] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [14:29:28] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
@@ -289,7 +263,6 @@
 [14:29:28] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [14:29:28] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [14:29:28] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [14:31:26] [Server thread/INFO] [minecraft/MinecraftServer]: illkob froze to death
 [14:34:39] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [14:34:39] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
@@ -300,7 +273,6 @@
 [14:34:39] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [14:34:39] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [14:34:39] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [14:36:34] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: illkob lost connection: Timed out
 [14:36:34] [Server thread/INFO] [minecraft/MinecraftServer]: illkob left the game
 [14:36:36] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
@@ -312,8 +284,6 @@
 [14:36:36] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [14:36:36] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [14:36:36] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
-[manager] World saved (player left)
 [14:41:42] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [14:41:42] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [14:41:42] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
@@ -323,7 +293,6 @@
 [14:41:42] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [14:41:42] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [14:41:42] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [14:46:24] [Server thread/INFO] [minecraft/PlayerList]: illkob[/127.0.0.1:45102] logged in with entity id 29979 at (992.4483124615809, 72.0, 552.3347528650303)
 [14:46:24] [Server thread/INFO] [minecraft/MinecraftServer]: illkob joined the game
 [14:46:24] [Server thread/INFO] [Jade/]: Syncing config to illkob (3af298a5-adc6-3c7b-9e33-85fca7bfd479)
@@ -336,7 +305,6 @@
 [14:46:47] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [14:46:47] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [14:46:47] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [14:49:13] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: illkob lost connection: Disconnected
 [14:49:13] [Server thread/INFO] [minecraft/MinecraftServer]: illkob left the game
 [14:49:18] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
@@ -348,3 +316,35 @@
 [14:49:18] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [14:49:18] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [14:49:18] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
+[14:49:26] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
+[14:49:26] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[14:49:26] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
+[14:49:26] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (overworld11): All chunks are saved
+[14:49:26] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[14:49:26] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[14:49:26] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
+[14:49:26] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[14:49:26] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
+[14:49:26] [Server thread/INFO] [minecraft/MinecraftServer]: No player was found
+[14:49:26] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping the server
+[14:49:26] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
+[14:49:26] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
+[14:49:26] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
+[14:49:26] [Immersive Optimization Worker/INFO] [Immersive Optimization/]: Shutting down Immersive Optimization worker
+[14:49:27] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Fog world]'/minecraft:overworld
+[14:49:27] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Fog world]'/arphex:the_crawling
+[14:49:27] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Fog world]'/minecraft:overworld11
+[14:49:27] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Fog world]'/minecraft:the_nether
+[14:49:27] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Fog world]'/minecraft:the_end
+[14:49:27] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Fog world]'/arphex:the_webrooms
+[14:49:27] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[14:49:27] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
+[14:49:27] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (overworld11): All chunks are saved
+[14:49:27] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[14:49:27] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[14:49:27] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
+[14:49:27] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[14:49:27] [Server thread/INFO] [Framework/]: Unloading server configs...
+[14:49:27] [Server thread/INFO] [Framework/]: Sending config unload event for refurbished_furniture.server.toml
+[14:49:27] [Server thread/INFO] [Framework/]: Finished unloading server configs
+[14:49:27] [Server thread/INFO] [journeymap/]: Loading JourneyMap Forge Configs
