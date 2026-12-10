@@ -1,5 +1,3 @@
-[12:29:20] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> как думаешь
-[12:29:42] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> будем делать может быть дом совместный я хз чисто там кухня будет, холодильник, туалет ванная и тд?
 [12:29:59] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <illkob> ну я уже построил себе дом ну думаю можно
 [12:30:36] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> ну хз
 [12:32:46] [Server thread/INFO] [minecraft/MinecraftServer]: illkob has made the advancement [Crops of the Wild]
@@ -348,3 +346,5 @@
 [manager] World and settings saved to repository
 [13:54:24] [Server thread/INFO] [minecraft/ServerLoginPacketListenerImpl]: com.mojang.authlib.GameProfile@3cc9a44c[id=<null>,name=TWIX_EXTRATOP,properties={},legacy=false] (/127.0.0.1:39922) lost connection: Disconnected
 [13:56:32] [Server thread/INFO] [minecraft/MinecraftServer]: illkob was slain by Wendigo
+[13:57:39] [Server thread/INFO] [minecraft/MinecraftServer]: illkob was slain by Wendigo
+[13:57:49] [Server thread/INFO] [minecraft/MinecraftServer]: illkob was slain by Wendigo
