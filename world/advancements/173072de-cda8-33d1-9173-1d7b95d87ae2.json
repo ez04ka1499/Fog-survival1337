@@ -7613,15 +7613,15 @@
     },
     "done": true
   },
-  "immersive_weathering:immersive_weathering/weeds": {
-    "criteria": {
-      "wheat": "2026-12-10 18:50:44 +0000"
-    },
-    "done": true
-  },
   "minecraft:recipes/transportation/detector_rail": {
     "criteria": {
       "has_rail": "2026-12-10 17:56:49 +0000"
+    },
+    "done": true
+  },
+  "immersive_weathering:immersive_weathering/weeds": {
+    "criteria": {
+      "wheat": "2026-12-10 18:50:44 +0000"
     },
     "done": true
   },
