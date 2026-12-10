@@ -3606,6 +3606,12 @@
     },
     "done": true
   },
+  "weather2:recipes/misc/sand_layer": {
+    "criteria": {
+      "has_sand": "2026-12-10 07:19:15 +0000"
+    },
+    "done": true
+  },
   "refurbished_furniture:recipes/misc/slicing/blue_dye_from_cornflower": {
     "criteria": {
       "has_cornflower": "2026-12-10 07:16:57 +0000"
@@ -3615,6 +3621,24 @@
   "minecraft:recipes/misc/blue_dye_from_cornflower": {
     "criteria": {
       "has_cornflower": "2026-12-10 07:16:57 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/glass": {
+    "criteria": {
+      "has_smelts_to_glass": "2026-12-10 07:19:15 +0000"
+    },
+    "done": true
+  },
+  "immersive_weathering:recipes/sand": {
+    "criteria": {
+      "has_copper_block": "2026-12-10 07:19:15 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/sandstone": {
+    "criteria": {
+      "has_sand": "2026-12-10 07:19:15 +0000"
     },
     "done": true
   },
