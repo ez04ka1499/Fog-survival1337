@@ -7,8 +7,6 @@
 [18:24:47] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
 [18:24:47] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
 [18:24:47] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
-[18:24:47] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
-[18:24:47] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
 [18:27:00] [Server thread/INFO] [minecraft/MinecraftServer]: illkob was slain by TWIX_EXTRATOP using [Секира]
 [18:28:17] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [18:28:18] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
@@ -348,3 +346,5 @@ Reason: оск админа + читы
 [19:43:09] [Server thread/INFO] [minecraft/MinecraftServer]: illkob has made the advancement [Weed Wacker]
 [19:44:10] [Server thread/INFO] [minecraft/MinecraftServer]: illkob was shot by TWIX_EXTRATOP
 [19:45:10] [Server thread/INFO] [minecraft/MinecraftServer]: [TWIX_EXTRATOP: Gamerule lavaSourceConversion is now set to: true]
+[19:46:10] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:night_of_fright_trigger but it was marked as removed already
+[19:46:11] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity burnt:wisp but it was marked as removed already
