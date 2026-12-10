@@ -1,13 +1,3 @@
-[12:16:46] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <illkob> субара ты где
-[12:16:53] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> ГАСИ
-[12:16:55] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> КУЗДЕ КУ
-[12:17:32] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> СТОП
-[12:17:36] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> влад
-[12:17:39] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> подожди
-[12:17:47] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <illkob> сто
-[12:17:47] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> ты сколько блять столетий на сервере был?
-[12:17:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <illkob> что
-[12:17:52] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> КАКОЙ НАХУЙ 193 ДЕНЬ
 [12:17:56] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <illkob> а ой
 [12:17:58] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> Я ПОМНЮ Я НА 160 ВЫХОДИЛ
 [12:18:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <illkob> я 2 часа играл
@@ -348,3 +338,13 @@
 [13:16:31] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> cerf
 [13:16:33] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> суак
 [13:16:33] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP overheated to death
+[13:18:42] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
+[13:18:42] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[13:18:42] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
+[13:18:42] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (overworld11): All chunks are saved
+[13:18:42] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[13:18:42] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[13:18:42] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
+[13:18:42] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[13:18:42] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
+[13:18:43] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> #mine iron_ore
