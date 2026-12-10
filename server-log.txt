@@ -1,5 +1,3 @@
-[18:18:00] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
-[18:18:00] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
 [manager] World and settings saved to repository
 [18:22:27] [Server thread/INFO] [minecraft/MinecraftServer]: [TWIX_EXTRATOP: Set own game mode to Spectator Mode]
 [18:22:31] [Server thread/INFO] [minecraft/MinecraftServer]: [TWIX_EXTRATOP: Set own game mode to Survival Mode]
@@ -348,3 +346,5 @@ Reason: оск админа + читы
 [19:25:44] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
 [19:25:44] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [19:25:44] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
+[19:25:53] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity burnt:wisp but it was marked as removed already
+[manager] World and settings saved to repository
