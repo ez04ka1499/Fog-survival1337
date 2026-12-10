@@ -1,6 +1,3 @@
-[manager] Mod: the_boiled_one-2.1.0-forge-1.20.1.jar
-[manager] Mod: the_knocker-1.5.0-forge-1.20.1.jar
-[manager] Mod: weather2-1.20.1-2.8.3.jar
 [manager] Mod: worldedit-mod-7.2.15.jar
 2026-12-10 12:12:55,396 main WARN Advanced terminal features are not available in this environment
 [12:12:55] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 47.4.0, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, nogui]
@@ -348,3 +345,6 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [12:19:06] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <illkob> сам делал
 [12:19:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> зырть
 [12:19:13] [Server thread/INFO] [minecraft/MinecraftServer]: illkob was slain by Spider Goliath
+[12:19:24] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> к кс
+[12:19:36] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> я отведу их
+[12:19:40] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <illkob> ок
