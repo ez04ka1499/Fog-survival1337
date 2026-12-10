@@ -208,7 +208,9 @@
   },
   "biomesoplenty:biomesoplenty/all_biomes": {
     "criteria": {
-      "aspen_glade": "2026-12-07 09:52:31 +0000"
+      "aspen_glade": "2026-12-07 09:52:31 +0000",
+      "seasonal_forest": "2026-12-10 18:38:30 +0000",
+      "crag": "2026-12-10 18:38:34 +0000"
     },
     "done": false
   },
