@@ -7540,5 +7540,11 @@
     },
     "done": true
   },
+  "immersive_weathering:immersive_weathering/moss_off_2": {
+    "criteria": {
+      "wax_off": "2026-12-10 12:23:42 +0000"
+    },
+    "done": true
+  },
   "DataVersion": 3465
 }
