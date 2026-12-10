@@ -13,9 +13,12 @@
   },
   "minecraft:adventure/adventuring_time": {
     "criteria": {
+      "minecraft:snowy_slopes": "2026-12-10 18:40:42 +0000",
+      "minecraft:cherry_grove": "2026-12-10 18:39:05 +0000",
       "minecraft:beach": "2026-12-07 09:47:47 +0000",
       "minecraft:cold_ocean": "2026-12-07 09:49:28 +0000",
       "minecraft:forest": "2026-12-07 09:56:34 +0000",
+      "minecraft:meadow": "2026-12-10 18:41:18 +0000",
       "minecraft:plains": "2026-12-07 09:48:42 +0000"
     },
     "done": false
@@ -1369,6 +1372,7 @@
   },
   "minecraft:husbandry/balanced_diet": {
     "criteria": {
+      "cooked_porkchop": "2026-12-10 18:43:34 +0000",
       "baked_potato": "2026-12-07 09:59:56 +0000",
       "spider_eye": "2026-12-09 10:44:29 +0000",
       "rotten_flesh": "2026-12-09 10:44:34 +0000"
@@ -5272,6 +5276,12 @@
   "toughasnails:recipes/food/charc_os": {
     "criteria": {
       "has_charcoal": "2026-12-10 14:16:54 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/mud_bricks": {
+    "criteria": {
+      "has_packed_mud": "2026-12-10 18:40:11 +0000"
     },
     "done": true
   },
