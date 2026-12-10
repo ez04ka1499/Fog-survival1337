@@ -1,8 +1,3 @@
-[17:51:58] [main/INFO] [terrablender/]: Registered region biomesoplenty:overworld_rare to index 3 for type OVERWORLD
-[17:51:58] [main/INFO] [terrablender/]: Registered region biomesoplenty:nether_common to index 1 for type NETHER
-[17:51:58] [main/INFO] [terrablender/]: Registered region biomesoplenty:nether_rare to index 2 for type NETHER
-[17:51:58] [main/INFO] [Framework/SYNCED_ENTITY_DATA]: Registered synced data key refurbished_furniture:lock_yaw for refurbished_furniture:seat
-[17:51:58] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [forge] Found status: OUTDATED Current: 47.4.0 Target: 47.4.28
 [17:51:58] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [corpse] Starting version check at https://update.maxhenkel.de/forge/corpse
 [17:51:59] [modloading-worker-0/INFO] [we.Weather/]: Got IMC []
 [17:51:59] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at de.maxhenkel.corpse.integration.waila.PluginCorpse
@@ -348,3 +343,8 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [18:38:40] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Automobile (vehicle of TWIX_EXTRATOP) moved wrongly! 1.114865263837487
 [18:38:40] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Automobile (vehicle of TWIX_EXTRATOP) moved wrongly! 1.3647772155349003
 [manager] World and settings saved to repository
+[18:40:18] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Automobile (vehicle of TWIX_EXTRATOP) moved wrongly! 0.32350574808384636
+[18:40:18] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Automobile (vehicle of TWIX_EXTRATOP) moved wrongly! 0.429855487624053
+[18:40:18] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Automobile (vehicle of TWIX_EXTRATOP) moved wrongly! 0.5113565111503249
+[18:40:18] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Automobile (vehicle of TWIX_EXTRATOP) moved wrongly! 0.5474211703079277
+[18:40:18] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Automobile (vehicle of TWIX_EXTRATOP) moved wrongly! 0.5789024530166671
