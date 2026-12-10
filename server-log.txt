@@ -1,4 +1,3 @@
-	at java.util.HashMap.forEach(HashMap.java:1421) ~[?:?] {re:mixin}
 	at net.minecraft.world.level.storage.loot.LootDataManager.m_278660_(LootDataManager.java:55) ~[server-1.20.1-20230612.114412-srg.jar%23223!/:?] {re:mixin,re:classloading,pl:mixin:APP:architectury.mixins.json:MixinLootDataManager,pl:mixin:A}
 	at java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1804) ~[?:?] {}
 	at java.util.concurrent.CompletableFuture$AsyncRun.exec(CompletableFuture.java:1796) ~[?:?] {}
@@ -348,3 +347,4 @@
 [18:55:08] [Server thread/INFO] [minecraft/MinecraftServer]: GhostMaestro joined the game
 [18:55:08] [Server thread/INFO] [Jade/]: Syncing config to GhostMaestro (06860cdb-fe39-3581-bea2-4bf77b0915a0)
 [18:55:14] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <illkob> здарова
+[18:56:06] [Server thread/INFO] [minecraft/MinecraftServer]: illkob froze to death
