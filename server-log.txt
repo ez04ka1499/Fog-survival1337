@@ -1,10 +1,3 @@
-[17:51:58] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mcwdoors] Found status: UP_TO_DATE Current: 1.1.2 Target: null
-[17:51:58] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
-[17:51:58] [main/INFO] [Moonlight/]: Initialized color sets in 35ms
-[17:51:58] [main/INFO] [terrablender/]: Registered region minecraft:overworld to index 0 for type OVERWORLD
-[17:51:58] [main/INFO] [terrablender/]: Registered region minecraft:nether to index 0 for type NETHER
-[17:51:58] [main/INFO] [terrablender/]: Registered region biomesoplenty:overworld_primary to index 1 for type OVERWORLD
-[17:51:58] [main/INFO] [terrablender/]: Registered region biomesoplenty:overworld_secondary to index 2 for type OVERWORLD
 [17:51:58] [main/INFO] [terrablender/]: Registered region biomesoplenty:overworld_rare to index 3 for type OVERWORLD
 [17:51:58] [main/INFO] [terrablender/]: Registered region biomesoplenty:nether_common to index 1 for type NETHER
 [17:51:58] [main/INFO] [terrablender/]: Registered region biomesoplenty:nether_rare to index 2 for type NETHER
@@ -348,3 +341,10 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [18:38:36] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
 [18:38:36] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [18:38:36] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
+[18:38:40] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Automobile (vehicle of TWIX_EXTRATOP) moved wrongly! 0.26516466381650616
+[18:38:40] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Automobile (vehicle of TWIX_EXTRATOP) moved wrongly! 0.3651294236411786
+[18:38:40] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Automobile (vehicle of TWIX_EXTRATOP) moved wrongly! 0.6150413604426603
+[18:38:40] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Automobile (vehicle of TWIX_EXTRATOP) moved wrongly! 0.8649533121400736
+[18:38:40] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Automobile (vehicle of TWIX_EXTRATOP) moved wrongly! 1.114865263837487
+[18:38:40] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Automobile (vehicle of TWIX_EXTRATOP) moved wrongly! 1.3647772155349003
+[manager] World and settings saved to repository
