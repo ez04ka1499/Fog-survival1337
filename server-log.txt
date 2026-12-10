@@ -1,4 +1,3 @@
-[12:13:13] [modloading-worker-0/INFO] [we.Weather/]: Got IMC []
 [12:13:13] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at de.maxhenkel.corpse.integration.waila.PluginCorpse
 [12:13:13] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at snownee.jade.addon.vanilla.VanillaPlugin
 [12:13:13] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at snownee.jade.addon.universal.UniversalPlugin
@@ -348,3 +347,4 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [manager] World and settings saved to repository
 [12:34:24] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> проверка на читы
 [12:34:29] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> включай демонстрацию экрана
+[12:37:38] [Server thread/INFO] [minecraft/MinecraftServer]: illkob has made the advancement [Isn't It Iron Pick]
