@@ -4772,8 +4772,12 @@
   },
   "farmersdelight:main/plant_all_crops": {
     "criteria": {
+      "cabbage": "2026-12-10 12:46:44 +0000",
+      "tomato": "2026-12-10 12:48:10 +0000",
+      "beetroot": "2026-12-10 12:46:51 +0000",
       "brown_mushroom": "2026-12-10 12:22:03 +0000",
-      "wheat": "2026-12-10 08:54:10 +0000"
+      "wheat": "2026-12-10 08:54:10 +0000",
+      "melon": "2026-12-10 12:46:49 +0000"
     },
     "done": false
   },
@@ -5005,6 +5009,18 @@
     },
     "done": true
   },
+  "minecraft:recipes/misc/flower_banner_pattern": {
+    "criteria": {
+      "has_oxeye_daisy": "2026-12-10 12:47:57 +0000"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/slicing/white_dye_from_oxeye_daisy": {
+    "criteria": {
+      "has_oxeye_daisy": "2026-12-10 12:47:57 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/combat/diamond_helmet": {
     "criteria": {
       "has_diamond": "2026-12-10 12:34:15 +0000"
@@ -5044,6 +5060,12 @@
   "minecraft:recipes/transportation/powered_rail": {
     "criteria": {
       "has_rail": "2026-12-10 12:32:57 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/nether_salad": {
+    "criteria": {
+      "has_bowl": "2026-12-10 12:45:15 +0000"
     },
     "done": true
   },
@@ -5155,6 +5177,12 @@
     },
     "done": true
   },
+  "farmersdelight:recipes/food/mixed_salad": {
+    "criteria": {
+      "has_bowl": "2026-12-10 12:45:15 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/redstone/dropper": {
     "criteria": {
       "has_redstone": "2026-12-10 12:37:25 +0000"
@@ -5182,6 +5210,12 @@
   "weather2:recipes/misc/weather_item": {
     "criteria": {
       "has_redstone": "2026-12-10 12:37:25 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/light_gray_dye_from_oxeye_daisy": {
+    "criteria": {
+      "has_oxeye_daisy": "2026-12-10 12:47:57 +0000"
     },
     "done": true
   },
