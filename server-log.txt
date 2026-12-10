@@ -1,6 +1,3 @@
-[12:23:15] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <illkob> вак
-[12:23:17] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> я же всего 2 дня на серв не заходил
-[12:23:19] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <illkob> вау
 [12:23:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> ээ
 [12:23:29] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> у меня тут плесень
 [12:23:31] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> НУ НЕЧЁ
@@ -348,3 +345,6 @@
 [13:22:39] [Server thread/INFO] [minecraft/PlayerList]: TWIX_EXTRATOP[/127.0.0.1:45054] logged in with entity id 15833 at (885.8316102574203, 65.0, 890.3688003364339)
 [13:22:39] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP joined the game
 [13:22:39] [Server thread/INFO] [Jade/]: Syncing config to TWIX_EXTRATOP (173072de-cda8-33d1-9173-1d7b95d87ae2)
+[13:23:31] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP has made the advancement [Bark Off]
+[13:23:34] [Server thread/INFO] [minecraft/MinecraftServer]: illkob died
+[13:23:43] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP died
