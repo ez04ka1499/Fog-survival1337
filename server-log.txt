@@ -1,16 +1,3 @@
-[manager] Mod: dynamiclights-1.20.1.2.jar
-[manager] Mod: embeddium-0.3.31mc1.20.1.jar
-[manager] Mod: entityculling-forge-1.7.4-mc1.20.1.jar
-[manager] Mod: epicterrain-0.2.5.jar
-[manager] Mod: ferritecore-6.0.1-forge.jar
-[manager] Mod: framework-forge-1.20.1-0.7.15.jar
-[manager] Mod: geckolib-forge-1.20.1-4.8.2.jar
-[manager] Mod: immersive_optimization-forge-1.20.1-0.0.3.jar
-[manager] Mod: immersive_weathering-1.20.1-2.0.5-forge.jar
-[manager] Mod: jei-1.20.1-forge-15.20.0.112.jar
-[manager] Mod: journeymap-1.20.1-5.10.3-forge.jar
-[manager] Mod: kotlinforforge-4.11.0-all.jar
-[manager] Mod: mcw-doors-1.1.2-mc1.20.1forge.jar
 [manager] Mod: mcw-furniture-3.3.0-mc1.20.1forge (1).jar
 [manager] Mod: mcw-furniture-3.3.0-mc1.20.1forge.jar
 [manager] Mod: mcw-mcwwindows-2.4.1-mc1.20.1forge.jar
@@ -348,3 +335,16 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [12:16:46] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <illkob> субара ты где
 [12:16:53] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> ГАСИ
 [12:16:55] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> КУЗДЕ КУ
+[12:17:32] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> СТОП
+[12:17:36] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> влад
+[12:17:39] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> подожди
+[12:17:47] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <illkob> сто
+[12:17:47] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> ты сколько блять столетий на сервере был?
+[12:17:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <illkob> что
+[12:17:52] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> КАКОЙ НАХУЙ 193 ДЕНЬ
+[12:17:56] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <illkob> а ой
+[12:17:58] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> Я ПОМНЮ Я НА 160 ВЫХОДИЛ
+[12:18:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <illkob> я 2 часа играл
+[12:18:09] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> Я ГОВОРИЛ К ЗИМЕ ГОТОВИТСЯ
+[12:18:12] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> УЖЕ ВЕСНА
+[12:18:15] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> БЛЯТЬ
