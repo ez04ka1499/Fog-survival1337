@@ -1,5 +1,3 @@
-[12:27:42] [Server thread/INFO] [minecraft/MinecraftServer]: [TWIX_EXTRATOP: Gamerule keepInventory is now set to: true]
-[12:27:46] [Server thread/INFO] [minecraft/MinecraftServer]: [TWIX_EXTRATOP: Gamerule playersSleepingPercentage is now set to: 1]
 [12:27:48] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <illkob> у меня нет кровати
 [12:27:53] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <illkob> :(
 [12:28:02] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> kj[
@@ -348,3 +346,5 @@
 [13:30:41] [Server thread/INFO] [minecraft/PlayerList]: TWIX_EXTRATOP[/127.0.0.1:50588] logged in with entity id 17005 at (883.4250000119209, 65.0, 890.4987713107272)
 [13:30:41] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP joined the game
 [13:30:41] [Server thread/INFO] [Jade/]: Syncing config to TWIX_EXTRATOP (173072de-cda8-33d1-9173-1d7b95d87ae2)
+[manager] World and settings saved to repository
+[manager] World saved (player left)
