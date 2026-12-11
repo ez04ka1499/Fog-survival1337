@@ -7637,6 +7637,12 @@
     },
     "done": true
   },
+  "farmersdelight:main/plant_all_crops": {
+    "criteria": {
+      "brown_mushroom": "2026-12-11 09:47:44 +0000"
+    },
+    "done": false
+  },
   "minecraft:recipes/misc/bowl": {
     "criteria": {
       "has_brown_mushroom": "2026-12-11 09:35:31 +0000"
