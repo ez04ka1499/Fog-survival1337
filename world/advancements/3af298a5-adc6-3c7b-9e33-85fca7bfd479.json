@@ -214,6 +214,7 @@
       "aspen_glade": "2026-12-07 09:52:31 +0000",
       "seasonal_forest": "2026-12-10 18:38:30 +0000",
       "pumpkin_patch": "2026-12-10 19:22:38 +0000",
+      "gravel_beach": "2026-12-11 17:46:49 +0000",
       "crag": "2026-12-10 18:38:34 +0000"
     },
     "done": false
@@ -5497,12 +5498,6 @@
     },
     "done": true
   },
-  "refurbished_furniture:recipes/freezing/packed_ice": {
-    "criteria": {
-      "has_result": "2026-12-11 17:32:46 +0000"
-    },
-    "done": true
-  },
   "farmersdelight:recipes/food/melon_popsicle": {
     "criteria": {
       "has_melon": "2026-12-11 17:31:20 +0000"
@@ -5515,45 +5510,39 @@
     },
     "done": true
   },
-  "minecraft:recipes/food/bread": {
-    "criteria": {
-      "has_wheat": "2026-12-11 17:42:19 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/hay_block": {
-    "criteria": {
-      "has_wheat": "2026-12-11 17:42:19 +0000"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/carrot_crate": {
-    "criteria": {
-      "has_carrot": "2026-12-11 17:43:56 +0000"
-    },
-    "done": true
-  },
   "minecraft:recipes/building_blocks/melon": {
     "criteria": {
       "has_melon": "2026-12-11 17:31:20 +0000"
     },
     "done": true
   },
-  "farmersdelight:recipes/food/pie_crust": {
-    "criteria": {
-      "has_wheat": "2026-12-11 17:42:19 +0000"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/food/wheat_dough_from_egg": {
-    "criteria": {
-      "has_wheat": "2026-12-11 17:42:19 +0000"
-    },
-    "done": true
-  },
   "minecraft:recipes/misc/melon_seeds": {
     "criteria": {
       "has_melon": "2026-12-11 17:31:20 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/brewing/glistering_melon_slice": {
+    "criteria": {
+      "has_melon": "2026-12-11 17:31:20 +0000"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/freezing/packed_ice": {
+    "criteria": {
+      "has_result": "2026-12-11 17:32:46 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/blue_ice": {
+    "criteria": {
+      "has_packed_ice": "2026-12-11 17:32:46 +0000"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/freezing/blue_ice": {
+    "criteria": {
+      "has_ingredient": "2026-12-11 17:32:46 +0000"
     },
     "done": true
   },
@@ -5575,33 +5564,9 @@
     },
     "done": true
   },
-  "refurbished_furniture:recipes/misc/constructing/door_mat": {
+  "farmersdelight:recipes/cooking/bone_broth": {
     "criteria": {
-      "has_wheat": "2026-12-11 17:42:19 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/blue_ice": {
-    "criteria": {
-      "has_packed_ice": "2026-12-11 17:32:46 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/brewing/glistering_melon_slice": {
-    "criteria": {
-      "has_melon": "2026-12-11 17:31:20 +0000"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/cooking/beef_stew": {
-    "criteria": {
-      "has_any_ingredient": "2026-12-11 17:43:56 +0000"
-    },
-    "done": true
-  },
-  "refurbished_furniture:recipes/freezing/blue_ice": {
-    "criteria": {
-      "has_ingredient": "2026-12-11 17:32:46 +0000"
+      "has_bone": "2026-12-11 17:40:15 +0000"
     },
     "done": true
   },
@@ -5611,9 +5576,45 @@
     },
     "done": true
   },
-  "farmersdelight:recipes/cooking/bone_broth": {
+  "minecraft:recipes/food/bread": {
     "criteria": {
-      "has_bone": "2026-12-11 17:40:15 +0000"
+      "has_wheat": "2026-12-11 17:42:19 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/hay_block": {
+    "criteria": {
+      "has_wheat": "2026-12-11 17:42:19 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/pie_crust": {
+    "criteria": {
+      "has_wheat": "2026-12-11 17:42:19 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/wheat_dough_from_egg": {
+    "criteria": {
+      "has_wheat": "2026-12-11 17:42:19 +0000"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/door_mat": {
+    "criteria": {
+      "has_wheat": "2026-12-11 17:42:19 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/carrot_crate": {
+    "criteria": {
+      "has_carrot": "2026-12-11 17:43:56 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/beef_stew": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-11 17:43:56 +0000"
     },
     "done": true
   },
