@@ -1,6 +1,4 @@
 [11:14:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
-[11:14:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CEnumParameter
-[11:14:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
 [11:14:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
 [11:14:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
 [11:14:12] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
@@ -348,3 +346,5 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [11:27:20] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:werewolf but it was marked as removed already
 [11:27:20] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:werewolf but it was marked as removed already
 [11:27:20] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:werewolf but it was marked as removed already
+[11:28:02] [Server thread/INFO] [minecraft/MinecraftServer]: You escaped, but only this time.
+[11:28:02] [Server thread/INFO] [minecraft/MinecraftServer]:  I'll get you later.
