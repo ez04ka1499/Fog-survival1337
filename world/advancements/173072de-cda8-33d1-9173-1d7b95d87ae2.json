@@ -7643,15 +7643,68 @@
     },
     "done": true
   },
+  "farmersdelight:main/get_fd_seed": {
+    "criteria": {
+      "tomato_seeds": "2026-12-11 09:57:26 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/squid_ink_pasta": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-11 09:57:26 +0000"
+    },
+    "done": true
+  },
   "farmersdelight:main/plant_all_crops": {
     "criteria": {
-      "brown_mushroom": "2026-12-11 09:47:44 +0000"
+      "cabbage": "2026-12-11 09:57:45 +0000",
+      "tomato": "2026-12-11 09:57:29 +0000",
+      "beetroot": "2026-12-11 09:58:10 +0000",
+      "brown_mushroom": "2026-12-11 09:47:44 +0000",
+      "wheat": "2026-12-11 09:57:54 +0000",
+      "carrot": "2026-12-11 10:00:45 +0000"
     },
     "done": false
   },
   "minecraft:recipes/food/pumpkin_pie": {
     "criteria": {
       "has_pumpkin": "2026-12-11 09:54:08 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/beetroot_crate": {
+    "criteria": {
+      "has_beetroot": "2026-12-11 09:58:08 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/building_blocks/tomato_crate": {
+    "criteria": {
+      "has_tomato": "2026-12-11 09:57:26 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/dumplings": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-11 09:57:42 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/beetroot_soup": {
+    "criteria": {
+      "has_beetroot": "2026-12-11 09:58:08 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/pie_crust": {
+    "criteria": {
+      "has_wheat": "2026-12-11 09:57:50 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/wheat_dough_from_egg": {
+    "criteria": {
+      "has_wheat": "2026-12-11 09:57:50 +0000"
     },
     "done": true
   },
@@ -7673,6 +7726,18 @@
     },
     "done": true
   },
+  "farmersdelight:recipes/cooking/cabbage_rolls": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-11 09:57:42 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/barbecue_stick": {
+    "criteria": {
+      "has_tomato": "2026-12-11 09:57:26 +0000"
+    },
+    "done": true
+  },
   "immersive_weathering:recipes/moss_block": {
     "criteria": {
       "has_copper_block": "2026-12-11 09:54:13 +0000"
@@ -7691,9 +7756,33 @@
     },
     "done": true
   },
+  "farmersdelight:recipes/cooking/tomato_sauce": {
+    "criteria": {
+      "has_tomato": "2026-12-11 09:57:26 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/ratatouille": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-11 09:57:26 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/misc/tomato_seeds": {
+    "criteria": {
+      "has_tomato": "2026-12-11 09:57:26 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/food/mushroom_stew": {
     "criteria": {
       "has_brown_mushroom": "2026-12-11 09:35:31 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/building_blocks/cabbage_crate": {
+    "criteria": {
+      "has_cabbage": "2026-12-11 09:57:42 +0000"
     },
     "done": true
   },
