@@ -1,12 +1,5 @@
-	the_flesh_that_hates:flesh_spike_grass (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:flesh_grass (from burnt-1.9.1.4-forge-1.20.1.jar),
-	the_flesh_that_hates:flesh_small_grass (from burnt-1.9.1.4-forge-1.20.1.jar)
-[17:22:54] [Worker-Main-3/ERROR] [minecraft/TagLoader]: Couldn't load tag biomeswevegone:grass_blocks as it is missing following references: biomeswevegone:lush_grass_block (from burnt-1.9.1.4-forge-1.20.1.jar)
-[17:22:54] [Worker-Main-3/ERROR] [minecraft/TagLoader]: Couldn't load tag regions_unexplored:grass_blocks as it is missing following references: regions_unexplored:alpha_grass_block (from burnt-1.9.1.4-forge-1.20.1.jar),
-	regions_unexplored:peat_grass_block (from burnt-1.9.1.4-forge-1.20.1.jar),
-	regions_unexplored:silt_grass_block (from burnt-1.9.1.4-forge-1.20.1.jar)
-[17:22:54] [Worker-Main-3/ERROR] [minecraft/TagLoader]: Couldn't load tag fabric:needs_tool_level_1 as it is missing following references: burnt:burnt_log_smooth (from burnt-1.9.1.4-forge-1.20.1.jar),
-	burnt:burnt_log_broken (from burnt-1.9.1.4-forge-1.20.1.jar),
+[17:22:54] [Worker-Main-3/ERROR] [minecraft/TagLoader]: Couldn't load tag fabric:needs_tool_level_1 as it is missing following references: burnt:burnt_log_smooth (from burnt-1.9.1.4-forge-1.20.1.jar), 
+	burnt:burnt_log_broken (from burnt-1.9.1.4-forge-1.20.1.jar), 
 	burnt:burning_grass (from burnt-1.9.1.4-forge-1.20.1.jar)
 [17:22:54] [Worker-Main-3/ERROR] [ne.mi.co.ForgeHooks/]: Couldn't parse element loot_tables:burnt:sulphur_loot_ac
 com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown string 'alexscaves:sulfur_dust'
@@ -122,18 +115,13 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [17:22:58] [Server thread/INFO] [journeymap/]: minecraft~the_end (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.minecraft~the_end.config
 [17:22:58] [Server thread/INFO] [journeymap/]: arphex~the_webrooms (Initialized) Setting config file to version "5.10.3": journeymap.server.arphex~the_webrooms.config
 [17:22:58] [Server thread/INFO] [journeymap/]: arphex~the_webrooms (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.arphex~the_webrooms.config
-[manager] Server ready
 [17:23:00] [Netty Epoll Server IO #1/INFO] [ne.mi.se.ServerLifecycleHooks/SERVERHOOKS]: Disconnecting Player (server is still starting): literal{Server is still starting! Please wait before reconnecting.}
-[manager] Minecraft status check failed: Invalid Minecraft status JSON
-[manager] Starting Pinggy (token supplied)
-[manager] Tunnel: tcp://lzktc-52-165-85-135.run.pinggy-free.link:34625
 [17:23:09] [Server thread/WARN] [ModernFix/]: Dedicated server took 35.974 seconds to load
 [17:23:11] [Server thread/INFO] [coroutil/]: CoroUtil detected Serene Seasons Installed for use
 [17:23:25] [Server thread/INFO] [minecraft/PlayerList]: TWIX_EXTRATOP[/127.0.0.1:52440] logged in with entity id 188 at (884.7071045111287, 65.0, 890.530589476639)
 [17:23:25] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP joined the game
 [17:23:25] [Server thread/INFO] [Jade/]: Syncing config to TWIX_EXTRATOP (173072de-cda8-33d1-9173-1d7b95d87ae2)
 [17:23:32] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP died
-[manager] Minecraft health check recovered
 [17:23:37] [Server thread/INFO] [minecraft/PlayerList]: upo_ez04ka[/127.0.0.1:52442] logged in with entity id 324 at (692.5, 64.0, 62.5)
 [17:23:37] [Server thread/INFO] [minecraft/MinecraftServer]: upo_ez04ka joined the game
 [17:23:37] [Server thread/INFO] [Jade/]: Syncing config to upo_ez04ka (abef770e-70eb-37da-81a0-e21d2d073bcb)
@@ -149,8 +137,6 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [17:24:08] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [17:24:08] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [17:24:08] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
-[manager] World saved (player left)
 [17:28:24] [Server thread/INFO] [minecraft/PlayerList]: illkob[/127.0.0.1:50038] logged in with entity id 1347 at (964.9416081229035, 64.0, 898.1565119919402)
 [17:28:24] [Server thread/INFO] [minecraft/MinecraftServer]: illkob joined the game
 [17:28:24] [Server thread/INFO] [Jade/]: Syncing config to illkob (3af298a5-adc6-3c7b-9e33-85fca7bfd479)
@@ -165,8 +151,6 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [17:28:56] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [17:28:56] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [17:28:56] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
-[manager] World saved (player left)
 [17:29:31] [Server thread/INFO] [minecraft/PlayerList]: illkob[/127.0.0.1:41192] logged in with entity id 1613 at (964.9416081229035, 64.0, 898.1565119919402)
 [17:29:31] [Server thread/INFO] [minecraft/MinecraftServer]: illkob joined the game
 [17:29:31] [Server thread/INFO] [Jade/]: Syncing config to illkob (3af298a5-adc6-3c7b-9e33-85fca7bfd479)
@@ -181,8 +165,6 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [17:30:03] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [17:30:03] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [17:30:03] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
-[manager] World saved (player left)
 [17:30:21] [Server thread/INFO] [minecraft/PlayerList]: illkob[/127.0.0.1:56314] logged in with entity id 1678 at (964.9416081229035, 64.0, 898.1565119919402)
 [17:30:21] [Server thread/INFO] [minecraft/MinecraftServer]: illkob joined the game
 [17:30:21] [Server thread/INFO] [Jade/]: Syncing config to illkob (3af298a5-adc6-3c7b-9e33-85fca7bfd479)
@@ -202,7 +184,6 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [17:35:14] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [17:35:14] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [17:35:14] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [17:36:38] [Server thread/INFO] [minecraft/MinecraftServer]: illkob was shot by TWIX_EXTRATOP
 [17:36:44] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
 [17:36:44] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
@@ -251,7 +232,6 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [17:40:24] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [17:40:24] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [17:40:24] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [17:41:07] [Server thread/INFO] [minecraft/MinecraftServer]: illkob tried to swim in lava
 [17:43:40] [Server thread/INFO] [minecraft/MinecraftServer]: illkob overheated to death
 [17:44:37] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: illkob lost connection: Timed out
@@ -265,8 +245,6 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [17:44:41] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [17:44:41] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [17:44:41] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
-[manager] World saved (player left)
 [17:45:09] [Server thread/INFO] [minecraft/PlayerList]: illkob[/127.0.0.1:35428] logged in with entity id 5335 at (890.5847701786613, 64.0, 885.8134588911906)
 [17:45:09] [Server thread/INFO] [minecraft/MinecraftServer]: illkob joined the game
 [17:45:09] [Server thread/INFO] [Jade/]: Syncing config to illkob (3af298a5-adc6-3c7b-9e33-85fca7bfd479)
@@ -282,8 +260,6 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [17:47:14] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [17:47:14] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [17:47:14] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
-[manager] World saved (player left)
 [17:47:50] [Server thread/INFO] [minecraft/PlayerList]: illkob[/127.0.0.1:38834] logged in with entity id 6615 at (777.2816331396715, 65.1212968405392, 185.5318079112269)
 [17:47:50] [Server thread/INFO] [minecraft/MinecraftServer]: illkob joined the game
 [17:47:50] [Server thread/INFO] [Jade/]: Syncing config to illkob (3af298a5-adc6-3c7b-9e33-85fca7bfd479)
@@ -299,8 +275,6 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [17:48:23] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [17:48:23] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [17:48:23] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
-[manager] World saved (player left)
 [17:48:53] [Server thread/INFO] [minecraft/PlayerList]: illkob[/127.0.0.1:57342] logged in with entity id 8187 at (777.2816331396715, 65.1212968405392, 185.5318079112269)
 [17:48:53] [Server thread/INFO] [minecraft/MinecraftServer]: illkob joined the game
 [17:48:53] [Server thread/INFO] [Jade/]: Syncing config to illkob (3af298a5-adc6-3c7b-9e33-85fca7bfd479)
@@ -315,8 +289,6 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [17:49:21] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [17:49:21] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [17:49:21] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
-[manager] World saved (player left)
 [17:49:36] [Server thread/INFO] [minecraft/PlayerList]: illkob[/127.0.0.1:34504] logged in with entity id 8640 at (777.2816331396715, 65.1212968405392, 185.5318079112269)
 [17:49:36] [Server thread/INFO] [minecraft/MinecraftServer]: illkob joined the game
 [17:49:37] [Server thread/INFO] [Jade/]: Syncing config to illkob (3af298a5-adc6-3c7b-9e33-85fca7bfd479)
@@ -333,8 +305,6 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [17:50:11] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [17:50:11] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
 [17:50:15] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:night_of_fright_trigger but it was marked as removed already
-[manager] World and settings saved to repository
-[manager] World saved (player left)
 [17:50:39] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: TWIX_EXTRATOP lost connection: Disconnected
 [17:50:39] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP left the game
 [17:50:40] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
@@ -346,5 +316,35 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [17:50:40] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
 [17:50:40] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [17:50:40] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
-[manager] World saved (player left)
+[17:51:43] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
+[17:51:43] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[17:51:43] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
+[17:51:43] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (overworld11): All chunks are saved
+[17:51:43] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[17:51:43] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[17:51:43] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
+[17:51:43] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[17:51:43] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
+[17:51:43] [Server thread/INFO] [minecraft/MinecraftServer]: No player was found
+[17:51:44] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping the server
+[17:51:44] [Immersive Optimization Worker/INFO] [Immersive Optimization/]: Shutting down Immersive Optimization worker
+[17:51:44] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
+[17:51:44] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
+[17:51:44] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
+[17:51:44] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Fog world]'/minecraft:overworld
+[17:51:44] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Fog world]'/arphex:the_crawling
+[17:51:44] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Fog world]'/minecraft:overworld11
+[17:51:44] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Fog world]'/minecraft:the_nether
+[17:51:44] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Fog world]'/minecraft:the_end
+[17:51:44] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Fog world]'/arphex:the_webrooms
+[17:51:45] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[17:51:45] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
+[17:51:45] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (overworld11): All chunks are saved
+[17:51:45] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[17:51:45] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[17:51:45] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
+[17:51:45] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[17:51:45] [Server thread/INFO] [Framework/]: Unloading server configs...
+[17:51:45] [Server thread/INFO] [Framework/]: Sending config unload event for refurbished_furniture.server.toml
+[17:51:45] [Server thread/INFO] [Framework/]: Finished unloading server configs
+[17:51:45] [Server thread/INFO] [journeymap/]: Loading JourneyMap Forge Configs
