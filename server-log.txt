@@ -1,5 +1,3 @@
-[manager] Mod: moonlight-1.20-2.16.15-forge.jar
-[manager] Mod: moonlight-1.20-2.16.5-forge.jar
 [manager] Mod: noisium-forge-2.3.0+mc1.20-1.20.1.jar
 [manager] Mod: refurbished_furniture-forge-1.20.1-1.0.20.jar
 [manager] Mod: skinlayers3d-forge-1.9.0-mc1.20.1.jar
@@ -348,3 +346,5 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [10:21:42] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
 [manager] World and settings saved to repository
 [10:22:17] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP was slain by Headless Horseman
+[10:26:09] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> 867 909
+[10:26:31] [Server thread/INFO] [minecraft/MinecraftServer]: [TWIX_EXTRATOP: Marked [53, 56] chunks in minecraft:overworld from [53, 56] to [54, 57] to be force loaded]
