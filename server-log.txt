@@ -1,4 +1,3 @@
-[17:22:50] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:is_bolting for minecraft:living_entity
 [17:22:50] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:throwable_using for minecraft:living_entity
 [17:22:50] [main/INFO] [journeymap/]: Initializing Packet Registries
 [17:22:50] [main/INFO] [Moonlight/]: Initialized color sets in 32ms
@@ -348,3 +347,4 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [17:45:09] [Server thread/INFO] [minecraft/PlayerList]: illkob[/127.0.0.1:35428] logged in with entity id 5335 at (890.5847701786613, 64.0, 885.8134588911906)
 [17:45:09] [Server thread/INFO] [minecraft/MinecraftServer]: illkob joined the game
 [17:45:09] [Server thread/INFO] [Jade/]: Syncing config to illkob (3af298a5-adc6-3c7b-9e33-85fca7bfd479)
+[17:45:57] [Server thread/INFO] [minecraft/MinecraftServer]: illkob was slain by Man From The Fog
