@@ -5365,6 +5365,18 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/jack_o_lantern": {
+    "criteria": {
+      "has_carved_pumpkin": "2026-12-10 19:21:30 +0000"
+    },
+    "done": true
+  },
+  "alexsmobs:alexsmobs/grizzly_bear": {
+    "criteria": {
+      "killed_by": "2026-12-10 19:24:25 +0000"
+    },
+    "done": true
+  },
   "mcwwindows:recipes/curtains": {
     "criteria": {
       "has_wood": "2026-12-10 19:26:49 +0000"
@@ -5389,12 +5401,6 @@
     },
     "done": true
   },
-  "minecraft:recipes/misc/iron_ingot_from_iron_block": {
-    "criteria": {
-      "has_iron_block": "2026-12-10 19:34:42 +0000"
-    },
-    "done": true
-  },
   "minecraft:recipes/decorations/white_bed": {
     "criteria": {
       "has_white_wool": "2026-12-10 19:26:49 +0000"
@@ -5413,39 +5419,15 @@
     },
     "done": true
   },
-  "immersive_weathering:immersive_weathering/weeds": {
-    "criteria": {
-      "wheat": "2026-12-10 19:43:09 +0000"
-    },
-    "done": true
-  },
-  "biomesoplenty:recipes/decorations/maple_hanging_sign": {
-    "criteria": {
-      "has_stripped_logs": "2026-12-10 19:35:01 +0000"
-    },
-    "done": true
-  },
   "minecraft:recipes/decorations/painting": {
     "criteria": {
       "has_wool": "2026-12-10 19:26:49 +0000"
     },
     "done": true
   },
-  "biomesoplenty:recipes/building_blocks/stripped_maple_wood": {
-    "criteria": {
-      "has_log": "2026-12-10 19:35:01 +0000"
-    },
-    "done": true
-  },
   "minecraft:recipes/decorations/white_carpet": {
     "criteria": {
       "has_white_wool": "2026-12-10 19:26:49 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/jack_o_lantern": {
-    "criteria": {
-      "has_carved_pumpkin": "2026-12-10 19:21:30 +0000"
     },
     "done": true
   },
@@ -5473,21 +5455,39 @@
     },
     "done": true
   },
-  "alexsmobs:alexsmobs/grizzly_bear": {
-    "criteria": {
-      "killed_by": "2026-12-10 19:24:25 +0000"
-    },
-    "done": true
-  },
   "another_furniture:recipes/white_tall_stool": {
     "criteria": {
       "has_wool": "2026-12-10 19:26:49 +0000"
     },
     "done": true
   },
+  "minecraft:recipes/misc/iron_ingot_from_iron_block": {
+    "criteria": {
+      "has_iron_block": "2026-12-10 19:34:42 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/decorations/anvil": {
     "criteria": {
       "has_iron_block": "2026-12-10 19:34:42 +0000"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/decorations/maple_hanging_sign": {
+    "criteria": {
+      "has_stripped_logs": "2026-12-10 19:35:01 +0000"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/building_blocks/stripped_maple_wood": {
+    "criteria": {
+      "has_log": "2026-12-10 19:35:01 +0000"
+    },
+    "done": true
+  },
+  "immersive_weathering:immersive_weathering/weeds": {
+    "criteria": {
+      "wheat": "2026-12-10 19:43:09 +0000"
     },
     "done": true
   },
