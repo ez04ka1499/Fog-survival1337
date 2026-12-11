@@ -1,7 +1,3 @@
-[manager] Mod: cloth-config-11.1.136-forge.jar
-[manager] Mod: coroutil-forge-1.20.1-1.3.7.jar
-[manager] Mod: corpse-forge-1.20.1-1.0.21.jar
-[manager] Mod: dynamiclights-1.20.1.2.jar
 [manager] Mod: embeddium-0.3.31mc1.20.1.jar
 [manager] Mod: entityculling-forge-1.7.4-mc1.20.1.jar
 [manager] Mod: epicterrain-0.2.5.jar
@@ -348,3 +344,7 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [10:11:47] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:the_possessed but it was marked as removed already
 [manager] Minecraft health check recovered
 [10:12:07] [Server thread/INFO] [coroutil/]: CoroUtil detected Serene Seasons Installed for use
+[10:12:15] [Server thread/INFO] [minecraft/Villager]: Villager VillagerEntityMCA['Anniek'/166, l='ServerLevel[Fog world]', x=860.02, y=64.00, z=863.40] died, message: 'Anniek was slain by Ghostface'
+[10:12:15] [Server thread/INFO] [minecraft/LivingEntity]: Named entity VillagerEntityMCA['Anniek'/166, l='ServerLevel[Fog world]', x=860.02, y=64.00, z=863.40] died: Anniek was slain by Ghostface
+[10:12:37] [Server thread/INFO] [minecraft/Villager]: Villager VillagerEntityMCA['Bertha'/159, l='ServerLevel[Fog world]', x=866.59, y=62.60, z=844.13] died, message: 'Bertha was slain by Ghost'
+[10:12:37] [Server thread/INFO] [minecraft/LivingEntity]: Named entity VillagerEntityMCA['Bertha'/159, l='ServerLevel[Fog world]', x=866.59, y=62.60, z=844.13] died: Bertha was slain by Ghost
