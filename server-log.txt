@@ -1,13 +1,3 @@
-[10:11:20] [main/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:throwable_using for minecraft:living_entity
-[10:11:20] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mcwstairs] Found status: OUTDATED Current: 1.0.1 Target: 1.0.2
-[10:11:21] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mr_epicterrain] Starting version check at https://api.modrinth.com/updates/7qSJGSHp/forge_updates.json
-[10:11:21] [main/INFO] [journeymap/]: Initializing Packet Registries
-[10:11:21] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mr_epicterrain] Found status: BETA_OUTDATED Current: 0.2.5 Target: 0.3.0+mod
-[10:11:21] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mcwdoors] Starting version check at https://raw.githubusercontent.com/sketchmacaw/macawsmods/master/doors.json
-[10:11:21] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mcwdoors] Found status: UP_TO_DATE Current: 1.1.2 Target: null
-[10:11:21] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
-[10:11:21] [main/INFO] [Moonlight/]: Initialized color sets in 29ms
-[10:11:21] [main/INFO] [terrablender/]: Registered region minecraft:overworld to index 0 for type OVERWORLD
 [10:11:21] [main/INFO] [terrablender/]: Registered region minecraft:nether to index 0 for type NETHER
 [10:11:21] [main/INFO] [terrablender/]: Registered region biomesoplenty:overworld_primary to index 1 for type OVERWORLD
 [10:11:21] [main/INFO] [terrablender/]: Registered region biomesoplenty:overworld_secondary to index 2 for type OVERWORLD
@@ -348,3 +338,13 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [10:57:38] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [10:57:38] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
 [manager] World and settings saved to repository
+[11:02:40] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP tried to swim in lava
+[11:02:48] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
+[11:02:48] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[11:02:48] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
+[11:02:48] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
+[11:02:48] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[11:02:48] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (overworld11): All chunks are saved
+[11:02:48] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[11:02:48] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[11:02:48] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game

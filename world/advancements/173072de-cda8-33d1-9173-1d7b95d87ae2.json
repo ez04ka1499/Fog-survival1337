@@ -8284,6 +8284,12 @@
     },
     "done": true
   },
+  "refurbished_furniture:recipes/toasting/toast": {
+    "criteria": {
+      "has_ingredient": "2026-12-11 10:58:22 +0000"
+    },
+    "done": true
+  },
   "refurbished_furniture:recipes/decorations/blue_stool_from_dyeing": {
     "criteria": {
       "has_dye": "2026-12-11 10:46:23 +0000"
