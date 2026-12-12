@@ -220,6 +220,7 @@
       "pasture": "2026-12-12 16:21:21 +0000",
       "lavender_field": "2026-12-12 16:25:54 +0000",
       "pumpkin_patch": "2026-12-10 19:22:38 +0000",
+      "prairie": "2026-12-12 16:28:54 +0000",
       "crag": "2026-12-10 18:38:34 +0000"
     },
     "done": false
@@ -1380,6 +1381,7 @@
   "minecraft:husbandry/balanced_diet": {
     "criteria": {
       "cooked_porkchop": "2026-12-10 18:43:34 +0000",
+      "cooked_beef": "2026-12-12 16:33:02 +0000",
       "baked_potato": "2026-12-07 09:59:56 +0000",
       "spider_eye": "2026-12-09 10:44:29 +0000",
       "rotten_flesh": "2026-12-09 10:44:34 +0000"
@@ -5852,6 +5854,12 @@
     },
     "done": true
   },
+  "mca:recipes/misc/blueprint": {
+    "criteria": {
+      "has_item": "2026-12-12 16:28:09 +0000"
+    },
+    "done": true
+  },
   "minecraft:husbandry/breed_an_animal": {
     "criteria": {
       "bred": "2026-12-12 16:22:07 +0000"
@@ -5863,6 +5871,18 @@
       "minecraft:sheep": "2026-12-12 16:22:07 +0000"
     },
     "done": false
+  },
+  "minecraft:recipes/misc/book": {
+    "criteria": {
+      "has_paper": "2026-12-12 16:28:09 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/misc/books": {
+    "criteria": {
+      "has_item": "2026-12-12 16:28:09 +0000"
+    },
+    "done": true
   },
   "minecraft:recipes/food/cooked_mutton": {
     "criteria": {
@@ -5879,6 +5899,12 @@
   "farmersdelight:recipes/cooking/pasta_with_mutton_chop": {
     "criteria": {
       "has_any_ingredient": "2026-12-12 16:22:10 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/cartography_table": {
+    "criteria": {
+      "has_paper": "2026-12-12 16:28:09 +0000"
     },
     "done": true
   },
