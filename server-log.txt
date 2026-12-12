@@ -1,17 +1,3 @@
-[manager] Server ready
-[15:47:59] [Netty Epoll Server IO #1/INFO] [ne.mi.se.ServerLifecycleHooks/SERVERHOOKS]: Disconnecting Player (server is still starting): literal{Server is still starting! Please wait before reconnecting.}
-[manager] Minecraft status check failed: Invalid Minecraft status JSON
-[manager] Starting Pinggy (token supplied)
-[manager] Tunnel: tcp://tqtpg-68-211-146-23.run.pinggy-free.link:46447
-[15:48:13] [Netty Epoll Server IO #2/INFO] [ne.mi.se.ServerLifecycleHooks/SERVERHOOKS]: Disconnecting Player (server is still starting): literal{Server is still starting! Please wait before reconnecting.}
-[15:48:16] [Server thread/WARN] [ModernFix/]: Dedicated server took 53.884 seconds to load
-[15:48:17] [Server thread/INFO] [coroutil/]: CoroUtil detected Serene Seasons Installed for use
-[15:48:21] [Server thread/INFO] [minecraft/PlayerList]: TWIX_EXTRATOP[/127.0.0.1:51772] logged in with entity id 164 at (904.3024065502024, 64.73897087614428, 885.1925288603449)
-[15:48:21] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP joined the game
-[15:48:21] [Server thread/INFO] [Jade/]: Syncing config to TWIX_EXTRATOP (173072de-cda8-33d1-9173-1d7b95d87ae2)
-[manager] Minecraft health check recovered
-[15:49:46] [Server thread/INFO] [minecraft/ServerLoginPacketListenerImpl]: com.mojang.authlib.GameProfile@fbd9cb[id=<null>,name=illkob,properties={},legacy=false] (/127.0.0.1:60742) lost connection: Timed out
-[15:50:52] [Server thread/INFO] [minecraft/PlayerList]: illkob[/127.0.0.1:60430] logged in with entity id 598 at (886.0255702596604, 63.231523797587016, 881.3000000119209)
 [15:50:52] [Server thread/INFO] [minecraft/MinecraftServer]: illkob joined the game
 [15:50:52] [Server thread/INFO] [Jade/]: Syncing config to illkob (3af298a5-adc6-3c7b-9e33-85fca7bfd479)
 [15:52:59] [Server thread/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.ZombieVillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
@@ -348,3 +334,17 @@
 [16:29:26] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Automobile (vehicle of TWIX_EXTRATOP) moved wrongly! 1.0
 [16:29:26] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Automobile (vehicle of TWIX_EXTRATOP) moved wrongly! 1.0
 [16:29:26] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Automobile (vehicle of TWIX_EXTRATOP) moved wrongly! 0.38684478787536136
+[16:29:59] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP died
+[16:30:40] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Automobile (vehicle of TWIX_EXTRATOP) moved wrongly! 0.9434894680376829
+[16:30:40] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Automobile (vehicle of TWIX_EXTRATOP) moved wrongly! 0.8974343745477427
+[16:30:40] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Automobile (vehicle of TWIX_EXTRATOP) moved wrongly! 0.9434894680376829
+[16:30:40] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Automobile (vehicle of TWIX_EXTRATOP) moved wrongly! 0.918176317413554
+[16:30:40] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Automobile (vehicle of TWIX_EXTRATOP) moved wrongly! 0.9136051096552364
+[16:30:40] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Automobile (vehicle of TWIX_EXTRATOP) moved wrongly! 0.9136051096552364
+[16:30:40] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Automobile (vehicle of TWIX_EXTRATOP) moved wrongly! 0.9434894680376829
+[16:30:40] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Automobile (vehicle of TWIX_EXTRATOP) moved wrongly! 0.9434894680376829
+[16:30:40] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Automobile (vehicle of TWIX_EXTRATOP) moved wrongly! 0.9434894680376829
+[16:30:40] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Automobile (vehicle of TWIX_EXTRATOP) moved wrongly! 0.9434894680376829
+[16:30:40] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Automobile (vehicle of TWIX_EXTRATOP) moved wrongly! 0.9434894680376829
+[16:30:40] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Automobile (vehicle of TWIX_EXTRATOP) moved wrongly! 0.9434894680376829
+[16:30:40] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Automobile (vehicle of TWIX_EXTRATOP) moved wrongly! 0.9434894680376829
