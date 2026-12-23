@@ -221,6 +221,7 @@
       "lavender_field": "2026-12-12 16:25:54 +0000",
       "pumpkin_patch": "2026-12-10 19:22:38 +0000",
       "prairie": "2026-12-12 16:28:54 +0000",
+      "gravel_beach": "2026-12-23 17:03:55 +0000",
       "crag": "2026-12-10 18:38:34 +0000"
     },
     "done": false
@@ -5848,15 +5849,9 @@
     },
     "done": true
   },
-  "minecraft:recipes/food/cooked_mutton_from_smoking": {
+  "minecraft:recipes/food/dried_kelp": {
     "criteria": {
-      "has_mutton": "2026-12-12 16:22:10 +0000"
-    },
-    "done": true
-  },
-  "mca:recipes/misc/blueprint": {
-    "criteria": {
-      "has_item": "2026-12-12 16:28:09 +0000"
+      "has_dried_kelp_block": "2026-12-12 16:19:03 +0000"
     },
     "done": true
   },
@@ -5872,15 +5867,9 @@
     },
     "done": false
   },
-  "minecraft:recipes/misc/book": {
+  "minecraft:recipes/food/cooked_mutton_from_smoking": {
     "criteria": {
-      "has_paper": "2026-12-12 16:28:09 +0000"
-    },
-    "done": true
-  },
-  "mca:recipes/misc/books": {
-    "criteria": {
-      "has_item": "2026-12-12 16:28:09 +0000"
+      "has_mutton": "2026-12-12 16:22:10 +0000"
     },
     "done": true
   },
@@ -5902,15 +5891,27 @@
     },
     "done": true
   },
-  "minecraft:recipes/decorations/cartography_table": {
+  "mca:recipes/misc/blueprint": {
+    "criteria": {
+      "has_item": "2026-12-12 16:28:09 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/book": {
     "criteria": {
       "has_paper": "2026-12-12 16:28:09 +0000"
     },
     "done": true
   },
-  "minecraft:recipes/food/dried_kelp": {
+  "mca:recipes/misc/books": {
     "criteria": {
-      "has_dried_kelp_block": "2026-12-12 16:19:03 +0000"
+      "has_item": "2026-12-12 16:28:09 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/cartography_table": {
+    "criteria": {
+      "has_paper": "2026-12-12 16:28:09 +0000"
     },
     "done": true
   },
