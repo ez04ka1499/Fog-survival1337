@@ -5915,5 +5915,17 @@
     },
     "done": true
   },
+  "mca:hunted": {
+    "criteria": {
+      "iron": "2026-12-23 17:08:41 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/emerald_block": {
+    "criteria": {
+      "has_emerald": "2026-12-23 17:05:56 +0000"
+    },
+    "done": true
+  },
   "DataVersion": 3465
 }
