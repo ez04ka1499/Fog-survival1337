@@ -1,33 +1,3 @@
-[17:02:25] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:witch but it was marked as removed already
-[17:02:25] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:witch but it was marked as removed already
-[17:02:25] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:michael_myers but it was marked as removed already
-[17:02:25] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:werewolf but it was marked as removed already
-[17:02:25] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:werewolf but it was marked as removed already
-[17:02:25] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:werewolf but it was marked as removed already
-[17:02:25] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:werewolf but it was marked as removed already
-[17:02:25] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:michael_myers but it was marked as removed already
-[17:02:25] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:michael_myers but it was marked as removed already
-[17:02:25] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:michael_myers but it was marked as removed already
-[17:02:25] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:michael_myers but it was marked as removed already
-[17:02:25] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:cursed_scarecrow but it was marked as removed already
-[17:02:25] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:cursed_scarecrow but it was marked as removed already
-[17:02:25] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:cursed_scarecrow but it was marked as removed already
-[17:02:25] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:ghost but it was marked as removed already
-[17:02:25] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:freddy_krueger but it was marked as removed already
-[17:02:25] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:freddy_krueger but it was marked as removed already
-[17:02:25] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:freddy_krueger but it was marked as removed already
-[17:02:25] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:freddy_krueger but it was marked as removed already
-[17:02:25] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:demon but it was marked as removed already
-[17:02:25] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:demon but it was marked as removed already
-[17:02:25] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:demon but it was marked as removed already
-[17:02:25] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:demon but it was marked as removed already
-[17:02:25] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:witch but it was marked as removed already
-[17:02:25] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:witch but it was marked as removed already
-[17:02:25] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:witch but it was marked as removed already
-[17:02:25] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:witch but it was marked as removed already
-[17:02:25] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:skelegang but it was marked as removed already
-[17:02:25] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:skelegang but it was marked as removed already
-[17:02:25] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:skelegang but it was marked as removed already
 [17:02:25] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:headless_horseman but it was marked as removed already
 [17:02:25] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:swamp_thing but it was marked as removed already
 [17:02:25] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:swamp_thing but it was marked as removed already
@@ -348,3 +318,33 @@
 [17:03:17] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:treater but it was marked as removed already
 [17:03:17] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:treater but it was marked as removed already
 [17:03:17] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:treater but it was marked as removed already
+[17:03:32] [Server thread/INFO] [minecraft/MinecraftServer]: illkob was slain by Swamp Thing
+[17:03:35] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:treater but it was marked as removed already
+[17:03:35] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:treater but it was marked as removed already
+[17:03:35] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:treater but it was marked as removed already
+[17:03:35] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:treater but it was marked as removed already
+[17:03:46] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:fritz but it was marked as removed already
+[17:03:46] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:fritz but it was marked as removed already
+[17:03:46] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:fritz but it was marked as removed already
+[17:03:46] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:fritz but it was marked as removed already
+[17:03:47] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:chucky but it was marked as removed already
+[17:03:47] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:chucky but it was marked as removed already
+[17:03:47] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:chucky but it was marked as removed already
+[17:03:47] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:michael_myers but it was marked as removed already
+[17:03:47] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:mothman but it was marked as removed already
+[17:03:47] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:fritz but it was marked as removed already
+[17:03:50] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:skelegang but it was marked as removed already
+[17:03:50] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:skelegang but it was marked as removed already
+[17:03:50] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:skelegang but it was marked as removed already
+[17:03:50] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:treater but it was marked as removed already
+[17:04:02] [Server thread/INFO] [minecraft/MinecraftServer]: illkob was slain by Witch
+[17:04:11] [Server thread/INFO] [minecraft/MinecraftServer]: illkob died
+[17:04:13] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:jason_voorhees but it was marked as removed already
+[17:04:13] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:jason_voorhees but it was marked as removed already
+[17:04:13] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:fritz but it was marked as removed already
+[17:04:13] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:fritz but it was marked as removed already
+[17:04:14] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP died
+[17:04:26] [Server thread/INFO] [minecraft/MinecraftServer]: illkob was slain by Headless Horseman
+[17:04:28] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:headless_horseman but it was marked as removed already
+[17:04:30] [Server thread/INFO] [minecraft/Villager]: Villager VillagerEntityMCA['Chrissie'/2443, l='ServerLevel[Fog world]', x=1108.42, y=63.00, z=-398.07] died, message: 'Chrissie was slain by The Possessed'
+[17:04:30] [Server thread/INFO] [minecraft/LivingEntity]: Named entity VillagerEntityMCA['Chrissie'/2443, l='ServerLevel[Fog world]', x=1108.42, y=63.00, z=-398.07] died: Chrissie was slain by The Possessed
