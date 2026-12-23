@@ -1,5 +1,4 @@
 [17:02:26] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:pinhead but it was marked as removed already
-[17:02:26] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:pinhead but it was marked as removed already
 [17:02:26] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:mummy but it was marked as removed already
 [17:02:26] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:reaper but it was marked as removed already
 [17:02:26] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:reaper but it was marked as removed already
@@ -348,3 +347,4 @@
 [17:16:23] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
 [17:16:23] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [17:16:23] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
+[manager] World and settings saved to repository
