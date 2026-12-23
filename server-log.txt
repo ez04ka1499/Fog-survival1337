@@ -1,5 +1,3 @@
-[17:02:26] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:clown but it was marked as removed already
-[17:02:26] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:clown but it was marked as removed already
 [17:02:26] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:severed_hand but it was marked as removed already
 [17:02:26] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:clown but it was marked as removed already
 [17:02:26] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:clown but it was marked as removed already
@@ -348,3 +346,5 @@
 [17:27:00] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
 [17:27:00] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [17:27:00] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
+[17:27:05] [Server thread/INFO] [minecraft/MinecraftServer]: [TWIX_EXTRATOP: Set own game mode to Spectator Mode]
+[manager] World and settings saved to repository
