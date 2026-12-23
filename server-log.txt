@@ -1,7 +1,6 @@
 [17:02:25] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:freddy_krueger but it was marked as removed already
 [17:02:25] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:freddy_krueger but it was marked as removed already
 [17:02:25] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:freddy_krueger but it was marked as removed already
-[17:02:25] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:freddy_krueger but it was marked as removed already
 [17:02:26] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:mummy but it was marked as removed already
 [17:02:26] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:mummy but it was marked as removed already
 [17:02:26] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:freddy_krueger but it was marked as removed already
@@ -348,3 +347,4 @@
 [17:05:47] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
 [17:05:47] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [17:05:47] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
+[manager] World and settings saved to repository
