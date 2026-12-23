@@ -1,6 +1,5 @@
 [17:02:26] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:the_possessed but it was marked as removed already
 [17:02:26] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:the_possessed but it was marked as removed already
-[17:02:26] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:the_possessed but it was marked as removed already
 [17:02:26] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:jason_voorhees but it was marked as removed already
 [17:02:26] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:ghost but it was marked as removed already
 [17:02:26] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:ghost but it was marked as removed already
@@ -348,3 +347,4 @@
 [17:11:07] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Automobile (vehicle of TWIX_EXTRATOP) moved too quickly! 12.508503278906346,1.0,1.7323181596665336
 [17:11:07] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Automobile (vehicle of TWIX_EXTRATOP) moved too quickly! 13.356245745287197,1.0,1.686217492273613
 [manager] World and settings saved to repository
+[17:12:53] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:night_of_fright_trigger but it was marked as removed already
