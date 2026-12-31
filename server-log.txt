@@ -3,7 +3,6 @@
 [08:42:57] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
 [08:42:57] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
 [08:42:57] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
-[08:42:57] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.VillagerEntityMCA from class forge.net.mca.util.network.datasync.CDataParameter
 [08:42:57] [main/WARN] [minecraft/SynchedEntityData]: defineId called for: class forge.net.mca.entity.GrimReaperEntity from class forge.net.mca.util.network.datasync.CEnumParameter
 [08:42:58] [Thread-0/INFO] [ModernFix/]: Please use /mfsrc to reload any changed mod config files
 [08:42:58] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [mcwwindows] Starting version check at https://raw.githubusercontent.com/sketchmacaw/macawsmods/master/window.json
@@ -348,3 +347,4 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [09:02:31] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
 [09:02:31] [Server thread/INFO] [minecraft/MinecraftServer]: Antrophiks burned to death
 [manager] World and settings saved to repository
+[09:03:05] [Server thread/INFO] [minecraft/MinecraftServer]: Antrophiks was shot by TWIX_EXTRATOP
