@@ -5,33 +5,9 @@
     },
     "done": true
   },
-  "antlers:jerkeyadvance": {
-    "criteria": {
-      "jerkeyadvance": "2026-12-31 08:47:13 +0000"
-    },
-    "done": true
-  },
-  "minecraft:adventure/root": {
-    "criteria": {
-      "killed_by_something": "2026-12-31 08:44:57 +0000"
-    },
-    "done": true
-  },
-  "mca:root": {
-    "criteria": {
-      "village_plains": "2026-12-31 08:44:38 +0000"
-    },
-    "done": true
-  },
   "farmersdelight:main/root": {
     "criteria": {
       "seeds": "2026-12-31 08:43:39 +0000"
-    },
-    "done": true
-  },
-  "man:feelingwatched": {
-    "criteria": {
-      "feelingwatched_0": "2026-12-31 08:47:39 +0000"
     },
     "done": true
   },
@@ -42,6 +18,30 @@
       "minecraft:plains": "2026-12-31 08:43:55 +0000"
     },
     "done": false
+  },
+  "mca:root": {
+    "criteria": {
+      "village_plains": "2026-12-31 08:44:38 +0000"
+    },
+    "done": true
+  },
+  "minecraft:adventure/root": {
+    "criteria": {
+      "killed_by_something": "2026-12-31 08:44:57 +0000"
+    },
+    "done": true
+  },
+  "antlers:jerkeyadvance": {
+    "criteria": {
+      "jerkeyadvance": "2026-12-31 08:47:13 +0000"
+    },
+    "done": true
+  },
+  "man:feelingwatched": {
+    "criteria": {
+      "feelingwatched_0": "2026-12-31 08:47:39 +0000"
+    },
+    "done": true
   },
   "DataVersion": 3465
 }
