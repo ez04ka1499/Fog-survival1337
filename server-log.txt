@@ -1,15 +1,3 @@
-[08:43:04] [Worker-Main-1/ERROR] [ne.mi.co.ForgeHooks/]: Couldn't parse element loot_tables:burnt:sulphur_loot_ac
-com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown string 'alexscaves:sulfur_dust'
-	at net.minecraft.util.GsonHelper.m_13866_(GsonHelper.java:145) ~[server-1.20.1-20230612.114412-srg.jar%23223!/:?] {re:classloading}
-	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?] {re:mixin}
-	at net.minecraft.util.GsonHelper.m_13874_(GsonHelper.java:145) ~[server-1.20.1-20230612.114412-srg.jar%23223!/:?] {re:classloading}
-	at net.minecraft.util.GsonHelper.m_13909_(GsonHelper.java:153) ~[server-1.20.1-20230612.114412-srg.jar%23223!/:?] {re:classloading}
-	at net.minecraft.world.level.storage.loot.entries.LootItem$Serializer.m_7267_(LootItem.java:55) ~[server-1.20.1-20230612.114412-srg.jar%23223!/:?] {re:classloading}
-	at net.minecraft.world.level.storage.loot.entries.LootItem$Serializer.m_7267_(LootItem.java:40) ~[server-1.20.1-20230612.114412-srg.jar%23223!/:?] {re:classloading}
-	at net.minecraft.world.level.storage.loot.entries.LootPoolSingletonContainer$Serializer.m_5921_(LootPoolSingletonContainer.java:151) ~[server-1.20.1-20230612.114412-srg.jar%23223!/:?] {re:classloading}
-	at net.minecraft.world.level.storage.loot.entries.LootPoolSingletonContainer$Serializer.m_5921_(LootPoolSingletonContainer.java:129) ~[server-1.20.1-20230612.114412-srg.jar%23223!/:?] {re:classloading}
-	at net.minecraft.world.level.storage.loot.entries.LootPoolEntryContainer$Serializer.m_7561_(LootPoolEntryContainer.java:86) ~[server-1.20.1-20230612.114412-srg.jar%23223!/:?] {re:classloading}
-	at net.minecraft.world.level.storage.loot.entries.LootPoolEntryContainer$Serializer.m_7561_(LootPoolEntryContainer.java:74) ~[server-1.20.1-20230612.114412-srg.jar%23223!/:?] {re:classloading}
 	at net.minecraft.world.level.storage.loot.GsonAdapterFactory$JsonAdapter.deserialize(GsonAdapterFactory.java:102) ~[server-1.20.1-20230612.114412-srg.jar%23223!/:?] {re:classloading}
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?] {}
 	at com.google.gson.internal.bind.TypeAdapterRuntimeTypeWrapper.read(TypeAdapterRuntimeTypeWrapper.java:40) ~[gson-2.10.jar%2372!/:?] {}
@@ -112,17 +100,12 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [08:43:08] [Server thread/INFO] [journeymap/]: minecraft~overworld11 (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.minecraft~overworld11.config
 [08:43:08] [Server thread/INFO] [journeymap/]: arphex~the_crawling (Initialized) Setting config file to version "5.10.3": journeymap.server.arphex~the_crawling.config
 [08:43:08] [Server thread/INFO] [journeymap/]: arphex~the_crawling (Valid) Creating config file: ./journeymap/server/5.10/journeymap.server.arphex~the_crawling.config
-[manager] Server ready
 [08:43:11] [Netty Epoll Server IO #1/INFO] [ne.mi.se.ServerLifecycleHooks/SERVERHOOKS]: Disconnecting Player (server is still starting): literal{Server is still starting! Please wait before reconnecting.}
-[manager] Minecraft status check failed: Invalid Minecraft status JSON
-[manager] Starting Pinggy (token supplied)
-[manager] Tunnel: tcp://osqvf-172-210-134-46.run.pinggy-free.link:43811
 [08:43:22] [Server thread/WARN] [ModernFix/]: Dedicated server took 42.855 seconds to load
 [08:43:23] [Server thread/INFO] [coroutil/]: CoroUtil detected Serene Seasons Installed for use
 [08:43:39] [Server thread/INFO] [minecraft/PlayerList]: Antrophiks[/127.0.0.1:56074] logged in with entity id 139 at (697.5, 64.0, 74.5)
 [08:43:39] [Server thread/INFO] [minecraft/MinecraftServer]: Antrophiks joined the game
 [08:43:39] [Server thread/INFO] [Jade/]: Syncing config to Antrophiks (426b2d71-c58d-38bf-b272-3aa786ff2edd)
-[manager] Minecraft health check recovered
 [08:44:38] [Server thread/INFO] [minecraft/MinecraftServer]: Antrophiks has made the advancement [Minecraft Comes Alive]
 [08:44:57] [Server thread/INFO] [minecraft/MinecraftServer]: Antrophiks was slain by Wendigo
 [08:45:51] [Server thread/INFO] [minecraft/MinecraftServer]: Antrophiks was slain by Wendigo
@@ -182,7 +165,6 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [08:48:13] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [08:48:13] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
 [08:48:19] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] <TWIX_EXTRATOP> anthropics
-[manager] World and settings saved to repository
 [08:49:02] [Server thread/INFO] [minecraft/MinecraftServer]: Antrophiks was slain by Zombie
 [08:49:39] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: Antrophiks lost connection: Disconnected
 [08:49:39] [Server thread/INFO] [minecraft/MinecraftServer]: Antrophiks left the game
@@ -196,8 +178,6 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [08:49:40] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [08:49:40] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
 [08:49:42] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP died
-[manager] World and settings saved to repository
-[manager] World saved (player left)
 [08:51:48] [Server thread/INFO] [minecraft/PlayerList]: Antrophiks[/127.0.0.1:38182] logged in with entity id 2171 at (896.5, 78.0, 880.5)
 [08:51:48] [Server thread/INFO] [minecraft/MinecraftServer]: Antrophiks joined the game
 [08:51:48] [Server thread/INFO] [Jade/]: Syncing config to Antrophiks (426b2d71-c58d-38bf-b272-3aa786ff2edd)
@@ -212,8 +192,6 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [08:52:14] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
 [08:52:14] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [08:52:14] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
-[manager] World saved (player left)
 [08:53:54] [Server thread/INFO] [minecraft/PlayerList]: TWIX_EXTRATOP[/127.0.0.1:37718] logged in with entity id 2485 at (916.6499891447401, 64.79673560066871, 895.1480691874445)
 [08:53:54] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP joined the game
 [08:53:54] [Server thread/INFO] [Jade/]: Syncing config to TWIX_EXTRATOP (173072de-cda8-33d1-9173-1d7b95d87ae2)
@@ -226,7 +204,6 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [08:57:21] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
 [08:57:21] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [08:57:21] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [08:59:04] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP was slain by Man From The Fog
 [09:01:28] [Server thread/INFO] [minecraft/MinecraftServer]: Antrophiks tried to swim in lava
 [09:02:30] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
@@ -239,7 +216,6 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [09:02:31] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [09:02:31] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
 [09:02:31] [Server thread/INFO] [minecraft/MinecraftServer]: Antrophiks burned to death
-[manager] World and settings saved to repository
 [09:03:05] [Server thread/INFO] [minecraft/MinecraftServer]: Antrophiks was shot by TWIX_EXTRATOP
 [09:04:46] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP was slain by Man From The Fog
 [09:05:11] [Server thread/INFO] [minecraft/PlayerList]: GhostMaestro[/127.0.0.1:37168] logged in with entity id 4293 at (872.8429019417642, 73.0, 955.311129020828)
@@ -256,8 +232,6 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [09:05:42] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
 [09:05:42] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [09:05:42] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
-[manager] World saved (player left)
 [09:06:10] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:night_of_fright_trigger but it was marked as removed already
 [09:06:11] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Automobile (vehicle of TWIX_EXTRATOP) moved wrongly! 0.29051270160653075
 [09:06:11] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Automobile (vehicle of TWIX_EXTRATOP) moved wrongly! 0.374157761134029
@@ -280,7 +254,6 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [09:10:55] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
 [09:10:55] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [09:10:55] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [09:12:15] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:night_of_fright_trigger but it was marked as removed already
 [09:16:05] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [09:16:05] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
@@ -291,7 +264,6 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [09:16:05] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
 [09:16:05] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [09:16:05] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [09:16:41] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:night_of_fright_trigger but it was marked as removed already
 [09:17:17] [Server thread/INFO] [minecraft/MinecraftServer]: Antrophiks froze to death
 [09:18:47] [Server thread/INFO] [minecraft/MinecraftServer]: Antrophiks was slain by TWIX_EXTRATOP using [Секира]
@@ -307,7 +279,6 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [09:21:14] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
 [09:21:14] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [09:21:14] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [09:21:44] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP went up in flames
 [09:23:49] [Server thread/INFO] [minecraft/MinecraftServer]: Antrophiks has made the advancement [The Horror Has Arrived]
 [09:24:40] [Server thread/INFO] [minecraft/MinecraftServer]: [TWIX_EXTRATOP: Gamerule playersSleepingPercentage is now set to: 1]
@@ -323,7 +294,6 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [09:26:27] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
 [09:26:27] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [09:26:27] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[manager] World and settings saved to repository
 [09:28:38] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: Antrophiks lost connection: Disconnected
 [09:28:38] [Server thread/INFO] [minecraft/MinecraftServer]: Antrophiks left the game
 [09:28:39] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
@@ -337,8 +307,6 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [09:28:39] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
 [09:28:39] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: TWIX_EXTRATOP lost connection: Disconnected
 [09:28:39] [Server thread/INFO] [minecraft/MinecraftServer]: TWIX_EXTRATOP left the game
-[manager] World and settings saved to repository
-[manager] World saved (player left)
 [09:28:51] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
 [09:28:51] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
 [09:28:51] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
@@ -348,3 +316,35 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [09:28:51] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
 [09:28:51] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [09:28:51] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
+[09:28:56] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
+[09:28:57] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[09:28:57] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[09:28:57] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
+[09:28:57] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[09:28:57] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (overworld11): All chunks are saved
+[09:28:57] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
+[09:28:57] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[09:28:57] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
+[09:28:57] [Server thread/INFO] [minecraft/MinecraftServer]: No player was found
+[09:28:57] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping the server
+[09:28:57] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
+[09:28:57] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
+[09:28:57] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
+[09:28:57] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Fog world]'/minecraft:overworld
+[09:28:57] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Fog world]'/minecraft:the_end
+[09:28:57] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Fog world]'/arphex:the_webrooms
+[09:28:57] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Fog world]'/minecraft:the_nether
+[09:28:57] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Fog world]'/minecraft:overworld11
+[09:28:57] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Fog world]'/arphex:the_crawling
+[09:28:57] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[09:28:57] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[09:28:57] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
+[09:28:57] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[09:28:57] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (overworld11): All chunks are saved
+[09:28:57] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
+[09:28:57] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[09:28:57] [Server thread/INFO] [Framework/]: Unloading server configs...
+[09:28:57] [Server thread/INFO] [Framework/]: Sending config unload event for refurbished_furniture.server.toml
+[09:28:57] [Server thread/INFO] [Framework/]: Finished unloading server configs
+[09:28:57] [Server thread/INFO] [journeymap/]: Loading JourneyMap Forge Configs
+[09:28:57] [Immersive Optimization Worker/INFO] [Immersive Optimization/]: Shutting down Immersive Optimization worker
