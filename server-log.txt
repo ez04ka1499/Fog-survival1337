@@ -1,7 +1,3 @@
-com.google.gson.JsonSyntaxException: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was STRING at line 9 column 1 path $
-	at com.google.gson.Gson.fromJson(Gson.java:1226) ~[gson-2.10.jar%2372!/:?] {}
-	at com.google.gson.Gson.fromJson(Gson.java:1124) ~[gson-2.10.jar%2372!/:?] {}
-	at com.google.gson.Gson.fromJson(Gson.java:1034) ~[gson-2.10.jar%2372!/:?] {}
 	at com.google.gson.Gson.fromJson(Gson.java:969) ~[gson-2.10.jar%2372!/:?] {}
 	at net.minecraftforge.fml.VersionChecker$1.process(VersionChecker.java:186) ~[fmlcore-1.20.1-47.4.0.jar%23224!/:?] {}
 	at java.lang.Iterable.forEach(Iterable.java:75) ~[?:?] {re:mixin}
@@ -348,3 +344,7 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 [manager] World and settings saved to repository
 [09:16:41] [Server thread/WARN] [minecraft/ServerLevel]: Tried to add entity intensehorror:night_of_fright_trigger but it was marked as removed already
 [09:17:17] [Server thread/INFO] [minecraft/MinecraftServer]: Antrophiks froze to death
+[09:18:47] [Server thread/INFO] [minecraft/MinecraftServer]: Antrophiks was slain by TWIX_EXTRATOP using [Секира]
+[09:18:49] [Server thread/WARN] [minecraft/ServerPlayerGameMode]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=885, y=67, z=891}
+[09:18:54] [Server thread/INFO] [minecraft/MinecraftServer]: Antrophiks was slain by TWIX_EXTRATOP using [Секира]
+[09:19:13] [Server thread/INFO] [minecraft/MinecraftServer]: Antrophiks was slain by TWIX_EXTRATOP using [Секира]
