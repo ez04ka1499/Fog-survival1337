@@ -469,6 +469,12 @@
     },
     "done": true
   },
+  "biomesoplenty:biomesoplenty/root": {
+    "criteria": {
+      "aspen_glade": "2026-12-31 09:05:15 +0000"
+    },
+    "done": true
+  },
   "mcwwindows:recipes/spruce": {
     "criteria": {
       "has_wood": "2026-12-31 08:57:43 +0000"
@@ -774,6 +780,12 @@
       "in_water": "2026-12-31 08:53:45 +0000"
     },
     "done": true
+  },
+  "biomesoplenty:biomesoplenty/all_biomes": {
+    "criteria": {
+      "aspen_glade": "2026-12-31 09:05:15 +0000"
+    },
+    "done": false
   },
   "mcwtrpdoors:recipes/spruce/spruce_swamp_trapdoor": {
     "criteria": {
